@@ -7,8 +7,8 @@ DJ.edition(
  "et": "08:45",
  "slot": "markets",
  "summary": {
-  "he": "חוזי וול סטריט נוטים לעלייה קלה בפתיחת דצמבר, לפני מדד הייצור ב־<bdi>17:00</bdi> בישראל. תל אביב עולה במהלך היום, ומארוול מדווחת אחרי הסגירה בארה״ב.",
-  "en": "Wall Street futures lean slightly higher into December, ahead of the <bdi>17:00</bdi> Israel manufacturing ISM. Tel Aviv is higher during the session, and Marvell reports after the US close."
+  "he": "חוזי וול סטריט נוטים לעלייה קלה בפתיחת דצמבר, ומדד הייצור לנובמבר יצא ב־<bdi>17:00</bdi> בישראל ב־<bdi>55.4</bdi>. תל אביב עולה במהלך היום, ומארוול מדווחת אחרי הסגירה בארה״ב.",
+  "en": "Wall Street futures lean slightly higher into December, and at <bdi>17:00</bdi> Israel the November manufacturing ISM printed <bdi>55.4</bdi>. Tel Aviv is higher during the session, and Marvell reports after the US close."
  },
  "clock": {
   "he": "שעת המהדורה <bdi>15:45</bdi> בישראל (<bdi>08:45 ET</bdi>)",
@@ -628,8 +628,8 @@ DJ.edition(
   "carried": false,
   "story": [
    {
-    "he": "החוזים נוטים לעלייה קלה בפתיחת דצמבר, אחרי נובמבר קשה: ה־S&amp;P <bdi>500</bdi> ירד <bdi>3.1%</bdi> בחודש, חודש שלילי שלישי, הנאסד״ק ירד <bdi>3.8%</bdi> והדאו <bdi>1.8%</bdi>, לפי CNBC, והטכנולוגיה מובילה לפני הפתיחה. המבחן הראשון הוא מדד מנהלי הרכש של הייצור ב־<bdi>17:00</bdi> בישראל, וברקע דיון על העלאת ריבית בפד לקראת דוח התעסוקה ביום שישי וישיבת <bdi>8–9</bdi> בדצמבר. לאף מקור אין סיבה לעלייה בתל אביב או לשקל החזק יותר.",
-    "en": "Futures lean slightly higher into December after a rough November: the S&amp;P <bdi>500</bdi> fell <bdi>3.1%</bdi> on the month, its third losing month, the Nasdaq lost <bdi>3.8%</bdi> and the Dow <bdi>1.8%</bdi>, CNBC reported, with tech leading before the open. The first test is the <bdi>17:00</bdi> Israel ISM manufacturing report, with a Fed hike debate behind it ahead of Friday's jobs report and the <bdi>8–9</bdi> December meeting. No source gives a cause for the Tel Aviv rally or the firmer shekel."
+    "he": "החוזים נוטים לעלייה קלה בפתיחת דצמבר, אחרי נובמבר קשה: ה־S&amp;P <bdi>500</bdi> ירד <bdi>3.1%</bdi> בחודש, חודש שלילי שלישי, הנאסד״ק ירד <bdi>3.8%</bdi> והדאו <bdi>1.8%</bdi>, לפי CNBC, והטכנולוגיה מובילה לפני הפתיחה. המבחן הראשון, מדד מנהלי הרכש של הייצור, יצא ב־<bdi>17:00</bdi> בישראל (<bdi>10:00 ET</bdi>) ב־<bdi>55.4</bdi>, וברקע דיון על העלאת ריבית בפד לקראת דוח התעסוקה ביום שישי וישיבת <bdi>8–9</bdi> בדצמבר. לאף מקור אין סיבה לעלייה בתל אביב או לשקל החזק יותר.",
+    "en": "Futures lean slightly higher into December after a rough November: the S&amp;P <bdi>500</bdi> fell <bdi>3.1%</bdi> on the month, its third losing month, the Nasdaq lost <bdi>3.8%</bdi> and the Dow <bdi>1.8%</bdi>, CNBC reported, with tech leading before the open. The first test, the ISM manufacturing report, printed at <bdi>17:00</bdi> Israel (<bdi>10:00 ET</bdi>) at <bdi>55.4</bdi>, with a Fed hike debate behind it ahead of Friday's jobs report and the <bdi>8–9</bdi> December meeting. No source gives a cause for the Tel Aviv rally or the firmer shekel."
    }
   ],
   "note": [
@@ -771,8 +771,8 @@ DJ.edition(
      }
     ],
     "why": {
-     "he": "זה יום המסחר הראשון של דצמבר, אחרי חודש שלילי, והעלייה בחוזים קטנה מזו של סוף נובמבר. המבחן הבא הוא הנתון של <bdi>17:00</bdi>, לא עוד סיפור בחוזים.",
-     "en": "This is December's first session after a down month, and the futures gain is smaller than the late-November rebound. The next test is the <bdi>17:00</bdi> report, not another futures story."
+     "he": "זה יום המסחר הראשון של דצמבר, אחרי חודש שלילי, והעלייה בחוזים קטנה מזו של סוף נובמבר. נתון ה־<bdi>17:00</bdi> בישראל כבר יצא: <bdi>55.4</bdi>.",
+     "en": "This is December's first session after a down month, and the futures gain is smaller than the late-November rebound. The <bdi>17:00</bdi> Israel report has printed at <bdi>55.4</bdi>."
     },
     "flags": [
      {
@@ -836,43 +836,62 @@ DJ.edition(
      "en": "Data"
     },
     "headline": {
-     "he": "מדד הייצור של ISM מתפרסם ב־<bdi>17:00</bdi>, ועדיין אין נתון בפועל",
-     "en": "The ISM manufacturing index is due at <bdi>17:00</bdi>, and there is no actual yet"
+     "he": "ב־<bdi>17:00</bdi> בישראל מדד הייצור של ISM לנובמבר יצא ב־<bdi>55.4</bdi>",
+     "en": "At <bdi>17:00</bdi> Israel, November ISM manufacturing printed <bdi>55.4</bdi>"
     },
     "bottom": {
-     "he": "מדד מנהלי הרכש של הייצור לחודש נובמבר צפוי ב־<bdi>17:00</bdi> בישראל, והצפי הוא <bdi>55.0</bdi> לעומת <bdi>55.5</bdi> באוקטובר. אין נתון בפועל.",
-     "en": "The November ISM manufacturing index is due at <bdi>17:00</bdi> Israel, and the consensus is <bdi>55.0</bdi> against <bdi>55.5</bdi> in October. There is no actual."
+     "he": "מדד מנהלי הרכש של הייצור לנובמבר פורסם ב־<bdi>17:00</bdi> בישראל (<bdi>10:00 ET</bdi>) ברמה <bdi>55.4</bdi>: עשירית מתחת ל־<bdi>55.5</bdi> של אוקטובר, מעל הצפי <bdi>55.0</bdi>, וחודש התרחבות <bdi>11</bdi> ברציפות.",
+     "en": "The November manufacturing PMI was released at <bdi>17:00</bdi> Israel (<bdi>10:00 ET</bdi>) at <bdi>55.4</bdi>, a tenth below October's <bdi>55.5</bdi> and above the <bdi>55.0</bdi> consensus, an <bdi>11</bdi>th straight month of expansion."
     },
     "facts": [
      {
-      "he": "לפי FXStreet, הצפי למדד הוא <bdi>55</bdi> לעומת <bdi>55.5</bdi> באוקטובר, ולמדד המחירים ששולמו <bdi>71</bdi> לעומת <bdi>75.2</bdi>.",
-      "en": "FXStreet says the consensus is <bdi>55</bdi> against October's <bdi>55.5</bdi>, and <bdi>71</bdi> for the prices-paid index against <bdi>75.2</bdi>."
+      "he": "הזמנות חדשות <bdi>56.9</bdi>, לעומת <bdi>55.5</bdi> באוקטובר, ורכיב הייצור <bdi>54.8</bdi>, לעומת <bdi>59.0</bdi>.",
+      "en": "New orders were <bdi>56.9</bdi>, against <bdi>55.5</bdi> in October, and production was <bdi>54.8</bdi>, against <bdi>59.0</bdi>."
      },
      {
-      "he": "FXStreet קובע את שעת הפרסום ל־<bdi>15:00 GMT</bdi> ביום שלישי, שהיא <bdi>17:00</bdi> בישראל ו־<bdi>10:00 ET</bdi>, ומייחס את הסדרה ל־Institute for Supply Management.",
-      "en": "FXStreet sets the release at <bdi>15:00 GMT</bdi> on Tuesday, which is <bdi>17:00</bdi> Israel and <bdi>10:00 ET</bdi>, and attributes the series to the Institute for Supply Management."
+      "he": "התעסוקה <bdi>54.2</bdi>, לעומת <bdi>52.4</bdi> באוקטובר, ומדד מועדי האספקה <bdi>60.2</bdi>.",
+      "en": "Employment was <bdi>54.2</bdi>, against <bdi>52.4</bdi> in October, and supplier deliveries were <bdi>60.2</bdi>."
+     },
+     {
+      "he": "מדד המחירים <bdi>70.2</bdi>, לעומת <bdi>75.2</bdi> באוקטובר. הצפי למחירים היה כ־<bdi>71</bdi>.",
+      "en": "The prices index was <bdi>70.2</bdi>, against <bdi>75.2</bdi> in October. The prices consensus was about <bdi>71</bdi>."
      }
     ],
     "why": {
-     "he": "הדפסה חמה מהצפי מעלה את הסיכון להעלאת ריבית; הדפסה רכה ממתנת אותו. זה הנתון הראשון של היום, והוא עדיין לפנינו.",
-     "en": "A hotter print raises the risk of a rate increase; a softer one eases it. This is the day's first data test, and it is still ahead."
+     "he": "הקריאה <bdi>55.4</bdi> גבוהה מהצפי <bdi>55.0</bdi>. נתון מעט חזק מהצפוי מצמצם את המקרה להפחתת ריבית של הפד.",
+     "en": "The <bdi>55.4</bdi> print beat the <bdi>55.0</bdi> consensus. Slightly stronger-than-expected data reduces the case for a Fed cut."
     },
     "flags": [
      {
-      "he": "פרסום עתידי: אין נתון בפועל במהדורה הזו. הצפי הוא של FXStreet, מפרסם אחד. עמוד המכון עצמו לא נפתח כאן.",
-      "en": "This is an upcoming release: there is no actual in this edition. The consensus is FXStreet's, one publisher. The Institute's own page did not open here."
+      "he": "הצפי <bdi>55.0</bdi> למדד, וכ־<bdi>71</bdi> למחירים, הוא של FXStreet, מפרסם אחד. הסרט במהדורה נלקח לפני הפרסום ב־<bdi>17:00</bdi>; אין כאן תגובת שוק אחרי הנתון.",
+      "en": "The <bdi>55.0</bdi> consensus, and about <bdi>71</bdi> for prices, is FXStreet's, one publisher. The tape in this edition was taken before the <bdi>17:00</bdi> release; there is no market reaction after the print here."
      }
     ],
-    "confidence": "likely",
+    "confidence": "confirmed",
     "source": {
-     "he": "FXStreet",
-     "en": "FXStreet"
+     "he": "ISM (דרך PR Newswire) ורויטרס (דרך StreetInsider)",
+     "en": "ISM (via PR Newswire) and Reuters (via StreetInsider)"
     },
+    "time": "17:00",
     "links": [
      {
       "label": {
-       "he": "FXStreet · תחזית ISM, <bdi>1.12</bdi>",
-       "en": "FXStreet · ISM preview, Dec <bdi>1</bdi>"
+       "he": "ISM (PR Newswire) · מדד הייצור, נובמבר",
+       "en": "ISM (via PR Newswire) · manufacturing PMI, November"
+      },
+      "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
+     },
+     {
+      "label": {
+       "he": "רויטרס (StreetInsider) · נובמבר",
+       "en": "Reuters (via StreetInsider) · November"
+      },
+      "url": "https://www.streetinsider.com/Reuters/Strong+demand+keeps+US+manufacturing+PMI+near+four-year+high+in+November/27419529.html"
+     },
+     {
+      "label": {
+       "he": "FXStreet · הצפי, <bdi>1.12</bdi>",
+       "en": "FXStreet · consensus, Dec <bdi>1</bdi>"
       },
       "url": "https://www.fxstreet.com/news/us-ism-manufacturing-pmi-set-to-show-a-moderate-slowdown-in-business-activity-202612011200"
      }
@@ -1400,8 +1419,12 @@ DJ.edition(
       "en": "ISM manufacturing, November"
      },
      "detail": {
-      "he": "פרסום עתידי. הצפי <bdi>55.0</bdi>, הקודם <bdi>55.5</bdi>, לפי FXStreet. אין נתון בפועל.",
-      "en": "Still ahead. Consensus <bdi>55.0</bdi>, prior <bdi>55.5</bdi>, FXStreet reported. There is no actual."
+      "he": "פורסם ב־<bdi>17:00</bdi> בישראל (<bdi>10:00 ET</bdi>). מדד הייצור לנובמבר <bdi>55.4</bdi>, לעומת <bdi>55.5</bdi> באוקטובר, ירידה של <bdi>0.1</bdi> נקודה, ומעל הצפי <bdi>55.0</bdi>. הזמנות חדשות <bdi>56.9</bdi> (קודם <bdi>55.5</bdi>), ייצור <bdi>54.8</bdi> (קודם <bdi>59.0</bdi>), מחירים <bdi>70.2</bdi> (קודם <bdi>75.2</bdi>, צפי כ־<bdi>71</bdi>), תעסוקה <bdi>54.2</bdi> (קודם <bdi>52.4</bdi>), מועדי אספקה <bdi>60.2</bdi>. חודש התרחבות <bdi>11</bdi> ברציפות. נתון מעט חזק מהצפוי מצמצם את המקרה להפחתת ריבית. מקורות: ISM (PR Newswire), רויטרס (StreetInsider) ו־FXStreet (הצפי).",
+      "en": "Released at <bdi>17:00</bdi> Israel (<bdi>10:00 ET</bdi>). November manufacturing PMI <bdi>55.4</bdi>, against October's <bdi>55.5</bdi>, down <bdi>0.1</bdi> point, and above the <bdi>55.0</bdi> consensus. New orders <bdi>56.9</bdi> (prior <bdi>55.5</bdi>), production <bdi>54.8</bdi> (prior <bdi>59.0</bdi>), prices <bdi>70.2</bdi> (prior <bdi>75.2</bdi>, consensus about <bdi>71</bdi>), employment <bdi>54.2</bdi> (prior <bdi>52.4</bdi>), supplier deliveries <bdi>60.2</bdi>. An <bdi>11</bdi>th straight month of expansion. Slightly stronger-than-expected data reduces the case for a Fed cut. Sources: ISM (via PR Newswire), Reuters (via StreetInsider) and FXStreet (consensus)."
+     },
+     "result": {
+      "he": "פורסם ב־<bdi>17:00</bdi> בישראל (<bdi>10:00 ET</bdi>). מדד הייצור לנובמבר <bdi>55.4</bdi>, לעומת <bdi>55.5</bdi> באוקטובר, ירידה של <bdi>0.1</bdi> נקודה, ומעל הצפי <bdi>55.0</bdi>. הזמנות חדשות <bdi>56.9</bdi> (קודם <bdi>55.5</bdi>), ייצור <bdi>54.8</bdi> (קודם <bdi>59.0</bdi>), מחירים <bdi>70.2</bdi> (קודם <bdi>75.2</bdi>, צפי כ־<bdi>71</bdi>), תעסוקה <bdi>54.2</bdi> (קודם <bdi>52.4</bdi>), מועדי אספקה <bdi>60.2</bdi>. חודש התרחבות <bdi>11</bdi> ברציפות. נתון מעט חזק מהצפוי מצמצם את המקרה להפחתת ריבית. <a href=\"https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html\">ISM (PR Newswire)</a> · <a href=\"https://www.streetinsider.com/Reuters/Strong+demand+keeps+US+manufacturing+PMI+near+four-year+high+in+November/27419529.html\">רויטרס (StreetInsider)</a> · <a href=\"https://www.fxstreet.com/news/us-ism-manufacturing-pmi-set-to-show-a-moderate-slowdown-in-business-activity-202612011200\">FXStreet (הצפי)</a>.",
+      "en": "Released at <bdi>17:00</bdi> Israel (<bdi>10:00 ET</bdi>). November manufacturing PMI <bdi>55.4</bdi>, against October's <bdi>55.5</bdi>, down <bdi>0.1</bdi> point, and above the <bdi>55.0</bdi> consensus. New orders <bdi>56.9</bdi> (prior <bdi>55.5</bdi>), production <bdi>54.8</bdi> (prior <bdi>59.0</bdi>), prices <bdi>70.2</bdi> (prior <bdi>75.2</bdi>, consensus about <bdi>71</bdi>), employment <bdi>54.2</bdi> (prior <bdi>52.4</bdi>), supplier deliveries <bdi>60.2</bdi>. An <bdi>11</bdi>th straight month of expansion. Slightly stronger-than-expected data reduces the case for a Fed cut. <a href=\"https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html\">ISM (via PR Newswire)</a> · <a href=\"https://www.streetinsider.com/Reuters/Strong+demand+keeps+US+manufacturing+PMI+near+four-year+high+in+November/27419529.html\">Reuters (via StreetInsider)</a> · <a href=\"https://www.fxstreet.com/news/us-ism-manufacturing-pmi-set-to-show-a-moderate-slowdown-in-business-activity-202612011200\">FXStreet (consensus)</a>."
      }
     },
     {
@@ -1791,8 +1814,8 @@ DJ.edition(
   ]
  },
  "headline": {
-  "he": "חוזי וול סטריט נוטים לעלייה בפתיחת דצמבר, לפני מבחן ה־ISM ב־<bdi>17:00</bdi>; תל אביב עולה, ומארוול מדווחת הלילה",
-  "en": "Wall Street futures lean higher into December ahead of the <bdi>17:00</bdi> ISM test; Tel Aviv rallies, and Marvell reports tonight"
+  "he": "חוזי וול סטריט נוטים לעלייה בפתיחת דצמבר; מדד הייצור ב־<bdi>17:00</bdi> יצא <bdi>55.4</bdi>, תל אביב עולה, ומארוול מדווחת הלילה",
+  "en": "Wall Street futures lean higher into December; at <bdi>17:00</bdi> Israel the manufacturing ISM printed <bdi>55.4</bdi>, Tel Aviv rallies, and Marvell reports tonight"
  }
 }
 );
