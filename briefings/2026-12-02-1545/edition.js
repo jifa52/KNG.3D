@@ -7,8 +7,8 @@ DJ.edition(
  "et": "08:45",
  "slot": "markets",
  "summary": {
-  "he": "החוזים נחלקים לפני הפתיחה: הדאו עולה והנאסד״ק יורד בכ־<bdi>1%</bdi>, כשמסחר ה־AI מאבד אחיזה וסיכויי העלאת הריבית עולים מעט. נתון ADP אמור להתפרסם ב־<bdi>15:15</bdi>, ודוח התעסוקה ביום שישי הוא המבחן.",
-  "en": "Futures are split before the open, with the Dow up and the Nasdaq down about <bdi>1%</bdi>, as the AI trade loses conviction and the odds of a rate hike edge higher. ADP is due at <bdi>15:15</bdi> Israel, and Friday's jobs report is the test."
+  "he": "החוזים נחלקים לפני הפתיחה: הדאו עולה והנאסד״ק יורד בכ־<bdi>1%</bdi>, כשמסחר ה־AI מאבד אחיזה וסיכויי העלאת הריבית עולים מעט. דוח ADP הראה תוספת של <bdi>76</bdi> אלף משרות פרטיות, מעט מתחת לצפי, ודוח התעסוקה ביום שישי הוא המבחן.",
+  "en": "Futures are split before the open, with the Dow up and the Nasdaq down about <bdi>1%</bdi>, as the AI trade loses conviction and the odds of a rate hike edge higher. The ADP report showed a gain of <bdi>76,000</bdi> private jobs, slightly below consensus, and Friday's jobs report is the test."
  },
  "clock": {
   "he": "שעת המהדורה <bdi>15:45</bdi> בישראל (<bdi>08:45 ET</bdi>)",
@@ -636,8 +636,8 @@ DJ.edition(
   "carried": false,
   "story": [
    {
-    "he": "החוזים נחלקים — הדאו עולה, הנאסד״ק יורד בכ־<bdi>1%</bdi> — כשמסחר ה־AI מאבד אחיזה וסיכויי ההעלאה עולים מעט, לפני ADP ודוח התעסוקה ביום שישי.",
-    "en": "Futures are split — the Dow up, the Nasdaq down about <bdi>1%</bdi> — as the AI trade loses conviction and hike odds edge up ahead of ADP and Friday's jobs report."
+    "he": "החוזים נחלקים — הדאו עולה, הנאסד״ק יורד בכ־<bdi>1%</bdi> — כשמסחר ה־AI מאבד אחיזה וסיכויי ההעלאה עולים מעט, בציטוט שלפני פרסום ADP ולפני דוח התעסוקה ביום שישי.",
+    "en": "Futures are split — the Dow up, the Nasdaq down about <bdi>1%</bdi> — as the AI trade loses conviction and hike odds edge up, on a quote taken before ADP was released and ahead of Friday's jobs report."
    }
   ],
   "note": [
@@ -781,8 +781,8 @@ DJ.edition(
      }
     ],
     "why": {
-     "he": "כשמסחר ה־AI מאבד אחיזה, הנאסד״ק נמשך למטה גם כשהדאו עולה. זה הפיצול שלפני הפתיחה, לפני ADP ודוח התעסוקה ביום שישי.",
-     "en": "When the AI trade loses its grip, the Nasdaq is pulled down even while the Dow rises. That is the split before the open, ahead of ADP and Friday's jobs report."
+     "he": "כשמסחר ה־AI מאבד אחיזה, הנאסד״ק נמשך למטה גם כשהדאו עולה. זה הפיצול שלפני הפתיחה, בציטוט שלפני פרסום ADP ולפני דוח התעסוקה ביום שישי.",
+     "en": "When the AI trade loses its grip, the Nasdaq is pulled down even while the Dow rises. That is the split before the open, on a quote taken before ADP was released and ahead of Friday's jobs report."
     },
     "flags": [
      {
@@ -864,8 +864,8 @@ DJ.edition(
      }
     ],
     "why": {
-     "he": "נתון חזק יותר מעלה את הסיכון להעלאה גדולה יותר בישיבה של <bdi>8–9</bdi> בדצמבר. נתון חלש יותר מרכך אותו. המבחנים הקרובים הם ADP היום ודוח התעסוקה ביום שישי.",
-     "en": "A stronger number raises the risk of a larger hike at the <bdi>8–9</bdi> December meeting. A weaker one eases it. The next tests are ADP today and Friday's jobs report."
+     "he": "נתון חזק יותר מעלה את הסיכון להעלאה גדולה יותר בישיבה של <bdi>8–9</bdi> בדצמבר. נתון חלש יותר מרכך אותו. ADP כבר פורסם, והמבחן הבא הוא דוח התעסוקה ביום שישי.",
+     "en": "A stronger number raises the risk of a larger hike at the <bdi>8–9</bdi> December meeting. A weaker one eases it. ADP has now been released, and the next test is Friday's jobs report."
     },
     "flags": [
      {
@@ -928,17 +928,17 @@ DJ.edition(
      "en": "Jobs"
     },
     "headline": {
-     "he": "ADP ב־<bdi>15:15</bdi> הוא הנתון הראשון; דוח התעסוקה ביום שישי הוא המבחן",
-     "en": "ADP at <bdi>15:15</bdi> is the first figure; Friday's jobs report is the test"
+     "he": "ADP: בנובמבר נוספו <bdi>76</bdi> אלף משרות במגזר הפרטי, מעט מתחת לצפי; אוקטובר תוקן ל־<bdi>67</bdi> אלף",
+     "en": "ADP: November private payrolls <bdi>+76,000</bdi>, slightly below the <bdi>+80,000</bdi> consensus; October revised to <bdi>+67,000</bdi>"
     },
     "bottom": {
-     "he": "דוח ADP למשרות במגזר הפרטי בנובמבר אמור להתפרסם ב־<bdi>15:15</bdi> בישראל, ועדיין לא פורסם. דוח התעסוקה הרשמי ביום שישי הוא המספר שהשוק מחכה לו.",
-     "en": "ADP's November private-payrolls report is due at <bdi>15:15</bdi> Israel and has not been published. Friday's official jobs report is the number the market is waiting on."
+     "he": "בנובמבר נוספו <bdi>76</bdi> אלף משרות במגזר הפרטי, מעט מתחת לצפי של <bdi>80</bdi> אלף, אחרי שאוקטובר תוקן מ־<bdi>86</bdi> אלף ל־<bdi>67</bdi> אלף, ודוח התעסוקה הרשמי ביום שישי נשאר המספר שהשוק מחכה לו.",
+     "en": "November private payrolls rose by <bdi>76,000</bdi>, slightly below the <bdi>80,000</bdi> consensus, after October was revised from <bdi>86,000</bdi> to <bdi>67,000</bdi>, and Friday's official jobs report is still the number the market is waiting on."
     },
     "facts": [
      {
-      "he": "הצפי ל־ADP הוא תוספת של <bdi>80</bdi> אלף משרות, אחרי <bdi>86</bdi> אלף באוקטובר. כך בלוח של TD Economics, שמקורו בבלומברג, וכך גם ב־FXStreet. אתר ADP עדיין מציג את אוקטובר.",
-      "en": "The ADP consensus is a gain of <bdi>80,000</bdi> jobs, after <bdi>86,000</bdi> in October, on the TD Economics calendar sourced to Bloomberg, and also at FXStreet. ADP's site still shows October."
+      "he": "ADP דיווחה על תוספת של <bdi>76</bdi> אלף משרות במגזר הפרטי בנובמבר, לעומת צפי של <bdi>80</bdi> אלף בלוח של TD Economics, שמקורו בבלומברג, וגם ב־FXStreet. אוקטובר תוקן ל־<bdi>67</bdi> אלף, מ־<bdi>86</bdi> אלף. שכר הבסיס עלה <bdi>3.3%</bdi> משנה לשנה, והשכר הברוטו עלה <bdi>4.8%</bdi>.",
+      "en": "ADP reported a gain of <bdi>76,000</bdi> private-sector jobs in November, versus a consensus of <bdi>80,000</bdi> on the TD Economics calendar sourced to Bloomberg, and also at FXStreet. October was revised to <bdi>67,000</bdi>, from <bdi>86,000</bdi>. Base pay rose <bdi>3.3%</bdi> year over year, and gross pay <bdi>4.8%</bdi>."
      },
      {
       "he": "דוח התעסוקה ביום שישי, <bdi>4</bdi> בדצמבר, ב־<bdi>15:30</bdi> בישראל: צפי לתוספת של <bdi>90</bdi> אלף משרות, אחרי <bdi>165</bdi> אלף, ושיעור אבטלה של <bdi>4.1%</bdi>. אותו לוח, ובלומברג כתב על כ־<bdi>90</bdi> אלף ועל אבטלה של <bdi>4.1%</bdi>.",
@@ -946,22 +946,29 @@ DJ.edition(
      }
     ],
     "why": {
-     "he": "ADP הוא הקריאה הראשונה היום על שוק העבודה. דוח יום שישי הוא זה שיכול להזיז את סיכויי ההעלאה של השבוע הבא.",
-     "en": "ADP is today's first read on the labor market. Friday's report is the one that can move next week's hike odds."
+     "he": "הנתון מעט מתחת לצפי, <bdi>+76</bdi> אלף מול <bdi>+80</bdi> אלף, ואוקטובר תוקן כלפי מטה ל־<bdi>+67</bdi> אלף. זו קריאה מקדימה לדוח התעסוקה הרשמי ביום שישי, ושוק שמתמחר העלאת ריבית עוקב אחרי סימני שוק עבודה קר יותר, שעשויים להקטין את סיכון ההעלאה.",
+     "en": "ADP landed marginally below the <bdi>+80,000</bdi> consensus, at <bdi>+76,000</bdi>, with October revised down to <bdi>+67,000</bdi>. It is a read-through ahead of Friday's jobs report, where a softer labor market would ease hike risk in a market that is pricing a hike."
     },
     "flags": [
      {
-      "he": "אין עדיין מספר בפועל לנובמבר. הצפי הוא סקר של כלכלנים, לא תוצאה.",
-      "en": "There is no November actual yet. The consensus is an economist survey, not a result."
+      "he": "אין תגובת חוזים או מזומן מאומתת בדקה הראשונה אחרי הפרסום. הציטוטים במהדורה הם מ־<bdi>13:20</bdi>, לפני הנתון.",
+      "en": "There is no verified first-minute futures or cash reaction. The quotes in this edition are from <bdi>13:20</bdi>, before the print."
      }
     ],
-    "confidence": "likely",
+    "confidence": "confirmed",
     "source": {
-     "he": "ADP, TD Economics (בלומברג), FXStreet ובלומברג",
-     "en": "ADP, TD Economics (Bloomberg), FXStreet and Bloomberg"
+     "he": "דוח התעסוקה הלאומי של ADP; הצפי מ־TD Economics (בלומברג), FXStreet ובלומברג",
+     "en": "ADP National Employment Report; consensus from TD Economics (Bloomberg), FXStreet and Bloomberg"
     },
     "time": "15:15",
     "links": [
+     {
+      "label": {
+       "he": "דוח התעסוקה הלאומי של ADP, <bdi>2</bdi> בדצמבר",
+       "en": "ADP National Employment Report, <bdi>2</bdi> December"
+      },
+      "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November"
+     },
      {
       "label": {
        "he": "אתר דוח התעסוקה של ADP",
@@ -1427,10 +1434,13 @@ DJ.edition(
       "he": "ADP, משרות במגזר הפרטי, נובמבר",
       "en": "ADP private payrolls, November"
      },
-     "status": "unavailable",
+     "result": {
+      "he": "פורסם ב־<bdi>15:15</bdi> בישראל (<bdi>08:15 ET</bdi>): <bdi>+76</bdi> אלף משרות במגזר הפרטי בנובמבר, לעומת צפי של <bdi>+80</bdi> אלף. אוקטובר תוקן ל־<bdi>+67</bdi> אלף (מ־<bdi>+86</bdi> אלף). שכר הבסיס <bdi>+3.3%</bdi> משנה לשנה, שכר הברוטו <bdi>+4.8%</bdi> משנה לשנה. <a href=\"https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November\">ADP National Employment Report</a>.",
+      "en": "Released at <bdi>15:15</bdi> Israel (<bdi>08:15 ET</bdi>): private payrolls rose by <bdi>76,000</bdi> in November, versus a consensus of <bdi>80,000</bdi>. October was revised to <bdi>+67,000</bdi> (from <bdi>+86,000</bdi>). Base pay <bdi>+3.3%</bdi> year over year, gross pay <bdi>+4.8%</bdi> year over year. <a href=\"https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November\">ADP National Employment Report</a>."
+     },
      "detail": {
-      "he": "אמור היה להתפרסם ב־<bdi>15:15</bdi> בישראל (<bdi>08:15 ET</bdi>). בשעת החיתוך עדיין ממתינים לפרסום. צפי <bdi>+80</bdi> אלף, קודם <bdi>+86</bdi> אלף.",
-      "en": "Due at <bdi>15:15</bdi> Israel (<bdi>08:15 ET</bdi>). At cutoff the release was still awaited. Consensus <bdi>+80,000</bdi>, prior <bdi>+86,000</bdi>."
+      "he": "פורסם ב־<bdi>15:15</bdi> בישראל (<bdi>08:15 ET</bdi>): <bdi>+76</bdi> אלף משרות במגזר הפרטי בנובמבר, לעומת צפי של <bdi>+80</bdi> אלף. אוקטובר תוקן ל־<bdi>+67</bdi> אלף (מ־<bdi>+86</bdi> אלף). שכר הבסיס <bdi>+3.3%</bdi> משנה לשנה, שכר הברוטו <bdi>+4.8%</bdi> משנה לשנה. מקור: ADP National Employment Report.",
+      "en": "Released at <bdi>15:15</bdi> Israel (<bdi>08:15 ET</bdi>): private payrolls rose by <bdi>76,000</bdi> in November, versus a consensus of <bdi>80,000</bdi>. October was revised to <bdi>+67,000</bdi> (from <bdi>+86,000</bdi>). Base pay <bdi>+3.3%</bdi> year over year, gross pay <bdi>+4.8%</bdi> year over year. Source: ADP National Employment Report."
      }
     },
     {
