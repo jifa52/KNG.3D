@@ -7,8 +7,8 @@ DJ.edition(
  "et": "08:45",
  "slot": "markets",
  "summary": {
-  "he": "החוזים יורדים בכ־<bdi>1.2%</bdi> לפני הפתיחה וה־VIX עולה בכ־<bdi>19%</bdi>, הביטקוין בשפל של שנתיים ומניות הסייבר עולות. העלאת ריבית בשבוע הבא מתומחרת, ותביעות האבטלה ומדד השירותים היום נקראים מול הסיכון להעלאה.",
-  "en": "Futures are down about <bdi>1.2%</bdi> and the VIX is up about <bdi>19%</bdi> before the open, with bitcoin at a two-year low and cybersecurity shares higher. A hike is priced for next week, and today's jobless claims and services index are read against hike risk."
+  "he": "החוזים יורדים בכ־<bdi>1.2%</bdi> לפני הפתיחה וה־VIX עולה בכ־<bdi>19%</bdi>, הביטקוין בשפל של שנתיים ומניות הסייבר עולות. תביעות האבטלה ירדו ל־<bdi>181</bdi> אלף, מתחת לצפי של <bdi>195</bdi> אלף, וזה מוסיף לנימוק להעלאה; מדד השירותים ב־<bdi>17:00</bdi> עדיין לפנינו.",
+  "en": "Futures are down about <bdi>1.2%</bdi> and the VIX is up about <bdi>19%</bdi> before the open, with bitcoin at a two-year low and cybersecurity shares higher. Jobless claims fell to <bdi>181,000</bdi>, below the <bdi>195,000</bdi> consensus, which adds to the case for a hike; the services index at <bdi>17:00</bdi> is still ahead."
  },
  "clock": {
   "he": "שעת המהדורה <bdi>15:45</bdi> בישראל (<bdi>08:45 ET</bdi>)",
@@ -650,8 +650,8 @@ DJ.edition(
  },
  "markets": {
   "asof": {
-   "he": "יום חמישי <bdi>3</bdi> בדצמבר · לפני הפתיחה בוול סטריט",
-   "en": "Thursday 3 December · before the Wall Street open"
+   "he": "יום חמישי <bdi>3</bdi> בדצמבר · נכון ל־<bdi>15:30</bdi> בישראל, התביעות פורסמו: <bdi>181</bdi> אלף (צפי <bdi>195</bdi> אלף, קודם <bdi>191</bdi> אלף מתוקן). הציטוטים מלפני הפתיחה.",
+   "en": "Thursday 3 December · as of <bdi>15:30</bdi> Israel, actual released: claims <bdi>181,000</bdi> (consensus <bdi>195,000</bdi>, prior <bdi>191,000</bdi> revised). Quotes are from before the open."
   },
   "stamp": {
    "he": "חמישי 15:00",
@@ -660,8 +660,8 @@ DJ.edition(
   "carried": false,
   "story": [
    {
-    "he": "החוזים יורדים בכ־<bdi>1.2%</bdi> וה־VIX עולה בכ־<bdi>19%</bdi> לפני הפתיחה, הביטקוין בשפל של שנתיים ומניות הסייבר מבוקשות. כשהעלאת הריבית לשבוע הבא כבר מתומחרת, תביעות האבטלה ומדד השירותים היום נקראים מול הסיכון להעלאה.",
-    "en": "Futures are down about <bdi>1.2%</bdi> and the VIX is up about <bdi>19%</bdi> before the open, with bitcoin at a two-year low and cybersecurity shares bid. With a hike priced for next week, today's claims and the services index are read against hike risk."
+    "he": "החוזים יורדים בכ־<bdi>1.2%</bdi> וה־VIX עולה בכ־<bdi>19%</bdi> לפני הפתיחה, בציטוט שלפני פרסום התביעות, הביטקוין בשפל של שנתיים ומניות הסייבר מבוקשות. התביעות יצאו <bdi>181</bdi> אלף מול צפי <bdi>195</bdi> אלף, וזה מוסיף לנימוק להעלאה; מדד השירותים ב־<bdi>17:00</bdi> עדיין לפנינו.",
+    "en": "Futures are down about <bdi>1.2%</bdi> and the VIX is up about <bdi>19%</bdi> before the open, on a quote taken before the claims release, with bitcoin at a two-year low and cybersecurity shares bid. Claims printed at <bdi>181,000</bdi> versus a <bdi>195,000</bdi> consensus, which adds to the case for a hike; the services index at <bdi>17:00</bdi> is still ahead."
    }
   ],
   "note": [
@@ -990,8 +990,8 @@ DJ.edition(
       "en": "The <bdi>10</bdi>-year yield, from Yahoo Finance daily closes (^TNX): <bdi>4.92%</bdi> on Monday (<bdi>4.923</bdi>), <bdi>5.05%</bdi> on Tuesday (<bdi>5.054</bdi>), and <bdi>5.08%</bdi> at Wednesday's close (<bdi>5.076</bdi>, stamped <bdi>13:59</bdi> Chicago time)."
      },
      {
-      "he": "המבחנים הקרובים הם תביעות האבטלה ב־<bdi>15:30</bdi>, מדד השירותים ב־<bdi>17:00</bdi>, ודוח התעסוקה ביום שישי.",
-      "en": "The next tests are jobless claims at <bdi>15:30</bdi>, the services index at <bdi>17:00</bdi>, and Friday's jobs report."
+      "he": "תביעות האבטלה פורסמו ב־<bdi>15:30</bdi> בישראל: <bdi>181</bdi> אלף מול צפי <bdi>195</bdi> אלף, הקודם תוקן ל־<bdi>191</bdi> אלף; תביעות מתמשכות <bdi>1.730</bdi> מיליון. עדיין לפנינו מדד השירותים ב־<bdi>17:00</bdi> ודוח התעסוקה ביום שישי.",
+      "en": "Jobless claims were released at <bdi>15:30</bdi> Israel: <bdi>181,000</bdi> versus a <bdi>195,000</bdi> consensus, prior revised to <bdi>191,000</bdi>; continuing claims <bdi>1.730</bdi> million. Still ahead are the services index at <bdi>17:00</bdi> and Friday's jobs report."
      }
     ],
     "why": {
@@ -1172,24 +1172,28 @@ DJ.edition(
       "en": "The report attributes <bdi>20,992</bdi> of November's cuts to artificial intelligence, <bdi>28%</bdi> of the total, against <bdi>1,265</bdi> in October."
      },
      {
-      "he": "הדוח נקבע לפרסום ב־<bdi>05:30 ET</bdi>, <bdi>12:30</bdi> בישראל. תביעות האבטלה הראשוניות לשבוע עד <bdi>28</bdi> בנובמבר עדיין לא נכנסו: הצפי בסקר רויטרס <bdi>195</bdi> אלף, והנתון הקודם <bdi>189</bdi> אלף.",
-      "en": "The report was set for release at <bdi>05:30 ET</bdi>, <bdi>12:30</bdi> Israel. Initial jobless claims for the week to <bdi>28</bdi> November were not in yet: the Reuters poll consensus is <bdi>195,000</bdi>, and the prior figure is <bdi>189,000</bdi>."
+      "he": "תביעות ראשוניות לשבוע עד <bdi>28</bdi> בנובמבר ירדו ל־<bdi>181</bdi> אלף (מתואם עונתית, מקדמי), מול צפי רויטרס של <bdi>195</bdi> אלף; השבוע הקודם תוקן מ־<bdi>189</bdi> אלף ל־<bdi>191</bdi> אלף, וממוצע ארבעה שבועות <bdi>194</bdi> אלף. תביעות מתמשכות לשבוע עד <bdi>21</bdi> בנובמבר: <bdi>1,730,000</bdi>, עלייה של <bdi>44</bdi> אלף מ־<bdi>1,686,000</bdi> מתוקן, שיעור האבטלה המבוטחת <bdi>1.1%</bdi>, ולצפי שלהן אין מקור. פורסם ב־<bdi>15:30</bdi> בישראל (<bdi>08:30 ET</bdi>).",
+      "en": "Initial claims for the week to <bdi>28</bdi> November fell to <bdi>181,000</bdi> (seasonally adjusted, advance), versus a Reuters consensus of <bdi>195,000</bdi>; the prior was revised from <bdi>189,000</bdi> to <bdi>191,000</bdi>, and the four-week average is <bdi>194,000</bdi>. Continuing claims for the week to <bdi>21</bdi> November were <bdi>1,730,000</bdi>, up <bdi>44,000</bdi> from a revised <bdi>1,686,000</bdi>, the insured unemployment rate was <bdi>1.1%</bdi>, and no continuing-claims consensus was sourced. Released at <bdi>15:30</bdi> Israel (<bdi>08:30 ET</bdi>)."
      }
     ],
     "why": {
-     "he": "זה נתון על תוכניות פיטורים לפני תביעות האבטלה של <bdi>15:30</bdi> ולפני דוח התעסוקה ביום שישי. נתון חלש יותר מרכך את הסיכון להעלאה. נתון חזק יותר מוסיף לנימוק להעלאה.",
-     "en": "This is a layoff-plans figure ahead of the <bdi>15:30</bdi> claims release and Friday's jobs report. A weaker number eases hike risk. A stronger one adds to the case for a hike."
+     "he": "שוק עבודה יציב מקל על החשש מהאטה, וכשהעלאה מתומחרת הוא מוסיף לנימוק להעלאה ואינו מקל על סיכון ההעלאה. זה מנוגד ל־<bdi>75,321</bdi> הפיטורים ש־Challenger ספר מוקדם יותר היום, ולכן התמונה מעורבת. דוח התעסוקה ביום שישי עדיין לפנינו.",
+     "en": "A firm labor market eases the worry about a slowdown and, with a hike priced, adds to the case for a hike. That sits against Challenger's <bdi>75,321</bdi> announced cuts earlier today, so the picture is mixed. Friday's jobs report is still ahead."
     },
     "flags": [
      {
       "he": "הספירה היא של Challenger בלבד: פיטורים שהחברות הכריזו עליהם, לא משרות שנעלמו בפועל החודש. הסיווג לבינה מלאכותית הוא של הדוח.",
       "en": "The count is Challenger's alone: cuts companies announced, not jobs that disappeared this month. The artificial-intelligence label is the report's."
+     },
+     {
+      "he": "אין תגובת חוזים מאומתת בדקה הראשונה אחרי פרסום התביעות. הציטוטים במהדורה הם מלפני הנתון.",
+      "en": "There is no verified first-minute futures reaction after the claims release. The quotes in this edition are from before the print."
      }
     ],
     "confidence": "likely",
     "source": {
-     "he": "Challenger, Gray &amp; Christmas",
-     "en": "Challenger, Gray &amp; Christmas"
+     "he": "Challenger, Gray &amp; Christmas ומשרד העבודה האמריקאי",
+     "en": "Challenger, Gray &amp; Christmas and the U.S. Labor Department"
     },
     "time": "12:30",
     "date": {
@@ -1203,6 +1207,13 @@ DJ.edition(
        "en": "Challenger report, November 2026"
       },
       "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf"
+     },
+     {
+      "label": {
+       "he": "משרד העבודה, תביעות אבטלה",
+       "en": "Labor Department, unemployment insurance data"
+      },
+      "url": "https://www.dol.gov/ui/data.pdf"
      }
     ],
     "image": {
@@ -1676,11 +1687,14 @@ DJ.edition(
       "he": "תביעות אבטלה ראשוניות, השבוע עד <bdi>28</bdi> בנובמבר",
       "en": "Initial jobless claims, week to <bdi>28</bdi> November"
      },
-     "detail": {
-      "he": "הפרסום נקבע ל־<bdi>15:30</bdi> בישראל וממתין. צפי בסקר רויטרס <bdi>195</bdi> אלף, קודם <bdi>189</bdi> אלף.",
-      "en": "The release was set for <bdi>15:30</bdi> Israel and is awaited. Reuters poll consensus <bdi>195,000</bdi>, prior <bdi>189,000</bdi>."
+     "result": {
+      "he": "תביעות ראשוניות ירדו ל־<bdi>181</bdi> אלף (מתואם עונתית, נתון מקדמי). ממוצע ארבעה שבועות <bdi>194</bdi> אלף. תביעות מתמשכות לשבוע עד <bdi>21</bdi> בנובמבר: <bdi>1,730,000</bdi>, עלייה של <bdi>44</bdi> אלף מ־<bdi>1,686,000</bdi> מתוקן; שיעור האבטלה המבוטחת <bdi>1.1%</bdi>. פורסם ב־<bdi>15:30</bdi> בישראל (<bdi>08:30 ET</bdi>). <a href=\"https://www.dol.gov/ui/data.pdf\">משרד העבודה</a>.",
+      "en": "Initial claims fell to <bdi>181,000</bdi> (seasonally adjusted, advance). The four-week average is <bdi>194,000</bdi>. Continuing claims for the week to <bdi>21</bdi> November were <bdi>1,730,000</bdi>, up <bdi>44,000</bdi> from a revised <bdi>1,686,000</bdi>; the insured unemployment rate was <bdi>1.1%</bdi>. Released at <bdi>15:30</bdi> Israel (<bdi>08:30 ET</bdi>). <a href=\"https://www.dol.gov/ui/data.pdf\">Labor Department</a>."
      },
-     "status": "unavailable"
+     "detail": {
+      "he": "צפי רויטרס <bdi>195</bdi> אלף. השבוע הקודם <bdi>189</bdi> אלף, תוקן כלפי מעלה ל־<bdi>191</bdi> אלף. לצפי של התביעות המתמשכות אין מקור. נתון ראשוני חזק מהצפי מוסיף לנימוק להעלאה, כשהעלאה מתומחרת.",
+      "en": "Reuters consensus <bdi>195,000</bdi>. The prior week was <bdi>189,000</bdi>, revised up to <bdi>191,000</bdi>. Continuing-claims consensus was not sourced. Initial claims this far below consensus add to the case for a hike, and a hike is priced."
+     }
     },
     {
      "date": "2026-12-03",
