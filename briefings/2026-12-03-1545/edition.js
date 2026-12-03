@@ -7,8 +7,8 @@ DJ.edition(
  "et": "08:45",
  "slot": "markets",
  "summary": {
-  "he": "החוזים יורדים בכ־<bdi>1.2%</bdi> לפני הפתיחה וה־VIX עולה בכ־<bdi>19%</bdi>, הביטקוין בשפל של שנתיים ומניות הסייבר עולות. תביעות האבטלה ירדו ל־<bdi>181</bdi> אלף, מתחת לצפי של <bdi>195</bdi> אלף, וזה מוסיף לנימוק להעלאה; מדד השירותים ב־<bdi>17:00</bdi> עדיין לפנינו.",
-  "en": "Futures are down about <bdi>1.2%</bdi> and the VIX is up about <bdi>19%</bdi> before the open, with bitcoin at a two-year low and cybersecurity shares higher. Jobless claims fell to <bdi>181,000</bdi>, below the <bdi>195,000</bdi> consensus, which adds to the case for a hike; the services index at <bdi>17:00</bdi> is still ahead."
+  "he": "החוזים יורדים בכ־<bdi>1.2%</bdi> לפני הפתיחה וה־VIX עולה בכ־<bdi>19%</bdi>, הביטקוין בשפל של שנתיים ומניות הסייבר עולות. תביעות האבטלה ירדו ל־<bdi>181</bdi> אלף, וזה מוסיף לנימוק להעלאה; מדד השירותים הסופי <bdi>53.8</bdi> מקל על לחץ ההעלאה, ומדד ISM <bdi>55.8</bdi> והזמנות המפעלים <bdi>+1.0%</bdi> מוסיפים לנימוק להעלאה.",
+  "en": "Futures are down about <bdi>1.2%</bdi> and the VIX is up about <bdi>19%</bdi> before the open, with bitcoin at a two-year low and cybersecurity shares higher. Jobless claims fell to <bdi>181,000</bdi>, which adds to the case for a hike; the final services PMI at <bdi>53.8</bdi> eases hike pressure, while ISM services at <bdi>55.8</bdi> and factory orders up <bdi>1.0%</bdi> add to the case for a hike."
  },
  "clock": {
   "he": "שעת המהדורה <bdi>15:45</bdi> בישראל (<bdi>08:45 ET</bdi>)",
@@ -650,8 +650,8 @@ DJ.edition(
  },
  "markets": {
   "asof": {
-   "he": "יום חמישי <bdi>3</bdi> בדצמבר · נכון ל־<bdi>15:30</bdi> בישראל, התביעות פורסמו: <bdi>181</bdi> אלף (צפי <bdi>195</bdi> אלף, קודם <bdi>191</bdi> אלף מתוקן). הציטוטים מלפני הפתיחה.",
-   "en": "Thursday 3 December · as of <bdi>15:30</bdi> Israel, actual released: claims <bdi>181,000</bdi> (consensus <bdi>195,000</bdi>, prior <bdi>191,000</bdi> revised). Quotes are from before the open."
+   "he": "יום חמישי <bdi>3</bdi> בדצמבר · נכון ל־<bdi>17:00</bdi> בישראל. בפועל: תביעות <bdi>181</bdi> אלף, שירותים סופי <bdi>53.8</bdi>, ISM <bdi>55.8</bdi>, הזמנות מפעלים <bdi>+1.0%</bdi>. הציטוטים מלפני הפתיחה.",
+   "en": "Thursday 3 December · as of <bdi>17:00</bdi> Israel. Actuals: claims <bdi>181,000</bdi>, final services PMI <bdi>53.8</bdi>, ISM <bdi>55.8</bdi>, factory orders <bdi>+1.0%</bdi>. Quotes are from before the open."
   },
   "stamp": {
    "he": "חמישי 15:00",
@@ -660,8 +660,8 @@ DJ.edition(
   "carried": false,
   "story": [
    {
-    "he": "החוזים יורדים בכ־<bdi>1.2%</bdi> וה־VIX עולה בכ־<bdi>19%</bdi> לפני הפתיחה, בציטוט שלפני פרסום התביעות, הביטקוין בשפל של שנתיים ומניות הסייבר מבוקשות. התביעות יצאו <bdi>181</bdi> אלף מול צפי <bdi>195</bdi> אלף, וזה מוסיף לנימוק להעלאה; מדד השירותים ב־<bdi>17:00</bdi> עדיין לפנינו.",
-    "en": "Futures are down about <bdi>1.2%</bdi> and the VIX is up about <bdi>19%</bdi> before the open, on a quote taken before the claims release, with bitcoin at a two-year low and cybersecurity shares bid. Claims printed at <bdi>181,000</bdi> versus a <bdi>195,000</bdi> consensus, which adds to the case for a hike; the services index at <bdi>17:00</bdi> is still ahead."
+    "he": "החוזים יורדים בכ־<bdi>1.2%</bdi> וה־VIX עולה בכ־<bdi>19%</bdi> לפני הפתיחה, בציטוט שלפני פרסום התביעות, הביטקוין בשפל של שנתיים ומניות הסייבר מבוקשות. התביעות יצאו <bdi>181</bdi> אלף, וזה מוסיף לנימוק להעלאה; מדד השירותים הסופי <bdi>53.8</bdi> מקל על לחץ ההעלאה, ומדד ISM <bdi>55.8</bdi> עם הזמנות מפעלים של <bdi>+1.0%</bdi> מוסיפים לנימוק להעלאה.",
+    "en": "Futures are down about <bdi>1.2%</bdi> and the VIX is up about <bdi>19%</bdi> before the open, on a quote taken before the claims release, with bitcoin at a two-year low and cybersecurity shares bid. Claims printed at <bdi>181,000</bdi>, which adds to the case for a hike; the final services PMI at <bdi>53.8</bdi> eases hike pressure, while ISM services at <bdi>55.8</bdi> and factory orders of <bdi>+1.0%</bdi> add to the case for a hike."
    }
   ],
   "note": [
@@ -990,8 +990,8 @@ DJ.edition(
       "en": "The <bdi>10</bdi>-year yield, from Yahoo Finance daily closes (^TNX): <bdi>4.92%</bdi> on Monday (<bdi>4.923</bdi>), <bdi>5.05%</bdi> on Tuesday (<bdi>5.054</bdi>), and <bdi>5.08%</bdi> at Wednesday's close (<bdi>5.076</bdi>, stamped <bdi>13:59</bdi> Chicago time)."
      },
      {
-      "he": "תביעות האבטלה פורסמו ב־<bdi>15:30</bdi> בישראל: <bdi>181</bdi> אלף מול צפי <bdi>195</bdi> אלף, הקודם תוקן ל־<bdi>191</bdi> אלף; תביעות מתמשכות <bdi>1.730</bdi> מיליון. עדיין לפנינו מדד השירותים ב־<bdi>17:00</bdi> ודוח התעסוקה ביום שישי.",
-      "en": "Jobless claims were released at <bdi>15:30</bdi> Israel: <bdi>181,000</bdi> versus a <bdi>195,000</bdi> consensus, prior revised to <bdi>191,000</bdi>; continuing claims <bdi>1.730</bdi> million. Still ahead are the services index at <bdi>17:00</bdi> and Friday's jobs report."
+      "he": "תביעות האבטלה פורסמו ב־<bdi>15:30</bdi> בישראל: <bdi>181</bdi> אלף מול צפי <bdi>195</bdi> אלף, הקודם תוקן ל־<bdi>191</bdi> אלף; תביעות מתמשכות <bdi>1.730</bdi> מיליון. מדד השירותים הסופי <bdi>53.8</bdi>, מדד ISM <bdi>55.8</bdi> והזמנות למפעלים <bdi>+1.0%</bdi>. דוח התעסוקה ביום שישי עדיין לפנינו.",
+      "en": "Jobless claims were released at <bdi>15:30</bdi> Israel: <bdi>181,000</bdi> versus a <bdi>195,000</bdi> consensus, prior revised to <bdi>191,000</bdi>; continuing claims <bdi>1.730</bdi> million. The final services PMI is <bdi>53.8</bdi>, ISM services is <bdi>55.8</bdi> and factory orders rose <bdi>1.0%</bdi>. Friday's jobs report is still ahead."
      }
     ],
     "why": {
@@ -1717,9 +1717,13 @@ DJ.edition(
       "he": "מדד השירותים הסופי של S&amp;P Global לנובמבר",
       "en": "S&amp;P Global final services PMI, November"
      },
+     "result": {
+      "he": "מדד השירותים הסופי של S&amp;P Global לנובמבר ירד ל־<bdi>53.8</bdi>. הצמיחה הואטה חודש שני ברצף על רקע עסקים חדשים חלשים יותר. פורסם ב־<bdi>16:45</bdi> בישראל (<bdi>09:45 ET</bdi>). <a href=\"https://www.pmi.spglobal.com/Public/Home/PressRelease/c2c72bbfae2a430b97691b7ac7607707\">S&amp;P Global</a>.",
+      "en": "The S&amp;P Global final US services PMI for November fell to <bdi>53.8</bdi>. Growth slowed for a second month on weaker new business. Released at <bdi>16:45</bdi> Israel (<bdi>09:45 ET</bdi>). <a href=\"https://www.pmi.spglobal.com/Public/Home/PressRelease/c2c72bbfae2a430b97691b7ac7607707\">S&amp;P Global</a>."
+     },
      "detail": {
-      "he": "הקריאה המוקדמת (flash) <bdi>54.7</bdi>.",
-      "en": "The flash reading was <bdi>54.7</bdi>."
+      "he": "צפי <bdi>54.7</bdi>, וזו גם הקריאה המוקדמת. קודם <bdi>56.1</bdi>. קריאה חלשה יותר מקלה על לחץ ההעלאה.",
+      "en": "Consensus <bdi>54.7</bdi>, which was also the flash. Prior <bdi>56.1</bdi>. A weaker read eases hike pressure."
      }
     },
     {
@@ -1730,9 +1734,13 @@ DJ.edition(
       "he": "מדד השירותים של ISM לנובמבר",
       "en": "ISM services, November"
      },
+     "result": {
+      "he": "מדד השירותים של ISM לנובמבר עלה ל־<bdi>55.8</bdi>. פעילות עסקית <bdi>59.4</bdi>, הזמנות חדשות <bdi>61.9</bdi>, תעסוקה <bdi>48.9</bdi> (התכווצות), אספקות <bdi>52.9</bdi>. חודש <bdi>29</bdi> ברציפות של התרחבות. פורסם ב־<bdi>17:00</bdi> בישראל (<bdi>10:00 ET</bdi>). <a href=\"https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html\">ISM</a>.",
+      "en": "The ISM services PMI for November rose to <bdi>55.8</bdi>. Business Activity <bdi>59.4</bdi>, New Orders <bdi>61.9</bdi>, Employment <bdi>48.9</bdi> (contraction), Supplier Deliveries <bdi>52.9</bdi>. A <bdi>29</bdi>th straight month of expansion. Released at <bdi>17:00</bdi> Israel (<bdi>10:00 ET</bdi>). <a href=\"https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html\">ISM</a>."
+     },
      "detail": {
-      "he": "צפי <bdi>54.6</bdi>, קודם <bdi>54.5</bdi>.",
-      "en": "Consensus <bdi>54.6</bdi>, prior <bdi>54.5</bdi>."
+      "he": "צפי <bdi>54.6</bdi>, קודם <bdi>54.5</bdi>. קריאה חזקה יותר מוסיפה לנימוק להעלאה.",
+      "en": "Consensus <bdi>54.6</bdi>, prior <bdi>54.5</bdi>. A stronger read adds to the case for a hike."
      }
     },
     {
@@ -1743,9 +1751,13 @@ DJ.edition(
       "he": "הזמנות למפעלים, אוקטובר",
       "en": "Factory orders, October"
      },
+     "result": {
+      "he": "הזמנות למפעלים באוקטובר עלו ב־<bdi>1.0%</bdi> לעומת החודש הקודם, ל־<bdi>685.4</bdi> מיליארד דולר. מוצרים בני קיימא <bdi>+0.2%</bdi>, לא בני קיימא <bdi>+1.8%</bdi>. עלייה רביעית ברציפות. פורסם ב־<bdi>17:00</bdi> בישראל (<bdi>10:00 ET</bdi>). <a href=\"https://www.census.gov/manufacturing/m3/current/\">לשכת מפקד האוכלוסין</a>.",
+      "en": "Factory orders for October rose <bdi>1.0%</bdi> from the prior month, to $<bdi>685.4</bdi> billion. Durable goods <bdi>+0.2%</bdi>, nondurable <bdi>+1.8%</bdi>. A fourth straight rise. Released at <bdi>17:00</bdi> Israel (<bdi>10:00 ET</bdi>). <a href=\"https://www.census.gov/manufacturing/m3/current/\">Census Bureau</a>."
+     },
      "detail": {
-      "he": "צפי כ־<bdi>+0.4%</bdi>, קודם <bdi>+1.8%</bdi>.",
-      "en": "Consensus about <bdi>+0.4%</bdi>, prior <bdi>+1.8%</bdi>."
+      "he": "צפי <bdi>+0.4%</bdi>. ספטמבר תוקן ל־<bdi>+2.0%</bdi> לפי הלשכה. קריאה חזקה יותר מוסיפה לנימוק להעלאה.",
+      "en": "Consensus <bdi>+0.4%</bdi>. September was revised to <bdi>+2.0%</bdi> per the Census Bureau. A stronger read adds to the case for a hike."
      }
     },
     {
