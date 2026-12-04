@@ -155,6 +155,10 @@ DJ.edition(
      {
       "he": "עדיין לא הושלמו: רכישת Capital Power בידי אפולו ו־CPP ב־<bdi>14</bdi> מיליארד דולר קנדי (המניה זינקה ב־<bdi>19.7%</bdi> אתמול), הרשי–Built ב־<bdi>2.8</bdi> מיליארד דולר ו־Core &amp; Main–Harrington ב־<bdi>2.05</bdi> מיליארד דולר.",
       "en": "Still pending: Apollo and CPP's C$<bdi>14</bdi> billion Capital Power buyout (the shares jumped <bdi>19.7%</bdi> on Thursday), Hershey–Built ($<bdi>2.8</bdi> billion) and Core &amp; Main–Harrington ($<bdi>2.05</bdi> billion)."
+     },
+     {
+      "he": "עסקאות שממתינות להשלמה: Safran–Theon, Intesa–MPS, Targa–Kinetik, Clariant–Ashland, Advance–Lindblad ו־Salesforce–Braze.",
+      "en": "Pending deals: Safran–Theon, Intesa–MPS, Targa–Kinetik, Clariant–Ashland, Advance–Lindblad and Salesforce–Braze."
      }
     ],
     "why": {
