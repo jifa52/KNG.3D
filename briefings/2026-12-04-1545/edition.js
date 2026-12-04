@@ -1490,9 +1490,13 @@ DJ.edition(
       "he": "סנטימנט הצרכנים של אוניברסיטת מישיגן, קריאה מוקדמת לדצמבר",
       "en": "University of Michigan consumer sentiment, preliminary December"
      },
+     "result": {
+      "he": "ב־<bdi>17:00</bdi> בישראל: סנטימנט הצרכנים, קריאה מוקדמת לדצמבר, <bdi>55.7</bdi>. תנאי ההווה <bdi>50.8</bdi>, הציפיות <bdi>58.8</bdi>. ציפיות האינפלציה לשנה <bdi>3.5%</bdi>, ול־<bdi>5-10</bdi> שנים <bdi>3.2%</bdi>. <a href=\"https://www.sca.isr.umich.edu/\">סקר הצרכנים של מישיגן</a>. <a href=\"https://investinglive.com/news/us-december-umich-prelim-consumer-sentiment-vs-53-0-expected/\">InvestingLive</a>.",
+      "en": "At <bdi>17:00</bdi> Israel: preliminary December consumer sentiment <bdi>55.7</bdi>. Current conditions <bdi>50.8</bdi>, expectations <bdi>58.8</bdi>. One-year inflation expectations <bdi>3.5%</bdi>, five-to-ten-year <bdi>3.2%</bdi>. <a href=\"https://www.sca.isr.umich.edu/\">Michigan Surveys of Consumers</a>. <a href=\"https://investinglive.com/news/us-december-umich-prelim-consumer-sentiment-vs-53-0-expected/\">InvestingLive</a>."
+     },
      "detail": {
-      "he": "קריאה מוקדמת, לא סופית. תחזית אחת: <bdi>53.0</bdi>. הקריאה הסופית של נובמבר: <bdi>51.5</bdi> (הקריאה המוקדמת הייתה <bdi>51.0</bdi>). <a href=\"https://www.sca.isr.umich.edu/\">סקר הצרכנים של מישיגן</a>.",
-      "en": "Preliminary, not final. One preview: <bdi>53.0</bdi>. The November final was <bdi>51.5</bdi> (the preliminary reading was <bdi>51.0</bdi>). <a href=\"https://www.sca.isr.umich.edu/\">Michigan Surveys of Consumers</a>."
+      "he": "קונצנזוס <bdi>53.0</bdi>. הקריאה הסופית של נובמבר <bdi>51.5</bdi>. תנאי ההווה היו <bdi>49.4</bdi> והציפיות <bdi>52.9</bdi>. ציפיית האינפלציה לשנה הייתה <bdi>3.7%</bdi>, ולטווח של <bdi>5-10</bdi> שנים <bdi>3.3%</bdi>. ציפיות האינפלציה התמתנו מעט, וסנטימנט חזק יותר מוסיף לנימוק להעלאה.",
+      "en": "Consensus <bdi>53.0</bdi>. November's final was <bdi>51.5</bdi>. Current conditions had been <bdi>49.4</bdi> and expectations <bdi>52.9</bdi>. The one-year inflation figure had been <bdi>3.7%</bdi> and the five-to-ten-year <bdi>3.3%</bdi>. Inflation expectations eased slightly, and the stronger sentiment adds to the case for a hike."
      }
     },
     {
