@@ -7,8 +7,8 @@ DJ.edition(
  "et": "08:45",
  "slot": "markets",
  "summary": {
-  "he": "חוזי הנאסד״ק מובילים בירידה לפני הפתיחה אחרי הדיווח על הכנסות OpenAI, קוספי ננעל בירידה של <bdi>5%</bdi>, והנפט יורד. התשואות יציבות לפני דוח התעסוקה, והעלאת ריבית ב־<bdi>9</bdi> בדצמבר מתומחרת בכ־<bdi>91%</bdi>.",
-  "en": "Nasdaq futures are leading lower before the open after the OpenAI revenue report, the Kospi closed down <bdi>5%</bdi>, and oil is lower. Yields are steady ahead of the jobs report, and a <bdi>9</bdi> December rate hike is about <bdi>91%</bdi> priced."
+  "he": "חוזי הנאסד״ק מובילים בירידה לפני הפתיחה אחרי הדיווח על הכנסות OpenAI, קוספי ננעל בירידה של <bdi>5%</bdi>, והנפט יורד. המשרות ירדו ב־<bdi>6</bdi> אלף, ונתון חלש מקל על סיכון ההעלאה שמתומחרת ל־<bdi>9</bdi> בדצמבר.",
+  "en": "Nasdaq futures are leading lower before the open after the OpenAI revenue report, the Kospi closed down <bdi>5%</bdi>, and oil is lower. Payrolls fell by <bdi>6,000</bdi>, and a weak print eases hike risk against a hike about <bdi>91%</bdi> priced for <bdi>9</bdi> December."
  },
  "clock": {
   "he": "שעת המהדורה <bdi>15:45</bdi> בישראל (<bdi>08:45 ET</bdi>)",
@@ -528,8 +528,8 @@ DJ.edition(
  },
  "markets": {
   "asof": {
-   "he": "יום שישי <bdi>4</bdi> בדצמבר · לפני הפתיחה בוול סטריט",
-   "en": "Friday 4 December · before the Wall Street open"
+   "he": "יום שישי <bdi>4</bdi> בדצמבר · נכון ל־<bdi>15:30</bdi> בישראל, הנתון פורסם: המשרות ירדו ב־<bdi>6</bdi> אלף (צפי <bdi>+90</bdi> אלף), אבטלה <bdi>4.0%</bdi> (צפי <bdi>4.1%</bdi>), שכר שעתי <bdi>+0.2%</bdi> בחודש ו־<bdi>+3.0%</bdi> בשנה (הלשכה לסטטיסטיקה של העבודה). הציטוטים מלפני הפתיחה.",
+   "en": "Friday 4 December · as of <bdi>15:30</bdi> Israel, actual released: payrolls fell by <bdi>6,000</bdi> (consensus <bdi>+90,000</bdi>), unemployment <bdi>4.0%</bdi> (consensus <bdi>4.1%</bdi>), hourly earnings <bdi>+0.2%</bdi> on the month and <bdi>+3.0%</bdi> on the year (Bureau of Labor Statistics). Quotes are from before the open."
   },
   "stamp": {
    "he": "שישי 14:59",
@@ -538,8 +538,8 @@ DJ.edition(
   "carried": false,
   "story": [
    {
-    "he": "חוזי הנאסד״ק מובילים בירידה אחרי הדיווח על הכנסות OpenAI, וקוספי ננעל בירידה של <bdi>5%</bdi>, בזמן שחוזי ה־S&amp;P <bdi>500</bdi> יורדים רק בכ־<bdi>0.5%</bdi> וחוזי הדאו כמעט ללא שינוי. הנפט יורד והתשואות יציבות לפני דוח התעסוקה, והעלאת ריבית ב־<bdi>9</bdi> בדצמבר מתומחרת בכ־<bdi>91%</bdi>.",
-    "en": "Nasdaq futures are leading lower after the OpenAI revenue report, and the Kospi closed down <bdi>5%</bdi>, while S&amp;P <bdi>500</bdi> futures are only about <bdi>0.5%</bdi> lower and Dow futures are nearly flat. Oil is lower and yields are steady ahead of the jobs report, with a <bdi>9</bdi> December hike about <bdi>91%</bdi> priced."
+    "he": "חוזי הנאסד״ק מובילים בירידה אחרי הדיווח על הכנסות OpenAI, וקוספי ננעל בירידה של <bdi>5%</bdi>, בזמן שחוזי ה־S&amp;P <bdi>500</bdi> יורדים רק בכ־<bdi>0.5%</bdi> וחוזי הדאו כמעט ללא שינוי. הנפט יורד, והתשואות היו יציבות בציטוט שלפני דוח התעסוקה. המשרות ירדו ב־<bdi>6</bdi> אלף, ונתון חלש מקל על סיכון ההעלאה שמתומחרת בכ־<bdi>91%</bdi> ל־<bdi>9</bdi> בדצמבר.",
+    "en": "Nasdaq futures are leading lower after the OpenAI revenue report, and the Kospi closed down <bdi>5%</bdi>, while S&amp;P <bdi>500</bdi> futures are only about <bdi>0.5%</bdi> lower and Dow futures are nearly flat. Oil is lower, and yields were steady on the quote taken before the jobs report. Payrolls fell by <bdi>6,000</bdi>, and a weak print eases hike risk against a hike about <bdi>91%</bdi> priced for <bdi>9</bdi> December."
    }
   ],
   "note": [
@@ -772,45 +772,45 @@ DJ.edition(
      "en": "Jobs and rates"
     },
     "headline": {
-     "he": "דוח התעסוקה ב־<bdi>15:30</bdi>, והעלאה בדצמבר מתומחרת",
-     "en": "The jobs report is at <bdi>15:30</bdi>, and a December hike is priced"
+     "he": "בנובמבר ירדו המשרות ב־<bdi>6</bdi> אלף, ונתון חלש מקל על סיכון ההעלאה",
+     "en": "November payrolls fell by <bdi>6,000</bdi>, and a weak print eases hike risk"
     },
     "bottom": {
-     "he": "דוח התעסוקה לנובמבר אמור להתפרסם ב־<bdi>15:30</bdi> בישראל, ועדיין לא יצא במועד איסוף המהדורה. סקר רויטרס צופה כ־<bdi>90</bdi> אלף משרות ואבטלה של <bdi>4.1%</bdi>, והעלאה של רבע נקודת אחוז ב־<bdi>9</bdi> בדצמבר היא התוצאה המתומחרת.",
-     "en": "The November jobs report is due at <bdi>15:30</bdi> Israel and had not been published at this edition's cutoff. A Reuters survey looks for about <bdi>90,000</bdi> jobs and unemployment of <bdi>4.1%</bdi>, and a quarter-point hike on <bdi>9</bdi> December is the priced outcome."
+     "he": "דוח התעסוקה לנובמבר הראה ירידה של <bdi>6</bdi> אלף משרות מול צפי לעלייה של <bdi>90</bdi> אלף, והאבטלה ירדה ל־<bdi>4.0%</bdi>.",
+     "en": "November payrolls fell by <bdi>6,000</bdi>, against a gain of <bdi>90,000</bdi> expected, and unemployment dipped to <bdi>4.0%</bdi>."
     },
     "facts": [
      {
-      "he": "רויטרס, סקר כלכלנים: תוספת של <bdi>90,000</bdi> משרות בנובמבר אחרי <bdi>165,000</bdi> באוקטובר. הטווח <bdi>50,000</bdi> עד <bdi>210,000</bdi>. האבטלה צפויה להישאר <bdi>4.1%</bdi>.",
-      "en": "Reuters, a survey of economists: a gain of <bdi>90,000</bdi> jobs in November after <bdi>165,000</bdi> in October. The range is <bdi>50,000</bdi> to <bdi>210,000</bdi>. Unemployment is expected to stay at <bdi>4.1%</bdi>."
+      "he": "הלשכה לסטטיסטיקה של העבודה: בנובמבר ירדו המשרות ב־<bdi>6,000</bdi>, מול צפי רויטרס לתוספת של <bdi>90,000</bdi> (דאו ג'ונס ב־CNBC: <bdi>+86,000</bdi>). אוקטובר תוקן ל־<bdi>+144,000</bdi> מ־<bdi>+165,000</bdi>, וספטמבר ל־<bdi>+3,000</bdi> מ־<bdi>+60,000</bdi>. ספטמבר ואוקטובר יחד נמוכים ב־<bdi>78,000</bdi> מהדיווח הקודם.",
+      "en": "Bureau of Labor Statistics: payrolls fell by <bdi>6,000</bdi> in November, versus a Reuters consensus of <bdi>+90,000</bdi> (Dow Jones on CNBC: <bdi>+86,000</bdi>). October was revised to <bdi>+144,000</bdi> from <bdi>+165,000</bdi>, and September to <bdi>+3,000</bdi> from <bdi>+60,000</bdi>. September and October together are <bdi>78,000</bdi> lower than previously reported."
      },
      {
-      "he": "CNBC, קונצנזוס דאו ג'ונס: <bdi>+86,000</bdi> משרות, אבטלה <bdi>4.1%</bdi>, ושכר שעתי ממוצע <bdi>+0.3%</bdi> לעומת החודש הקודם ו־<bdi>+3.0%</bdi> לעומת השנה הקודמת.",
-      "en": "CNBC, the Dow Jones consensus: <bdi>+86,000</bdi> jobs, unemployment <bdi>4.1%</bdi>, and average hourly earnings <bdi>+0.3%</bdi> on the month and <bdi>+3.0%</bdi> on the year."
+      "he": "האבטלה <bdi>4.0%</bdi> מול צפי <bdi>4.1%</bdi>. השכר השעתי הממוצע עלה ב־<bdi>0.2%</bdi> בחודש (צפי <bdi>+0.3%</bdi>) וב־<bdi>3.0%</bdi> בשנה (צפי <bdi>+3.0%</bdi>), ל־<bdi>38.10</bdi> דולר.",
+      "en": "Unemployment was <bdi>4.0%</bdi>, versus a consensus of <bdi>4.1%</bdi>. Average hourly earnings rose <bdi>0.2%</bdi> on the month (consensus <bdi>+0.3%</bdi>) and <bdi>3.0%</bdi> on the year (consensus <bdi>+3.0%</bdi>), to $<bdi>38.10</bdi>."
      },
      {
-      "he": "CNBC, <bdi>04:51 ET</bdi> (<bdi>11:51</bdi> בישראל), לפי כלי FedWatch של CME: כ־<bdi>91.5%</bdi> להעלאה של <bdi>25</bdi> נקודות בסיס ב־<bdi>9</bdi> בדצמבר, ו־<bdi>8.5%</bdi> להעלאה של <bdi>50</bdi> נקודות בסיס. טווח הריבית עכשיו <bdi>3.75%</bdi> עד <bdi>4%</bdi>.",
-      "en": "CNBC, <bdi>04:51 ET</bdi> (<bdi>11:51</bdi> Israel), citing CME FedWatch: about <bdi>91.5%</bdi> for a <bdi>25</bdi> bp hike on <bdi>9</bdi> December, and <bdi>8.5%</bdi> for a <bdi>50</bdi> bp hike. The target range is now <bdi>3.75%</bdi> to <bdi>4%</bdi>."
+      "he": "CNBC, <bdi>04:51 ET</bdi> (<bdi>11:51</bdi> בישראל), לפני הפרסום, לפי כלי FedWatch של CME: כ־<bdi>91.5%</bdi> להעלאה של <bdi>25</bdi> נקודות בסיס ב־<bdi>9</bdi> בדצמבר, ו־<bdi>8.5%</bdi> להעלאה של <bdi>50</bdi> נקודות בסיס. טווח הריבית עכשיו <bdi>3.75%</bdi> עד <bdi>4%</bdi>.",
+      "en": "CNBC, <bdi>04:51 ET</bdi> (<bdi>11:51</bdi> Israel), before the release, citing CME FedWatch: about <bdi>91.5%</bdi> for a <bdi>25</bdi> bp hike on <bdi>9</bdi> December, and <bdi>8.5%</bdi> for a <bdi>50</bdi> bp hike. The target range is now <bdi>3.75%</bdi> to <bdi>4%</bdi>."
      },
      {
-      "he": "טראמפ אמר שיו״ר הפד קווין וורש התקשר אליו ואמר שלא ראה כלכלה כזאת. טראמפ אמר שהחלק הפחות נוח הוא שוורש יטען שצריך להעלות את הריבית, וטראמפ עצמו קרא להוריד אותה. כך CNBC מיום חמישי. רויטרס דיווחה ביום שישי שטראמפ מצפה שוורש ישתמש בנתונים החזקים כדי לטעון להעלאה.",
-      "en": "Trump said Fed Chair Kevin Warsh called him and said he had never seen an economy like this. Trump said the uncomfortable part is that Warsh will argue rates have to rise, while Trump himself called for cuts, CNBC reported on Thursday. On Friday Reuters reported that Trump expects Warsh to use the strong data to argue for a hike."
+      "he": "טראמפ אמר שיו״ר הפד קווין וורש התקשר אליו ואמר שלא ראה כלכלה כזאת. טראמפ אמר שהחלק הפחות נוח הוא שוורש יטען שצריך להעלות את הריבית, וטראמפ עצמו קרא להוריד אותה. כך CNBC מיום חמישי. רויטרס דיווחה ביום שישי, לפני הפרסום, שטראמפ מצפה שוורש ישתמש בנתונים החזקים כדי לטעון להעלאה.",
+      "en": "Trump said Fed Chair Kevin Warsh called him and said he had never seen an economy like this. Trump said the uncomfortable part is that Warsh will argue rates have to rise, while Trump himself called for cuts, CNBC reported on Thursday. On Friday, before the release, Reuters reported that Trump expects Warsh to use the strong data to argue for a hike."
      }
     ],
     "why": {
-     "he": "נתון חזק יותר מוסיף לנימוק להעלאה. נתון חלש יותר מקל על סיכון ההעלאה. ההחלטה עצמה ביום רביעי ב־<bdi>21:00</bdi> בישראל.",
-     "en": "A stronger figure adds to the case for a hike. A weaker figure eases hike risk. The decision itself is Wednesday at <bdi>21:00</bdi> Israel."
+     "he": "העלאה של <bdi>25</bdi> נקודות בסיס ב־<bdi>9</bdi> בדצמבר מתומחרת בכ־<bdi>91.5%</bdi> בקריאה שלפני הפרסום, ונתון חלש מקל על סיכון ההעלאה. ההחלטה עצמה ביום רביעי ב־<bdi>21:00</bdi> בישראל.",
+     "en": "A <bdi>25</bdi> bp hike on <bdi>9</bdi> December was about <bdi>91.5%</bdi> priced on the reading from before the release, and a weak print eases hike risk. The decision itself is Wednesday at <bdi>21:00</bdi> Israel."
     },
     "flags": [
      {
-      "he": "הנתון עצמו לא פורסם במועד האיסוף. <bdi>91.5%</bdi> ו־<bdi>8.5%</bdi> הם הקריאה של CNBC לכלי FedWatch, לא עמוד של CME. השיחה היא תיאור של טראמפ; הפד סירב להגיב, לפי CNBC.",
-      "en": "The figure itself was not published at cutoff. The <bdi>91.5%</bdi> and <bdi>8.5%</bdi> are CNBC's reading of FedWatch, not a CME page. The call is Trump's account; the Fed declined to comment, CNBC reported."
+      "he": "הלשכה כתבה שהשינוי של <bdi>6</bdi> אלף הוא כמעט ללא שינוי. תגובת החוזים בדקה הראשונה, והתמחור אחרי הפרסום, לא אומתו. <bdi>91.5%</bdi> ו־<bdi>8.5%</bdi> הם הקריאה של CNBC לכלי FedWatch בשעה <bdi>04:51 ET</bdi>, לפני הנתון, לא עמוד של CME. השיחה היא תיאור של טראמפ; הפד סירב להגיב, לפי CNBC.",
+      "en": "The Bureau described the change of <bdi>6,000</bdi> as essentially unchanged. The first-minute futures reaction and any repricing after the release were not verified. The <bdi>91.5%</bdi> and <bdi>8.5%</bdi> are CNBC's reading of FedWatch at <bdi>04:51 ET</bdi>, before the release, not a CME page. The call is Trump's account; the Fed declined to comment, CNBC reported."
      }
     ],
     "confidence": "confirmed",
     "source": {
-     "he": "רויטרס ו־CNBC",
-     "en": "Reuters and CNBC"
+     "he": "הלשכה לסטטיסטיקה של העבודה, רויטרס ו־CNBC",
+     "en": "Bureau of Labor Statistics, Reuters and CNBC"
     },
     "time": "15:30",
     "date": {
@@ -818,6 +818,13 @@ DJ.edition(
      "en": "4 December"
     },
     "links": [
+     {
+      "label": {
+       "he": "הלשכה לסטטיסטיקה של העבודה, דוח התעסוקה, <bdi>4</bdi> בדצמבר 2026",
+       "en": "Bureau of Labor Statistics, Employment Situation, Dec 4, 2026"
+      },
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+     },
      {
       "label": {
        "he": "רויטרס (Investing.com), <bdi>4</bdi> בדצמבר 2026",
@@ -1453,10 +1460,13 @@ DJ.edition(
       "he": "דוח התעסוקה בארה״ב, נובמבר",
       "en": "US jobs report, November"
      },
-     "status": "unavailable",
+     "result": {
+      "he": "בנובמבר ירדו המשרות ב־<bdi>6</bdi> אלף, האבטלה ירדה ל־<bdi>4.0%</bdi>, והשכר השעתי עלה ב־<bdi>0.2%</bdi> בחודש וב־<bdi>3.0%</bdi> בשנה, ל־<bdi>38.10</bdi> דולר. פורסם ב־<bdi>15:30</bdi> בישראל. <a href=\"https://www.bls.gov/news.release/empsit.nr0.htm\">הלשכה לסטטיסטיקה של העבודה</a> (<bdi>USDL-26-1747</bdi>).",
+      "en": "Payrolls fell by <bdi>6,000</bdi> in November, unemployment dipped to <bdi>4.0%</bdi>, and average hourly earnings rose <bdi>0.2%</bdi> on the month and <bdi>3.0%</bdi> on the year, to $<bdi>38.10</bdi>. Released at <bdi>15:30</bdi> Israel. <a href=\"https://www.bls.gov/news.release/empsit.nr0.htm\">Bureau of Labor Statistics</a> (<bdi>USDL-26-1747</bdi>)."
+     },
      "detail": {
-      "he": "הפרסום ב־<bdi>15:30</bdi> בישראל (<bdi>08:30 ET</bdi>). במועד האיסוף הנתון עדיין לא פורסם. סקר רויטרס: כ־<bdi>90</bdi> אלף משרות, אבטלה <bdi>4.1%</bdi>, קודם <bdi>+165</bdi> אלף. קונצנזוס דאו ג'ונס ב־CNBC: <bdi>+86</bdi> אלף, שכר שעתי <bdi>+0.3%</bdi> בחודש ו־<bdi>+3.0%</bdi> בשנה. <a href=\"https://www.bls.gov/schedule/news_release/empsit.htm\">לוח הלשכה לסטטיסטיקה</a>.",
-      "en": "The release is at <bdi>15:30</bdi> Israel (<bdi>08:30 ET</bdi>). The figure was not yet published at cutoff. Reuters survey: about <bdi>90,000</bdi> jobs, unemployment <bdi>4.1%</bdi>, prior <bdi>+165,000</bdi>. Dow Jones consensus on CNBC: <bdi>+86,000</bdi>, average hourly earnings <bdi>+0.3%</bdi> on the month and <bdi>+3.0%</bdi> on the year. <a href=\"https://www.bls.gov/schedule/news_release/empsit.htm\">Bureau of Labor Statistics calendar</a>."
+      "he": "צפי רויטרס: תוספת של <bdi>90</bdi> אלף משרות ואבטלה של <bdi>4.1%</bdi>. קונצנזוס דאו ג'ונס ב־CNBC: <bdi>+86</bdi> אלף, ושכר של <bdi>+0.3%</bdi> בחודש ו־<bdi>+3.0%</bdi> בשנה. אוקטובר תוקן ל־<bdi>+144</bdi> אלף מ־<bdi>+165</bdi> אלף, וספטמבר ל־<bdi>+3</bdi> אלף מ־<bdi>+60</bdi> אלף. נתון חלש מקל על סיכון ההעלאה.",
+      "en": "Reuters consensus: a gain of <bdi>90,000</bdi> jobs and unemployment of <bdi>4.1%</bdi>. Dow Jones consensus on CNBC: <bdi>+86,000</bdi>, and earnings of <bdi>+0.3%</bdi> on the month and <bdi>+3.0%</bdi> on the year. October was revised to <bdi>+144,000</bdi> from <bdi>+165,000</bdi>, and September to <bdi>+3,000</bdi> from <bdi>+60,000</bdi>. A weak print eases hike risk."
      }
     },
     {
