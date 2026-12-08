@@ -564,8 +564,8 @@ DJ.edition(
   "carried": false,
   "story": [
    {
-    "he": "החוזים עולים במתינות לפני הפתיחה, וחוזי הנאסד״ק מובילים בעלייה של <bdi>0.68%</bdi> אחרי התאוששות במניות הבינה המלאכותית והשבבים מיום המכירות של אתמול. ישיבת הפד בת היומיים נפתחת לקראת החלטה ביום רביעי, שבה העלאה של רבע נקודה מתומחרת, ומדד אופטימיות העסקים הקטנים לנובמבר (<bdi>95.2</bdi> מול צפי של <bdi>98.4</bdi>) יצא חלש מהצפי. בתל אביב ת״א־<bdi>35</bdi> עולה <bdi>1.65%</bdi> והשקל מתחזק בכ־<bdi>1.1%</bdi>, כשמגעי הקואליציה מתקדמים.",
-    "en": "Futures are modestly higher before the open, led by Nasdaq futures up <bdi>0.68%</bdi>, as AI and chip stocks rebound from Monday's selloff. The Fed's two-day meeting starts ahead of a Wednesday decision where a quarter-point hike is priced, and November's small-business optimism reading (<bdi>95.2</bdi> versus <bdi>98.4</bdi> expected) was weaker than expected. In Tel Aviv the TA-<bdi>35</bdi> is up <bdi>1.65%</bdi> and the shekel is about <bdi>1.1%</bdi> firmer as coalition talks advance."
+    "he": "החוזים עולים במתינות לפני הפתיחה, וחוזי הנאסד״ק מובילים בעלייה של <bdi>0.68%</bdi> אחרי התאוששות במניות הבינה המלאכותית והשבבים מיום המכירות של אתמול. ישיבת הפד בת היומיים נפתחת לקראת החלטה ביום רביעי, שבה העלאה של רבע נקודה מתומחרת, ומדד אופטימיות העסקים הקטנים לנובמבר (<bdi>95.2</bdi> מול צפי של <bdi>98.4</bdi>) יצא חלש מהצפי; ב־<bdi>15:30</bdi> גירעון הסחר לאוקטובר היה <bdi>120.3</bdi> מיליארד דולר, והפריון לרבעון השלישי תוקן ל־<bdi>+4.9%</bdi> ועלות העבודה ליחידה ל־<bdi>−2.0%</bdi>. בתל אביב ת״א־<bdi>35</bdi> עולה <bdi>1.65%</bdi> והשקל מתחזק בכ־<bdi>1.1%</bdi>, כשמגעי הקואליציה מתקדמים.",
+    "en": "Futures are modestly higher before the open, led by Nasdaq futures up <bdi>0.68%</bdi>, as AI and chip stocks rebound from Monday's selloff. The Fed's two-day meeting starts ahead of a Wednesday decision where a quarter-point hike is priced, and November's small-business optimism reading (<bdi>95.2</bdi> versus <bdi>98.4</bdi> expected) was weaker than expected; at <bdi>15:30</bdi> the October trade deficit was $<bdi>120.3</bdi> billion, and third-quarter productivity was revised to <bdi>+4.9%</bdi> with unit labour costs at <bdi>−2.0%</bdi>. In Tel Aviv the TA-<bdi>35</bdi> is up <bdi>1.65%</bdi> and the shekel is about <bdi>1.1%</bdi> firmer as coalition talks advance."
    }
   ],
   "note": [
@@ -1796,12 +1796,12 @@ DJ.edition(
       "en": "October trade balance, and the third-quarter productivity and unit-labour-cost revision"
      },
      "detail": {
-      "he": "צפי למאזן הסחר: גירעון של <bdi>119.0</bdi> מיליארד דולר, אחרי <bdi>105.0</bdi> מיליארד בספטמבר. צפי לפריון <bdi>+4.4%</bdi> ולעלות העבודה ליחידה <bdi>−1.2%</bdi>; האומדן המוקדם היה <bdi>+3.6%</bdi> ו־<bdi>−0.7%</bdi>.",
-      "en": "Trade consensus: a deficit of $<bdi>119.0</bdi> billion, after $<bdi>105.0</bdi> billion in September. Productivity consensus <bdi>+4.4%</bdi> and unit labour costs <bdi>−1.2%</bdi>; the preliminary reading was <bdi>+3.6%</bdi> and <bdi>−0.7%</bdi>."
+      "he": "צפי למאזן הסחר: גירעון של <bdi>119.0</bdi> מיליארד דולר, אחרי <bdi>105.0</bdi> מיליארד בספטמבר. צפי לפריון <bdi>+4.4%</bdi> ולעלות העבודה ליחידה <bdi>−1.2%</bdi>; האומדן המוקדם היה <bdi>+3.6%</bdi> ו־<bdi>−0.7%</bdi>. המקורות: <a href=\"https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026\">BEA</a> ו־<a href=\"https://www.bls.gov/news.release/prod2.nr0.htm\">BLS</a>.",
+      "en": "Trade consensus: a deficit of $<bdi>119.0</bdi> billion, after $<bdi>105.0</bdi> billion in September. Productivity consensus <bdi>+4.4%</bdi> and unit labour costs <bdi>−1.2%</bdi>; the preliminary reading was <bdi>+3.6%</bdi> and <bdi>−0.7%</bdi>. Sources: <a href=\"https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026\">BEA</a> and <a href=\"https://www.bls.gov/news.release/prod2.nr0.htm\">BLS</a>."
      },
      "result": {
-      "he": "פורסם ב־<bdi>15:30</bdi>; התוצאה עדיין לא אומתה.",
-      "en": "Released <bdi>15:30</bdi>; result not yet verified."
+      "he": "ב־<bdi>15:30</bdi>: גירעון הסחר באוקטובר <bdi>120.3</bdi> מיליארד דולר, מול צפי של <bdi>119.0</bdi> מיליארד; ספטמבר תוקן ל־<bdi>104.5</bdi> מיליארד (BEA ו־Census). פריון העבודה ברבעון השלישי תוקן ל־<bdi>+4.9%</bdi> (צפי <bdi>+4.4%</bdi>, אומדן מוקדם <bdi>+3.6%</bdi>), ועלות העבודה ליחידת תפוקה ל־<bdi>−2.0%</bdi> (צפי <bdi>−1.2%</bdi>, אומדן מוקדם <bdi>−0.7%</bdi>) (BLS).",
+      "en": "At <bdi>15:30</bdi>: the October trade deficit was $<bdi>120.3</bdi> billion, against a consensus of $<bdi>119.0</bdi> billion; September was revised to $<bdi>104.5</bdi> billion (BEA and Census). Third-quarter productivity was revised to <bdi>+4.9%</bdi> (consensus <bdi>+4.4%</bdi>, preliminary <bdi>+3.6%</bdi>), and unit labour costs to <bdi>−2.0%</bdi> (consensus <bdi>−1.2%</bdi>, preliminary <bdi>−0.7%</bdi>) (BLS)."
      }
     },
     {
