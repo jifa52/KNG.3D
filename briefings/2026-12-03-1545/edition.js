@@ -231,12 +231,12 @@ DJ.edition(
     },
     "facts": [
      {
-      "he": "לפי טיימס אוף ישראל וערוץ 7, השישה אמרו: ״לאור ההודעה אמש של ראש הממשלה לשעבר נפתלי בנט, ואחרי התייעצויות, החלטנו להמשיך במשא ומתן באופן עצמאי עם מפלגת ישר, כדי להקים ממשלת שינוי בראשות גדי איזנקוט.״ ההודעה באה אחרי שבנט פסל אמש ממשלת מיעוט שתישען על הרשימה המשותפת.",
-      "en": "The Times of Israel and Israel National News reported that the six said: \"In light of the statement made last night by former prime minister Naftali Bennett, and following consultations, we have decided to continue negotiations independently with the Yashar party, with the goal of forming a government of change led by Gadi Eisenkot.\" The statement followed Bennett's refusal on Wednesday to back a minority government reliant on the Joint List."
+      "he": "לפי טיימס אוף ישראל, השישה אמרו: ״לאור ההודעה אמש של ראש הממשלה לשעבר נפתלי בנט, ואחרי התייעצויות, החלטנו להמשיך במשא ומתן באופן עצמאי עם מפלגת ישר, כדי להקים ממשלת שינוי בראשות גדי איזנקוט.״ ההודעה באה אחרי שבנט פסל אמש ממשלת מיעוט שתישען על הרשימה המשותפת.",
+      "en": "The Times of Israel reported that the six said: \"In light of the statement made last night by former prime minister Naftali Bennett, and following consultations, we have decided to continue negotiations independently with the Yashar party, with the goal of forming a government of change led by Gadi Eisenkot.\" The statement followed Bennett's refusal on Wednesday to back a minority government reliant on the Joint List."
      },
      {
-      "he": "יאיר לפיד בירך על הצעד. לפי ערוץ 7 אמר: ״אני מברך את שותפיי, חברי סיעת ביחד, על עמידתם האיתנה והאמיצה. המשימה המשותפת שלנו היא להקים במהירות ממשלה בראשות גדי איזנקוט.״",
-      "en": "Yair Lapid welcomed the move. Israel National News quoted him: \"I congratulate my partners, the members of the Together faction, on their steadfast and courageous stance. Our shared mission is to swiftly form a government led by Gadi Eisenkot.\""
+      "he": "יאיר לפיד בירך על הצעד. לפי טיימס אוף ישראל אמר: ״אני מברך את שותפיי, חברי סיעת ביחד, על עמידתם האיתנה והאמיצה. המשימה המשותפת שלנו היא להקים במהירות ממשלה בראשות גדי איזנקוט.״",
+      "en": "Yair Lapid welcomed the move. The Times of Israel quoted him: \"I congratulate my partners, the members of the Together faction, on their steadfast and courageous stance. Our shared mission is to swiftly form a government led by Gadi Eisenkot.\""
      },
      {
       "he": "לפי ynet מדד ת״א־35 עלה <bdi>1.9%</bdi> ומדד ת״א־125 כ־<bdi>1.8%</bdi>. דיווח אחר שם את ת״א־35 על <bdi>1.6%</bdi>. הדולר נחלש <bdi>0.7%</bdi> ל־<bdi>3.2549</bdi> שקלים, והאירו ירד <bdi>0.86%</bdi> ל־<bdi>3.5219</bdi> שקלים.",
@@ -255,8 +255,8 @@ DJ.edition(
     ],
     "confidence": "confirmed",
     "source": {
-     "he": "טיימס אוף ישראל, ערוץ 7, ynet ואייס",
-     "en": "The Times of Israel, Israel National News, Ynet and Ice"
+     "he": "טיימס אוף ישראל, ynet ואייס",
+     "en": "The Times of Israel, Ynet and Ice"
     },
     "date": {
      "he": "<bdi>3</bdi> בדצמבר",
@@ -269,13 +269,6 @@ DJ.edition(
        "en": "The Times of Israel, Dec 3, 2026"
       },
       "url": "https://www.timesofisrael.com/liveblog_entry/bennett-faction-mks-announce-independent-coalition-talks-with-eisenkot-breaking-away-from-leader/"
-     },
-     {
-      "label": {
-       "he": "ערוץ 7, <bdi>3</bdi> בדצמבר 2026",
-       "en": "Israel National News, Dec 3, 2026"
-      },
-      "url": "https://www.israelnationalnews.com/news/437742"
      },
      {
       "label": {
