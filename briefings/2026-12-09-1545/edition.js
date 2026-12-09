@@ -1852,11 +1852,15 @@ DJ.edition(
       "en": "Wholesale inventories, October final"
      },
      "detail": {
-      "he": "מתוכנן ל־<bdi>17:00</bdi>. מלאי סיטונאי הוא הסחורה שיושבת אצל הסיטונאים. צפי <bdi>+0.9%</bdi> לחודש, קודם <bdi>+0.8%</bdi>.",
-      "en": "Scheduled for <bdi>17:00</bdi> Israel. Wholesale inventories are goods sitting with wholesalers. Consensus <bdi>+0.9%</bdi> on the month, prior <bdi>+0.8%</bdi>."
+      "he": "מלאי סיטונאי הוא הסחורה שיושבת אצל הסיטונאים. צפי <bdi>+0.9%</bdi> לחודש. ספטמבר (מעודכן) <bdi>+0.8%</bdi>.",
+      "en": "Wholesale inventories are goods sitting with wholesalers. Consensus <bdi>+0.9%</bdi> on the month. September (revised) <bdi>+0.8%</bdi>."
      },
      "time": "17:00",
-     "et": "10:00"
+     "et": "10:00",
+     "result": {
+      "he": "ב־<bdi>17:00</bdi> בישראל: מלאי הסיטונאים באוקטובר, קריאה סופית, עלה ב־<bdi>1.0%</bdi> מהחודש הקודם, לעומת אומדן מוקדם של <bdi>+0.9%</bdi>. <a href=\"https://www.census.gov/wholesale/current/\">לשכת המפקד האמריקאית</a>.",
+      "en": "At <bdi>17:00</bdi> Israel: October wholesale inventories, final reading, rose <bdi>1.0%</bdi> from the previous month, revised up from the advance estimate of <bdi>+0.9%</bdi>. <a href=\"https://www.census.gov/wholesale/current/\">US Census Bureau</a>."
+     }
     },
     {
      "date": "2026-12-09",
@@ -1865,11 +1869,15 @@ DJ.edition(
       "en": "Existing home sales, November"
      },
      "detail": {
-      "he": "מתוכנן ל־<bdi>17:00</bdi>. מכירות בתים קיימים הן דירות ובתים שכבר עמדו, לא בנייה חדשה. צפי <bdi>3.65</bdi> מיליון בקצב שנתי, קודם <bdi>3.75</bdi> מיליון.",
-      "en": "Scheduled for <bdi>17:00</bdi> Israel. Existing home sales are homes already built, not new construction. Consensus <bdi>3.65</bdi> million at an annual rate, prior <bdi>3.75</bdi> million."
+      "he": "מכירות בתים קיימים הן דירות ובתים שכבר עמדו, לא בנייה חדשה. צפי <bdi>3.65</bdi> מיליון בקצב שנתי. אוקטובר עודכן ל־<bdi>3.72</bdi> מיליון. הקריאה החלשה מהצפי מקלה על לחץ ההעלאה.",
+      "en": "Existing home sales are homes already built, not new construction. Consensus <bdi>3.65</bdi> million at an annual rate. October was revised to <bdi>3.72</bdi> million. The weaker-than-expected reading eases hike pressure."
      },
      "time": "17:00",
-     "et": "10:00"
+     "et": "10:00",
+     "result": {
+      "he": "ב־<bdi>17:00</bdi> בישראל: מכירות הבתים הקיימים בנובמבר ירדו ב־<bdi>6.2%</bdi> מהחודש הקודם, לקצב שנתי של <bdi>3.49</bdi> מיליון, הנמוך ביותר מאז יולי 2010, ו־<bdi>14.7%</bdi> פחות מאשר לפני שנה. <a href=\"https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales\">איגוד המתווכים האמריקאי (NAR)</a>. <a href=\"https://www.streetinsider.com/Reuters/US+existing+home+sales+drop+to+nearly+16-12-year+low+in+November/27455490.html\">רויטרס</a>.",
+      "en": "At <bdi>17:00</bdi> Israel: November existing home sales fell <bdi>6.2%</bdi> from the previous month to a seasonally adjusted annual rate of <bdi>3.49</bdi> million, the lowest since July 2010, and <bdi>14.7%</bdi> below a year earlier. <a href=\"https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales\">National Association of Realtors</a>. <a href=\"https://www.streetinsider.com/Reuters/US+existing+home+sales+drop+to+nearly+16-12-year+low+in+November/27455490.html\">Reuters</a>."
+     }
     },
     {
      "date": "2026-12-09",
