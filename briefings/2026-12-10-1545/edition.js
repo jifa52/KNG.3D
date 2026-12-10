@@ -7,12 +7,12 @@ DJ.edition(
  "et": "08:45",
  "slot": "markets",
  "headline": {
-  "he": "מדד המחירים לצרכן ב־<bdi>15:30</bdi>: צפי לכותרת רכה, והליבה היא מה שחשוב",
-  "en": "CPI at <bdi>15:30</bdi> Israel: a soft headline is expected, and the core is what matters"
+  "he": "מדד המחירים לצרכן ירד <bdi>0.1%</bdi> בנובמבר, והליבה עלתה <bdi>0.2%</bdi> — בקו עם הצפי",
+  "en": "CPI fell <bdi>0.1%</bdi> in November and the core rose <bdi>0.2%</bdi>, in line with the forecast"
  },
  "summary": {
-  "he": "החוזים יורדים לפני הפתיחה, אחרי העלאת הריבית של הפד והאות להמשך ב־<bdi>2027</bdi>, ולפני מדד המחירים ב־<bdi>15:30</bdi>. תל אביב כמעט ללא שינוי לקראת הצבעת האמון הערב.",
-  "en": "Futures are lower before the open, after the Fed's hike and its signal of more increases in <bdi>2027</bdi>, ahead of the <bdi>15:30</bdi> inflation report. Tel Aviv is nearly flat into this evening's confidence vote."
+  "he": "החוזים יורדים לפני הפתיחה, אחרי העלאת הריבית של הפד והאות להמשך ב־<bdi>2027</bdi>. מדד המחירים לנובמבר ירד <bdi>0.1%</bdi> והליבה עלתה <bdi>0.2%</bdi>, בקו עם הצפי, ותל אביב כמעט ללא שינוי לקראת הצבעת האמון.",
+  "en": "Futures are lower before the open, after the Fed's hike and its signal of more increases in <bdi>2027</bdi>. November consumer prices fell <bdi>0.1%</bdi> and the core rose <bdi>0.2%</bdi>, in line with the forecast, and Tel Aviv is nearly flat into this evening's confidence vote."
  },
  "clock": {
   "he": "שעת המהדורה <bdi>15:45</bdi> בישראל (<bdi>08:45</bdi> ET)",
@@ -618,8 +618,8 @@ DJ.edition(
   "carried": false,
   "story": [
    {
-    "he": "החוזים בארה״ב יורדים בגל שני של דאגה: העלאת הריבית של הפד והאות לעוד העלאות ב־<bdi>2027</bdi>, וגם חשש ממימון תשתיות הבינה המלאכותית, לפני מדד מחירים שצפוי להראות ירידה בכותרת. בירקנשטוק ואדובי יורדות על תחזיות חלשות, וברודקום כמעט לא זזה אחרי שהעלתה את תחזית שבבי ה־AI. תל אביב שטוחה עד ירידה קלה לקראת הצבעת האמון בממשלה הערב.",
-    "en": "US futures are lower on a second leg of worry: the Fed's hike and its signal of more increases in <bdi>2027</bdi>, plus an AI-financing scare, ahead of an inflation report expected to show a dip in headline prices. Birkenstock and Adobe fall on weak guidance, while Broadcom barely moves after raising its AI-chip forecast. Tel Aviv is flat to slightly lower ahead of this evening's government confidence vote."
+    "he": "החוזים בארה״ב יורדים בגל שני של דאגה: העלאת הריבית של הפד והאות לעוד העלאות ב־<bdi>2027</bdi>, וגם חשש ממימון תשתיות הבינה המלאכותית, לפני מדד מחירים שצפוי להראות ירידה בכותרת. בירקנשטוק ואדובי יורדות על תחזיות חלשות, וברודקום כמעט לא זזה אחרי שהעלתה את תחזית שבבי ה־AI. תל אביב שטוחה עד ירידה קלה לקראת הצבעת האמון בממשלה הערב. מדד המחירים לצרכן לנובמבר ירד <bdi>0.1%</bdi> בחודש ועלה <bdi>3.7%</bdi> בשנה, והליבה עלתה <bdi>0.2%</bdi> בחודש, לפי הלשכה לסטטיסטיקה של העבודה.",
+    "en": "US futures are lower on a second leg of worry: the Fed's hike and its signal of more increases in <bdi>2027</bdi>, plus an AI-financing scare, ahead of an inflation report expected to show a dip in headline prices. Birkenstock and Adobe fall on weak guidance, while Broadcom barely moves after raising its AI-chip forecast. Tel Aviv is flat to slightly lower ahead of this evening's government confidence vote. The November consumer-price index fell <bdi>0.1%</bdi> on the month and rose <bdi>3.7%</bdi> on the year, and the core rose <bdi>0.2%</bdi> on the month, the Bureau of Labor Statistics said."
    }
   ],
   "note": [
@@ -742,41 +742,37 @@ DJ.edition(
      "en": "Inflation"
     },
     "headline": {
-     "he": "מדד המחירים לצרכן ב־<bdi>15:30</bdi>: צפי לכותרת רכה, והליבה היא מה שחשוב",
-     "en": "CPI at <bdi>15:30</bdi> Israel: a soft headline is expected, and the core is what matters"
+     "he": "מדד המחירים לצרכן ירד <bdi>0.1%</bdi> בנובמבר, והליבה עלתה <bdi>0.2%</bdi> — בקו עם הצפי",
+     "en": "CPI fell <bdi>0.1%</bdi> in November and the core rose <bdi>0.2%</bdi>, in line with the forecast"
     },
     "bottom": {
-     "he": "מדד המחירים לצרכן (המדד הרשמי של יוקר המחיה) לנובמבר מתוכנן ל־<bdi>15:30</bdi> בישראל. זו הקריאה הראשונה מאז העלאת הריבית של הפד. בסקר רויטרס הצפי לכותרת הוא ירידה של <bdi>0.1%</bdi> בחודש, אחרי עלייה של <bdi>0.4%</bdi>, ו־<bdi>3.7%</bdi> בשנה. הליבה, בלי מזון ואנרגיה, צפויה לעלות <bdi>0.2%</bdi> בחודש, אחרי <bdi>0.3%</bdi>.",
-     "en": "The consumer-price index for November is scheduled for <bdi>15:30</bdi> Israel. It is the first inflation reading since the Fed's hike. A Reuters poll puts the headline at <bdi>−0.1%</bdi> on the month, after <bdi>+0.4%</bdi>, and at <bdi>3.7%</bdi> on the year. Core, excluding food and energy, is expected at <bdi>+0.2%</bdi> on the month, after <bdi>+0.3%</bdi>."
+     "he": "מדד המחירים לצרכן לנובמבר ירד <bdi>0.1%</bdi> בחודש, אחרי עלייה של <bdi>0.4%</bdi> באוקטובר, ועל <bdi>3.7%</bdi> בשנה. הליבה, בלי מזון ואנרגיה, עלתה <bdi>0.2%</bdi> בחודש, אחרי <bdi>0.3%</bdi> בשלושת החודשים הקודמים, ו־<bdi>2.9%</bdi> בשנה. שני המספרים החודשיים בקו עם סקר רויטרס: כותרת <bdi>−0.1%</bdi> וליבה <bdi>+0.2%</bdi>.",
+     "en": "The November consumer-price index fell <bdi>0.1%</bdi> on the month, after rising <bdi>0.4%</bdi> in October, and rose <bdi>3.7%</bdi> on the year. Core, excluding food and energy, rose <bdi>0.2%</bdi> on the month, after <bdi>0.3%</bdi> in each of the previous three months, and <bdi>2.9%</bdi> on the year. Both monthly figures are in line with the Reuters poll: headline <bdi>−0.1%</bdi> and core <bdi>+0.2%</bdi>."
     },
     "facts": [
      {
-      "he": "טווח התחזיות לכותרת החודשית בסקר רויטרס הוא מירידה של <bdi>0.3%</bdi> עד עלייה של <bdi>0.1%</bdi>.",
-      "en": "The Reuters poll's range for the monthly headline is a drop of <bdi>0.3%</bdi> to a gain of <bdi>0.1%</bdi>."
+      "he": "הלשכה לסטטיסטיקה של העבודה: מדד הבנזין ירד <bdi>8.6%</bdi> בנובמבר, והיה התרומה הגדולה ביותר לירידה החודשית.",
+      "en": "The Bureau of Labor Statistics: the gasoline index fell <bdi>8.6%</bdi> in November and was the largest contributor to the monthly decrease."
      },
      {
-      "he": "מחיר הבנזין ירד בכ־<bdi>11%</bdi> בנובמבר, לפי נתוני ה־EIA שעליהם נשענת רויטרס.",
-      "en": "Gasoline prices fell about <bdi>11%</bdi> in November, on EIA figures cited by Reuters."
-     },
-     {
-      "he": "מורגן סטנלי, ברקליס ו־UBS רואים עכשיו לפחות שתי העלאות ב־<bdi>2027</bdi>, לפי רויטרס.",
-      "en": "Morgan Stanley, Barclays and UBS now see at least two hikes in <bdi>2027</bdi>, Reuters reported."
+      "he": "הכותרת השנתית, <bdi>3.7%</bdi>, גם היא בקו עם סקר רויטרס.",
+      "en": "The annual headline, <bdi>3.7%</bdi>, is also in line with the Reuters poll."
      }
     ],
     "why": {
-     "he": "הכותרת יכולה להיראות רכה בגלל הבנזין. ליבה חזקה יותר מוסיפה לסיכון העלאה, וליבה רכה יותר מקלה עליו.",
-     "en": "The headline can look soft because of gasoline. A stronger core adds to hike risk, and a softer core eases it."
+     "he": "ליבה של <bdi>0.2%</bdi>, בקו עם הצפי ואיטית יותר מ־<bdi>0.3%</bdi>, אינה קריאה חמה יותר. קריאה חמה יותר הייתה מוסיפה לסיכון ההעלאה; הקריאה הזו לא מוסיפה לו.",
+     "en": "A core of <bdi>0.2%</bdi>, in line with the forecast and slower than <bdi>0.3%</bdi>, is not a hotter reading. A hotter core would have added to hike risk; this one does not."
     },
     "flags": [
      {
-      "he": "הנתון עצמו לא יצא עד סגירת המהדורה. מה שכאן הוא הצפי, לא תוצאה.",
-      "en": "The figure itself was not out when this edition closed. What is here is the forecast, not a result."
+      "he": "תביעות האבטלה השבועיות, שמתפרסמות באותה שעה, לא היו זמינות במהדורה. דף משרד העבודה לא נפתח, ולא נמצא דיווח של סוכנות עם המספר.",
+      "en": "The weekly jobless claims, released at the same hour, were not available for this edition. The Labor Department page did not load, and no wire report of the number was found."
      }
     ],
-    "confidence": "likely",
+    "confidence": "confirmed",
     "source": {
-     "he": "רויטרס",
-     "en": "Reuters"
+     "he": "הלשכה לסטטיסטיקה של העבודה ו־CNBC",
+     "en": "The Bureau of Labor Statistics and CNBC"
     },
     "time": "15:30",
     "date": {
@@ -786,17 +782,24 @@ DJ.edition(
     "links": [
      {
       "label": {
-       "he": "רויטרס · <bdi>10</bdi> בדצמבר",
-       "en": "Reuters · 10 December"
+       "he": "הלשכה לסטטיסטיקה של העבודה · <bdi>10</bdi> בדצמבר",
+       "en": "Bureau of Labor Statistics · 10 December"
       },
-      "url": "https://www.investing.com/news/economy-news/lower-gasoline-prices-likely-provided-some-relief-from-us-inflation-in-november-5078156"
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
      },
      {
       "label": {
-       "he": "הלשכה לסטטיסטיקה של העבודה",
-       "en": "Bureau of Labor Statistics"
+       "he": "CNBC · <bdi>10</bdi> בדצמבר, <bdi>08:31</bdi> ET",
+       "en": "CNBC · 10 December, 08:31 ET"
       },
-      "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+     },
+     {
+      "label": {
+       "he": "רויטרס, סקר הצפי · <bdi>10</bdi> בדצמבר",
+       "en": "Reuters poll · 10 December"
+      },
+      "url": "https://www.investing.com/news/economy-news/lower-gasoline-prices-likely-provided-some-relief-from-us-inflation-in-november-5078156"
      }
     ],
     "image": {
@@ -1440,7 +1443,10 @@ DJ.edition(
       "he": "מתוכנן ל־<bdi>15:30</bdi> (<bdi>08:30</bdi> ET). צפי לכותרת: <bdi>−0.1%</bdi> בחודש ו־<bdi>3.7%</bdi> בשנה (סקר רויטרס). ליבה: <bdi>+0.2%</bdi> בחודש, קודם <bdi>+0.3%</bdi>. תביעות ראשוניות: צפי <bdi>192</bdi> אלף, קודם <bdi>181</bdi> אלף. מתמשכות: צפי <bdi>1.72</bdi> מיליון, קודם <bdi>1.73</bdi> מיליון. ליבה חמה מוסיפה לסיכון ההעלאה, ליבה רכה מקלה עליו. <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\">BLS</a> · <a href=\"https://www.dol.gov/ui/data.pdf\">משרד העבודה</a>.",
       "en": "Scheduled for <bdi>15:30</bdi> Israel (<bdi>08:30</bdi> ET). Headline consensus: <bdi>−0.1%</bdi> on the month and <bdi>3.7%</bdi> on the year (Reuters poll). Core: <bdi>+0.2%</bdi> on the month, prior <bdi>+0.3%</bdi>. Initial claims: consensus <bdi>192,000</bdi>, prior <bdi>181,000</bdi>. Continuing claims: consensus <bdi>1.72</bdi> million, prior <bdi>1.73</bdi> million. A hotter core adds to hike risk; a softer one eases it. <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\">BLS</a> · <a href=\"https://www.dol.gov/ui/data.pdf\">Labor Department</a>."
      },
-     "status": "unavailable"
+     "result": {
+      "he": "מדד נובמבר: <bdi>−0.1%</bdi> בחודש (צפי <bdi>−0.1%</bdi>), <bdi>3.7%</bdi> בשנה (צפי <bdi>3.7%</bdi>). ליבה: <bdi>+0.2%</bdi> בחודש (צפי <bdi>+0.2%</bdi>, קודם <bdi>+0.3%</bdi>), <bdi>2.9%</bdi> בשנה. מדד הבנזין ירד <bdi>8.6%</bdi>. <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\">הלשכה לסטטיסטיקה של העבודה</a>. תביעות האבטלה: המספר לא היה זמין במהדורה.",
+      "en": "November CPI: <bdi>−0.1%</bdi> on the month (consensus <bdi>−0.1%</bdi>), <bdi>3.7%</bdi> on the year (consensus <bdi>3.7%</bdi>). Core: <bdi>+0.2%</bdi> on the month (consensus <bdi>+0.2%</bdi>, prior <bdi>+0.3%</bdi>), <bdi>2.9%</bdi> on the year. The gasoline index fell <bdi>8.6%</bdi>. <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\">Bureau of Labor Statistics</a>. Jobless claims: the number was not available for this edition."
+     }
     },
     {
      "date": "2026-12-10",
