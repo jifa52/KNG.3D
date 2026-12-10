@@ -608,8 +608,8 @@ DJ.edition(
  },
  "markets": {
   "asof": {
-   "he": "חמישי <bdi>10</bdi> בדצמבר · לפני הפתיחה בוול סטריט",
-   "en": "Thursday 10 December · before the Wall Street open"
+   "he": "חמישי <bdi>10</bdi> בדצמבר · נכון ל־<bdi>15:30</bdi> בישראל, מדד המחירים ותביעות האבטלה פורסמו. הציטוטים מלפני הפרסום.",
+   "en": "Thursday 10 December · as of <bdi>15:30</bdi> IST, CPI and jobless claims actual released. Quotes are from before the print."
   },
   "stamp": {
    "he": "חמישי 14:33",
@@ -618,8 +618,8 @@ DJ.edition(
   "carried": false,
   "story": [
    {
-    "he": "החוזים בארה״ב יורדים בגל שני של דאגה: העלאת הריבית של הפד והאות לעוד העלאות ב־<bdi>2027</bdi>, וגם חשש ממימון תשתיות הבינה המלאכותית, לפני מדד מחירים שצפוי להראות ירידה בכותרת. בירקנשטוק ואדובי יורדות על תחזיות חלשות, וברודקום כמעט לא זזה אחרי שהעלתה את תחזית שבבי ה־AI. תל אביב שטוחה עד ירידה קלה לקראת הצבעת האמון בממשלה הערב. מדד המחירים לצרכן לנובמבר ירד <bdi>0.1%</bdi> בחודש ועלה <bdi>3.7%</bdi> בשנה, והליבה עלתה <bdi>0.2%</bdi> בחודש, לפי הלשכה לסטטיסטיקה של העבודה.",
-    "en": "US futures are lower on a second leg of worry: the Fed's hike and its signal of more increases in <bdi>2027</bdi>, plus an AI-financing scare, ahead of an inflation report expected to show a dip in headline prices. Birkenstock and Adobe fall on weak guidance, while Broadcom barely moves after raising its AI-chip forecast. Tel Aviv is flat to slightly lower ahead of this evening's government confidence vote. The November consumer-price index fell <bdi>0.1%</bdi> on the month and rose <bdi>3.7%</bdi> on the year, and the core rose <bdi>0.2%</bdi> on the month, the Bureau of Labor Statistics said."
+    "he": "החוזים בארה״ב, בציטוט של <bdi>14:33</bdi> לפני פרסום הנתונים, יורדים בגל שני של דאגה: העלאת הריבית של הפד והאות לעוד העלאות ב־<bdi>2027</bdi>, וגם חשש ממימון תשתיות הבינה המלאכותית. בירקנשטוק ואדובי יורדות על תחזיות חלשות, וברודקום כמעט לא זזה אחרי שהעלתה את תחזית שבבי ה־AI. תל אביב שטוחה עד ירידה קלה לקראת הצבעת האמון בממשלה הערב. מדד המחירים לצרכן לנובמבר ירד <bdi>0.1%</bdi> בחודש ועלה <bdi>3.7%</bdi> בשנה, והליבה עלתה <bdi>0.2%</bdi> בחודש, בקו עם הצפי, ותביעות ראשוניות היו <bdi>193</bdi> אלף, כמעט כצפוי.",
+    "en": "US futures, on a <bdi>14:33</bdi> Israel quote taken before the releases, are lower on a second leg of worry: the Fed's hike and its signal of more increases in <bdi>2027</bdi>, plus an AI-financing scare. Birkenstock and Adobe fall on weak guidance, while Broadcom barely moves after raising its AI-chip forecast. Tel Aviv is flat to slightly lower ahead of this evening's government confidence vote. The November consumer-price index fell <bdi>0.1%</bdi> on the month and rose <bdi>3.7%</bdi> on the year, and the core rose <bdi>0.2%</bdi> on the month, in line with the forecast, and initial claims were <bdi>193,000</bdi>, nearly as expected."
    }
   ],
   "note": [
@@ -751,28 +751,32 @@ DJ.edition(
     },
     "facts": [
      {
-      "he": "הלשכה לסטטיסטיקה של העבודה: מדד הבנזין ירד <bdi>8.6%</bdi> בנובמבר, והיה התרומה הגדולה ביותר לירידה החודשית.",
-      "en": "The Bureau of Labor Statistics: the gasoline index fell <bdi>8.6%</bdi> in November and was the largest contributor to the monthly decrease."
+      "he": "הלשכה לסטטיסטיקה של העבודה: מדד הבנזין ירד <bdi>8.6%</bdi> בנובמבר, והיה התרומה הגדולה ביותר לירידה החודשית. מדד האנרגיה ירד <bdi>4.6%</bdi> בחודש.",
+      "en": "The Bureau of Labor Statistics: the gasoline index fell <bdi>8.6%</bdi> in November and was the largest contributor to the monthly decrease. The energy index fell <bdi>4.6%</bdi> on the month."
      },
      {
-      "he": "הכותרת השנתית, <bdi>3.7%</bdi>, גם היא בקו עם סקר רויטרס.",
-      "en": "The annual headline, <bdi>3.7%</bdi>, is also in line with the Reuters poll."
+      "he": "הכותרת השנתית, <bdi>3.7%</bdi>, גם היא בקו עם סקר רויטרס, בנפרד מהליבה.",
+      "en": "The annual headline, <bdi>3.7%</bdi>, is also in line with the Reuters poll, separately from the core."
+     },
+     {
+      "he": "משרד העבודה: תביעות ראשוניות לשבוע עד <bdi>5</bdi> בדצמבר <bdi>193</bdi> אלף. תביעות ממשיכות לשבוע עד <bdi>28</bdi> בנובמבר <bdi>1.661</bdi> מיליון.",
+      "en": "The Labor Department: initial claims for the week to <bdi>5</bdi> December were <bdi>193,000</bdi>. Continuing claims for the week to <bdi>28</bdi> November were <bdi>1.661</bdi> million."
      }
     ],
     "why": {
-     "he": "ליבה של <bdi>0.2%</bdi>, בקו עם הצפי ואיטית יותר מ־<bdi>0.3%</bdi>, אינה קריאה חמה יותר. קריאה חמה יותר הייתה מוסיפה לסיכון ההעלאה; הקריאה הזו לא מוסיפה לו.",
-     "en": "A core of <bdi>0.2%</bdi>, in line with the forecast and slower than <bdi>0.3%</bdi>, is not a hotter reading. A hotter core would have added to hike risk; this one does not."
+     "he": "הליבה, בלי מזון ואנרגיה, עלתה <bdi>0.2%</bdi>, בקו עם הצפי, כך שסיכון להעלאת ריבית נוספת של הפד לא השתנה בהרבה, והירידה בכותרת נובעת בעיקר מבנזין זול. דרישות האבטלה הראשוניות כמעט כצפוי ועדיין נמוכות, ושוק העבודה יציב, מה שמשאיר את סיכון ההעלאה בעינו; תביעות ממשיכות נמוכות מהצפוי.",
+     "en": "Core, excluding food and energy, rose <bdi>0.2%</bdi>, in line with consensus, so the risk of a further Fed hike is little changed, and the headline dip is mostly cheaper gasoline. Initial claims were in line and still low, so the labour market is steady and there is no easing of hike risk; continuing claims were below consensus."
     },
     "flags": [
      {
-      "he": "תביעות האבטלה השבועיות, שמתפרסמות באותה שעה, לא היו זמינות במהדורה. דף משרד העבודה לא נפתח, ולא נמצא דיווח של סוכנות עם המספר.",
-      "en": "The weekly jobless claims, released at the same hour, were not available for this edition. The Labor Department page did not load, and no wire report of the number was found."
+      "he": "אין תגובת שוק מאומתת אחרי הפרסום. ציטוטי החוזים במהדורה הם מ־<bdi>14:33</bdi>, לפני הנתון.",
+      "en": "There is no verified market reaction after the release. Futures quotes in this edition are from <bdi>14:33</bdi> Israel, before the print."
      }
     ],
     "confidence": "confirmed",
     "source": {
-     "he": "הלשכה לסטטיסטיקה של העבודה ו־CNBC",
-     "en": "The Bureau of Labor Statistics and CNBC"
+     "he": "הלשכה לסטטיסטיקה של העבודה, CNBC ומשרד העבודה",
+     "en": "The Bureau of Labor Statistics, CNBC and the Labor Department"
     },
     "time": "15:30",
     "date": {
@@ -800,6 +804,13 @@ DJ.edition(
        "en": "Reuters poll · 10 December"
       },
       "url": "https://www.investing.com/news/economy-news/lower-gasoline-prices-likely-provided-some-relief-from-us-inflation-in-november-5078156"
+     },
+     {
+      "label": {
+       "he": "משרד העבודה · תביעות אבטלה",
+       "en": "Labor Department · unemployment insurance"
+      },
+      "url": "https://www.dol.gov/ui/data.pdf"
      }
     ],
     "image": {
@@ -1440,12 +1451,12 @@ DJ.edition(
       "en": "November consumer prices and jobless claims"
      },
      "detail": {
-      "he": "מתוכנן ל־<bdi>15:30</bdi> (<bdi>08:30</bdi> ET). צפי לכותרת: <bdi>−0.1%</bdi> בחודש ו־<bdi>3.7%</bdi> בשנה (סקר רויטרס). ליבה: <bdi>+0.2%</bdi> בחודש, קודם <bdi>+0.3%</bdi>. תביעות ראשוניות: צפי <bdi>192</bdi> אלף, קודם <bdi>181</bdi> אלף. מתמשכות: צפי <bdi>1.72</bdi> מיליון, קודם <bdi>1.73</bdi> מיליון. ליבה חמה מוסיפה לסיכון ההעלאה, ליבה רכה מקלה עליו. <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\">BLS</a> · <a href=\"https://www.dol.gov/ui/data.pdf\">משרד העבודה</a>.",
-      "en": "Scheduled for <bdi>15:30</bdi> Israel (<bdi>08:30</bdi> ET). Headline consensus: <bdi>−0.1%</bdi> on the month and <bdi>3.7%</bdi> on the year (Reuters poll). Core: <bdi>+0.2%</bdi> on the month, prior <bdi>+0.3%</bdi>. Initial claims: consensus <bdi>192,000</bdi>, prior <bdi>181,000</bdi>. Continuing claims: consensus <bdi>1.72</bdi> million, prior <bdi>1.73</bdi> million. A hotter core adds to hike risk; a softer one eases it. <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\">BLS</a> · <a href=\"https://www.dol.gov/ui/data.pdf\">Labor Department</a>."
+      "he": "צפי לכותרת: <bdi>−0.1%</bdi> בחודש, קודם <bdi>+0.4%</bdi>, ו־<bdi>3.7%</bdi> בשנה (סקר רויטרס). ליבה: צפי <bdi>+0.2%</bdi> בחודש, קודם <bdi>+0.3%</bdi>. תביעות ראשוניות: צפי <bdi>192</bdi> אלף, קודם <bdi>181</bdi> אלף. מתמשכות: צפי <bdi>1.72</bdi> מיליון; הקודם תוקן ל־<bdi>1.712</bdi> מיליון מ־<bdi>1.730</bdi> מיליון. כותרת וליבה בקו עם הצפי, כל אחת בנפרד, וסיכון ההעלאה כמעט לא השתנה. תביעות ראשוניות כמעט כצפוי ועדיין נמוכות, ומתמשכות מתחת לצפי: שוק העבודה יציב, בלי הקלה בסיכון ההעלאה.",
+      "en": "Headline consensus: <bdi>−0.1%</bdi> on the month, prior <bdi>+0.4%</bdi>, and <bdi>3.7%</bdi> on the year (Reuters poll). Core consensus: <bdi>+0.2%</bdi> on the month, prior <bdi>+0.3%</bdi>. Initial claims: consensus <bdi>192,000</bdi>, prior <bdi>181,000</bdi>. Continuing claims: consensus <bdi>1.72</bdi> million; the prior was revised to <bdi>1.712</bdi> million from <bdi>1.730</bdi> million. Headline and core each matched consensus, so hike risk is little changed. Initial claims were nearly as expected and still low, and continuing claims were below consensus: the labour market is steady, with no easing of hike risk."
      },
      "result": {
-      "he": "מדד נובמבר: <bdi>−0.1%</bdi> בחודש (צפי <bdi>−0.1%</bdi>), <bdi>3.7%</bdi> בשנה (צפי <bdi>3.7%</bdi>). ליבה: <bdi>+0.2%</bdi> בחודש (צפי <bdi>+0.2%</bdi>, קודם <bdi>+0.3%</bdi>), <bdi>2.9%</bdi> בשנה. מדד הבנזין ירד <bdi>8.6%</bdi>. <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\">הלשכה לסטטיסטיקה של העבודה</a>. תביעות האבטלה: המספר לא היה זמין במהדורה.",
-      "en": "November CPI: <bdi>−0.1%</bdi> on the month (consensus <bdi>−0.1%</bdi>), <bdi>3.7%</bdi> on the year (consensus <bdi>3.7%</bdi>). Core: <bdi>+0.2%</bdi> on the month (consensus <bdi>+0.2%</bdi>, prior <bdi>+0.3%</bdi>), <bdi>2.9%</bdi> on the year. The gasoline index fell <bdi>8.6%</bdi>. <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\">Bureau of Labor Statistics</a>. Jobless claims: the number was not available for this edition."
+      "he": "ב־<bdi>15:30</bdi> בישראל (<bdi>08:30</bdi> ET): מדד נובמבר ירד <bdi>0.1%</bdi> בחודש ועלה <bdi>3.7%</bdi> בשנה. הליבה עלתה <bdi>0.2%</bdi> בחודש ו־<bdi>2.9%</bdi> בשנה. האנרגיה ירדה <bdi>4.6%</bdi> בחודש, ומדד הבנזין ירד <bdi>8.6%</bdi>. תביעות ראשוניות לשבוע עד <bdi>5</bdi> בדצמבר: <bdi>193</bdi> אלף. תביעות ממשיכות לשבוע עד <bdi>28</bdi> בנובמבר: <bdi>1.661</bdi> מיליון. <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\">הלשכה לסטטיסטיקה של העבודה</a> · <a href=\"https://www.dol.gov/ui/data.pdf\">משרד העבודה</a>.",
+      "en": "At <bdi>15:30</bdi> Israel (<bdi>08:30</bdi> ET): November CPI fell <bdi>0.1%</bdi> on the month and rose <bdi>3.7%</bdi> on the year. Core rose <bdi>0.2%</bdi> on the month and <bdi>2.9%</bdi> on the year. Energy fell <bdi>4.6%</bdi> on the month, and the gasoline index fell <bdi>8.6%</bdi>. Initial claims for the week to <bdi>5</bdi> December: <bdi>193,000</bdi>. Continuing claims for the week to <bdi>28</bdi> November: <bdi>1.661</bdi> million. <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\">Bureau of Labor Statistics</a> · <a href=\"https://www.dol.gov/ui/data.pdf\">Labor Department</a>."
      }
     },
     {
