@@ -568,8 +568,8 @@ DJ.edition(
  },
  "markets": {
   "asof": {
-   "he": "שלישי <bdi>15</bdi> בדצמבר · לפני הפתיחה בוול סטריט",
-   "en": "Tuesday 15 December · before the Wall Street open"
+   "he": "שלישי <bdi>15</bdi> בדצמבר · נכון ל־<bdi>15:30</bdi> בישראל, הנתונים פורסמו. הציטוטים מלפני הפרסום.",
+   "en": "Tuesday 15 December · as of <bdi>15:30</bdi> IST, actual released. Quotes are from before the release."
   },
   "stamp": {
    "he": "שלישי 14:40",
@@ -863,56 +863,76 @@ DJ.edition(
      "en": "Rates"
     },
     "headline": {
-     "he": "מסלול העלאות הריבית של הפד הוא הרקע, ומדד מחירי היצרן הוא המבחן היום",
-     "en": "The Fed's rate-hike path is the backdrop, and PPI is today's test"
+     "he": "מסלול העלאות הריבית של הפד הוא הרקע, ומדד מחירי היצרן כבר פורסם",
+     "en": "The Fed's rate-hike path is the backdrop, and producer prices have printed"
     },
     "bottom": {
-     "he": "הפדרל ריזרב העלה את הריבית ברבע נקודת אחוז ב־<bdi>9</bdi> בדצמבר, ומסלול ההעלאות הזה הוא הרקע ליום המסחר.",
-     "en": "The Federal Reserve raised its policy rate by a quarter point on <bdi>9</bdi> December, and that path of hikes is the backdrop for the session."
+     "he": "מדד מחירי היצרן לנובמבר ירד <bdi>0.1%</bdi> בחודש ועלה <bdi>5.7%</bdi> בשנה, המדד בלי מזון, אנרגיה וסחר עלה <bdi>0.4%</bdi> בחודש, וסקר הייצור של שלוחת ניו יורק של הפד לדצמבר עמד על <bdi>15.9</bdi>.",
+     "en": "November final demand fell <bdi>0.1%</bdi> on the month and rose <bdi>5.7%</bdi> on the year, final demand less foods, energy and trade rose <bdi>0.4%</bdi> on the month, and the New York Fed's factory index was <bdi>15.9</bdi>."
     },
     "facts": [
      {
-      "he": "ההעלאה של <bdi>25</bdi> נקודות בסיס היא בהודעת הפד מ־<bdi>9</bdi> בדצמבר.",
-      "en": "The <bdi>25</bdi>-basis-point increase is the Federal Reserve's <bdi>9</bdi> December statement."
+      "he": "הפדרל ריזרב העלה את הריבית ב־<bdi>25</bdi> נקודות בסיס ב־<bdi>9</bdi> בדצמבר, ומסלול ההעלאות הזה הוא הרקע.",
+      "en": "The Federal Reserve raised its policy rate by <bdi>25</bdi> basis points on <bdi>9</bdi> December, and that path of hikes is the backdrop."
      },
      {
-      "he": "מדד מחירי היצרן (PPI, המחירים שגובים היצרנים) לנובמבר, וסקר אמפייר סטייט לדצמבר — סקר הייצור של שלוחת ניו יורק של הפד — פורסמו ב־<bdi>15:30</bdi>. התוצאות אינן במהדורה הזו.",
-      "en": "November producer prices, and the December Empire State survey, the New York Fed's factory poll, were released at <bdi>15:30</bdi> Israel. The results are not in this edition."
+      "he": "הסחורות ירדו <bdi>1.4%</bdi>, האנרגיה ירדה <bdi>6.8%</bdi> והבנזין ירד <bdi>15.6%</bdi>, והשירותים עלו <bdi>0.5%</bdi>. המדד בלי מזון, אנרגיה וסחר עלה גם <bdi>4.9%</bdi> בשנה, כמו באוקטובר, ואוקטובר תוקן ל־<bdi>+0.1%</bdi> בחודש.",
+      "en": "Goods fell <bdi>1.4%</bdi>, energy fell <bdi>6.8%</bdi> and gasoline fell <bdi>15.6%</bdi>, and services rose <bdi>0.5%</bdi>. The gauge excluding foods, energy and trade was also up <bdi>4.9%</bdi> on the year, the same as October, and October's monthly reading was revised to <bdi>+0.1%</bdi>."
+     },
+     {
+      "he": "מדד התעסוקה עמד על <bdi>25.0</bdi>, שיא, ומדד המחירים שהתקבלו עלה בקצב המהיר ביותר זה יותר מארבע שנים. שלוחת ניו יורק של הפד אמרה שמדד התנאים העסקיים הכלליים עלה בשמונה נקודות.",
+      "en": "The employment index was <bdi>25.0</bdi>, a record, and prices received rose at the fastest pace in more than four years. The New York Fed said the general business conditions index rose eight points."
      }
     ],
     "why": {
-     "he": "קריאה חמה יותר של מדד מחירי היצרן מוסיפה לסיכון העלאה, וקריאה רכה יותר מקלה אותו.",
-     "en": "A hotter producer-price reading would add to hike risk, and a softer one would ease it."
+     "he": "הרכות בכותרת באה מאנרגיה ומבנזין, ולכן היא לא מפחיתה את הסיכון להעלאת ריבית: המדד בלי מזון, אנרגיה וסחר ממשיך לעלות. פעילות המפעלים במדינת ניו יורק התחזקה, ומחירי המכירה עלו מהר יותר, וזה מוסיף לסיכון להעלאה.",
+     "en": "The headline softness is energy and gasoline, so it does not ease the case for another hike: the gauge without foods, energy and trade is still rising. Stronger factory activity in New York, with faster prices received, adds to the case for a hike."
     },
     "flags": [
      {
-      "he": "אין כאן מספר על הסיכוי להעלאה. תוצאת המדד אינה במהדורה.",
-      "en": "There is no figure here for the chance of a hike. The index result is not in this edition."
+      "he": "הליבה בלי מזון ואנרגיה לא אומתה. קונצנזוס של <bdi>+0.2%</bdi> בחודש ו־<bdi>5.1%</bdi> בשנה היה למדד האחר. המהדורה מדווחת רק על המדד של הלשכה בלי מזון, אנרגיה וסחר.",
+      "en": "The ex-food-and-energy core is not verified. A consensus of <bdi>+0.2%</bdi> on the month and <bdi>5.1%</bdi> on the year was for that other measure. This edition reports only the Bureau's figure excluding foods, energy and trade."
+     },
+     {
+      "he": "אין כאן מספר על הסיכוי להעלאה. תגובת החוזים בדקה הראשונה לא נקלטה. הציטוטים במהדורה הם חתך <bdi>14:40</bdi> בישראל, מלפני הפרסום.",
+      "en": "There is no figure here for the chance of a hike. The first-minute futures reaction was not captured. Quotes in this edition are the <bdi>14:40</bdi> Israel stamp, from before the release."
+     },
+     {
+      "he": "מספר קודם של <bdi>+0.3%</bdi> לאוקטובר, מבלומברג דרך TheStreet Pro, אינו הקריאה המתוקנת של הלשכה.",
+      "en": "An earlier figure of <bdi>+0.3%</bdi> for October, from Bloomberg via TheStreet Pro, is not the Bureau's revised reading."
      }
     ],
     "confidence": "confirmed",
     "source": {
-     "he": "הפדרל ריזרב ורויטרס (Investing.com)",
-     "en": "Federal Reserve and Reuters (via Investing.com)"
+     "he": "הלשכה לסטטיסטיקה של העבודה, שלוחת ניו יורק של הפד והפדרל ריזרב",
+     "en": "Bureau of Labor Statistics, the New York Fed and the Federal Reserve"
     },
+    "time": "15:30",
     "date": {
-     "he": "<bdi>9</bdi> בדצמבר",
-     "en": "<bdi>9</bdi> December"
+     "he": "<bdi>15</bdi> בדצמבר",
+     "en": "<bdi>15</bdi> December"
     },
     "links": [
+     {
+      "label": {
+       "he": "הלשכה לסטטיסטיקה של העבודה, 15 בדצמבר 2026",
+       "en": "Bureau of Labor Statistics, 15 December 2026"
+      },
+      "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+     },
+     {
+      "label": {
+       "he": "שלוחת ניו יורק של הפד, סקר אמפייר סטייט",
+       "en": "New York Fed, Empire State survey"
+      },
+      "url": "https://www.newyorkfed.org/survey/empire/empiresurvey_overview"
+     },
      {
       "label": {
        "he": "הפדרל ריזרב, 9 בדצמבר 2026",
        "en": "Federal Reserve, 9 December 2026"
       },
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-     },
-     {
-      "label": {
-       "he": "רויטרס (Investing.com), 9–10 בדצמבר 2026",
-       "en": "Reuters via Investing.com, 9–10 December 2026"
-      },
-      "url": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188"
      }
     ],
     "image": {
@@ -1240,17 +1260,33 @@ DJ.edition(
      "time": "15:30",
      "et": "08:30",
      "label": {
-      "he": "מדד מחירי היצרן בארה״ב לנובמבר, וסקר אמפייר סטייט לדצמבר",
-      "en": "US producer prices for November, and the December Empire State survey"
+      "he": "מדד מחירי היצרן בארה״ב, נובמבר",
+      "en": "US producer prices, November"
      },
-     "status": "unavailable",
      "result": {
-      "he": "פורסם ב־<bdi>15:30</bdi> — התוצאות יתווספו",
-      "en": "<bdi>15:30</bdi> release — results to be added"
+      "he": "הביקוש הסופי ירד <bdi>0.1%</bdi> בחודש ועלה <bdi>5.7%</bdi> בשנה. הביקוש הסופי בלי מזון, אנרגיה וסחר עלה <bdi>0.4%</bdi> בחודש ו־<bdi>4.9%</bdi> בשנה, כמו באוקטובר. הסחורות ירדו <bdi>1.4%</bdi> (אנרגיה <bdi>−6.8%</bdi>, בנזין <bdi>−15.6%</bdi>), והשירותים עלו <bdi>0.5%</bdi>. <a href=\"https://www.bls.gov/news.release/ppi.nr0.htm\">הלשכה לסטטיסטיקה של העבודה</a>.",
+      "en": "Final demand fell <bdi>0.1%</bdi> on the month and rose <bdi>5.7%</bdi> on the year. Final demand less foods, energy and trade rose <bdi>0.4%</bdi> on the month and <bdi>4.9%</bdi> on the year, the same as October. Goods fell <bdi>1.4%</bdi> (energy <bdi>−6.8%</bdi>, gasoline <bdi>−15.6%</bdi>) and services rose <bdi>0.5%</bdi>. <a href=\"https://www.bls.gov/news.release/ppi.nr0.htm\">Bureau of Labor Statistics</a>."
      },
      "detail": {
-      "he": "קונצנזוס: המדד הכללי <bdi>−0.2%</bdi> בחודש (<bdi>5.9%</bdi> בשנה), הליבה <bdi>+0.2%</bdi> בחודש (<bdi>5.1%</bdi> בשנה). הקודם: <bdi>+0.3%</bdi> בשתיהם. סקר אמפייר סטייט: קונצנזוס כ־<bdi>10.0</bdi>, קודם <bdi>7.8</bdi>.",
-      "en": "Consensus: headline <bdi>−0.2%</bdi> on the month (<bdi>5.9%</bdi> on the year), core <bdi>+0.2%</bdi> on the month (<bdi>5.1%</bdi> on the year). Prior: <bdi>+0.3%</bdi> for both. Empire State consensus about <bdi>10.0</bdi>, prior <bdi>7.8</bdi>."
+      "he": "קונצנזוס לכותרת: <bdi>−0.2%</bdi> בחודש ו־<bdi>5.9%</bdi> בשנה. אוקטובר תוקן ל־<bdi>+0.1%</bdi>. קונצנזוס של <bdi>+0.2%</bdi> בחודש ו־<bdi>5.1%</bdi> בשנה היה למדד בלי מזון ואנרגיה, והמדד הזה לא אומת. הרכות בכותרת באה מאנרגיה ומבנזין, ולכן היא לא מפחיתה את הסיכון להעלאת ריבית; המדד הבסיסי משאיר את הסיכון הזה על כנו.",
+      "en": "Headline consensus was <bdi>−0.2%</bdi> on the month and <bdi>5.9%</bdi> on the year. October was revised to <bdi>+0.1%</bdi>. A consensus of <bdi>+0.2%</bdi> on the month and <bdi>5.1%</bdi> on the year was for prices excluding food and energy, and that measure is not verified. The headline softness is energy and gasoline, so it does not ease hike risk; the underlying gauge keeps that risk from easing."
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "time": "15:30",
+     "et": "08:30",
+     "label": {
+      "he": "סקר אמפייר סטייט, דצמבר",
+      "en": "Empire State manufacturing survey, December"
+     },
+     "result": {
+      "he": "מדד התנאים העסקיים הכלליים עמד על <bdi>15.9</bdi>. שלוחת ניו יורק של הפד אמרה שהמדד עלה בשמונה נקודות. מדד התעסוקה <bdi>25.0</bdi>, שיא, ומדד המחירים שהתקבלו עלה בקצב המהיר ביותר זה יותר מארבע שנים. <a href=\"https://www.newyorkfed.org/survey/empire/empiresurvey_overview\">שלוחת ניו יורק של הפד</a>.",
+      "en": "The general business conditions index was <bdi>15.9</bdi>. The New York Fed said the index rose eight points. The employment index was <bdi>25.0</bdi>, a record, and prices received rose at the fastest pace in more than four years. <a href=\"https://www.newyorkfed.org/survey/empire/empiresurvey_overview\">New York Fed</a>."
+     },
+     "detail": {
+      "he": "קונצנזוס כ־<bdi>10.0</bdi> (טווח <bdi>9.5–10.3</bdi>), קודם <bdi>7.8</bdi>. הפעילות התחזקה הרבה מעבר לצפוי, ועליית המחירים המהירה יותר מוסיפה לסיכון להעלאת ריבית.",
+      "en": "Consensus was about <bdi>10.0</bdi> (range <bdi>9.5–10.3</bdi>), and the prior reading was <bdi>7.8</bdi>. Activity was far stronger than expected, and faster price increases add to the case for a hike."
      }
     },
     {
