@@ -783,8 +783,8 @@ DJ.edition(
      }
     ],
     "why": {
-     "he": "ההתאוששות עדיין זהירה: מה שהרים את הספקים, לפי הדיווח, הוא גל של פוסטים על המודל, לא נתון חדש על הוצאות או על הריבית. המזומן נפתח רק ב־<bdi>16:30</bdi>.",
-     "en": "The rebound is still tentative: what lifted the suppliers, on this account, is a round of posts about the model, not a new figure on spending or on rates. Cash opens only at <bdi>16:30</bdi> Israel."
+     "he": "ההתאוששות עדיין זהירה: מה שהרים את הספקים, לפי הדיווח, הוא גל של פוסטים על המודל, לא נתון חדש על הוצאות או על הריבית. נכתב לפני פתיחת המזומן ב־<bdi>16:30</bdi> בישראל.",
+     "en": "The rebound is still tentative: what lifted the suppliers, on this account, is a round of posts about the model, not a new figure on spending or on rates. Written before the <bdi>16:30</bdi> Israel cash open."
     },
     "flags": [
      {
@@ -1357,10 +1357,14 @@ DJ.edition(
       "he": "מדדי מנהלי הרכש המוקדמים של S&amp;P Global בארה״ב, דצמבר",
       "en": "S&amp;P Global flash US PMIs, December"
      },
+     "result": {
+      "he": "המדד המשולב ירד ל־<bdi>51.3</bdi> מ־<bdi>53.7</bdi>, השפל של תשעה חודשים; מדד התעשייה <bdi>52.2</bdi>, השירותים <bdi>51.7</bdi>. תפוקת המפעלים התכווצה לראשונה מאז מאי <bdi>2025</bdi> (<a href=\"https://www.pmi.spglobal.com/Public/Home/PressRelease/9e5e9db6495843b681ec4d76ec8be53c\">S&amp;P Global</a>).",
+      "en": "Composite output index fell to <bdi>51.3</bdi> from <bdi>53.7</bdi>, a nine-month low; manufacturing PMI <bdi>52.2</bdi>, services <bdi>51.7</bdi>. Factory output shrank for the first time since May <bdi>2025</bdi> (<a href=\"https://www.pmi.spglobal.com/Public/Home/PressRelease/9e5e9db6495843b681ec4d76ec8be53c\">S&amp;P Global</a>)."
+     },
      "detail": [
       {
-       "he": "מתוכנן ל־<bdi>16:45</bdi>",
-       "en": "Scheduled <bdi>16:45</bdi>"
+       "he": "נובמבר: תעשייה <bdi>53.8</bdi>, שירותים <bdi>53.8</bdi>. מעל <bdi>50</bdi> = צמיחה. התחזית לא נאספה. כשהשוק מתמחר העלאת ריבית בינואר, ההאטה מקלה את הלחץ להעלאה, אך מחירי התשומות עלו ל־<bdi>62.1</bdi> (רויטרס).",
+       "en": "November: manufacturing <bdi>53.8</bdi>, services <bdi>53.8</bdi>. Above <bdi>50</bdi> = growth. Consensus not sourced. With a January hike priced, slower activity eases hike pressure, but input prices rose to <bdi>62.1</bdi> (Reuters)."
       }
      ]
     },
