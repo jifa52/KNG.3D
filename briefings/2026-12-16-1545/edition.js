@@ -7,8 +7,8 @@ DJ.edition(
  "et": "08:45",
  "slot": "markets",
  "summary": {
-  "he": "חוזי הנאסד״ק מובילים התאוששות זהירה לפני הפתיחה, והנפט מתאושש משפל של ארבעה חודשים. המבחן של היום הוא מכירות הקמעונאות לנובמבר, אחרי שהפד העלה את הריבית בשבוע שעבר.",
-  "en": "Nasdaq futures are leading a tentative rebound before the open, and oil is bouncing off four-month lows. Today's test is November retail sales, after the Fed raised rates last week."
+  "he": "חוזי הנאסד״ק מובילים התאוששות זהירה לפני הפתיחה, והנפט מתאושש משפל של ארבעה חודשים. האומדן המוקדם של מכירות הקמעונאות לנובמבר נותר ללא שינוי, <bdi>0.0%</bdi> מחודש לחודש, אחרי שהפד העלה את הריבית בשבוע שעבר.",
+  "en": "Nasdaq futures are leading a tentative rebound before the open, and oil is bouncing off four-month lows. The advance estimate of November retail sales was unchanged at <bdi>0.0%</bdi> on the month, after the Fed raised rates last week."
  },
  "clock": {
   "he": "שעת המהדורה <bdi>15</bdi>:<bdi>45</bdi> בישראל (<bdi>08</bdi>:<bdi>45</bdi> ET)",
@@ -638,8 +638,8 @@ DJ.edition(
   "carried": false,
   "story": [
    {
-    "he": "חוזי הנאסד״ק, חוזים עתידיים על מחיר המדד ולא המדד עצמו, מובילים התאוששות זהירה כשמניות הקשורות לבינה מלאכותית מתייצבות, והנפט מתאושש משפל של ארבעה חודשים. המבחן של היום הוא מכירות הקמעונאות לנובמבר, מול פד שהעלה את הריבית בשבוע שעבר.",
-    "en": "Nasdaq futures, contracts on the index price rather than the index itself, lead a tentative rebound as AI-linked names steady, while oil bounces off four-month lows. Today's test is November retail sales, against a Fed that hiked last week."
+    "he": "חוזי הנאסד״ק, חוזים עתידיים על מחיר המדד ולא המדד עצמו, מובילים התאוששות זהירה כשמניות הקשורות לבינה מלאכותית מתייצבות, והנפט מתאושש משפל של ארבעה חודשים. הציטוטים במהדורה נלקחו לפני הפרסום ב־<bdi>15:30</bdi>. האומדן המוקדם של מכירות הקמעונאות לנובמבר נותר ללא שינוי, <bdi>0.0%</bdi> מחודש לחודש, אחרי שהפד העלה את הריבית בשבוע שעבר.",
+    "en": "Nasdaq futures, contracts on the index price rather than the index itself, lead a tentative rebound as AI-linked names steady, while oil bounces off four-month lows. The quotes in this edition were taken before the <bdi>15:30</bdi> release. The advance estimate of November retail sales was unchanged at <bdi>0.0%</bdi> on the month, after the Fed hiked last week."
    }
   ],
   "note": [
@@ -927,56 +927,69 @@ DJ.edition(
      "en": "Macro"
     },
     "headline": {
-     "he": "מכירות הקמעונאות בנובמבר הן מבחן הריבית של היום, אחרי העלאת הפד",
-     "en": "November retail sales are today's rate test, after the Fed's hike"
+     "he": "מכירות הקמעונאות בנובמבר נותרו ללא שינוי אחרי העלאת הפד",
+     "en": "November retail sales were unchanged after the Fed's hike"
     },
     "bottom": {
-     "he": "המבחן של היום הוא נתון המכירות הקמעונאיות של נובמבר, כמה הוציאו הצרכנים בחנויות, והוא פורסם ב־<bdi>15:30</bdi>. הפד העלה ב־<bdi>9</bdi> בדצמבר את הריבית ברבע נקודת אחוז, לטווח של <bdi>4%</bdi> עד <bdi>4.25%</bdi>. התוצאה אינה במהדורה הזו.",
-     "en": "Today's test is the November retail-sales figure, what consumers spent in stores, released at <bdi>15:30</bdi> Israel. On <bdi>9</bdi> December the Fed raised rates by a quarter of a point, to a range of <bdi>4%</bdi> to <bdi>4.25%</bdi>. The result is not in this edition."
+     "he": "האומדן המוקדם של מכירות הקמעונאות ושירותי המזון בנובמבר נותר ללא שינוי, <bdi>0.0%</bdi> מחודש לחודש (<bdi>748.7</bdi> מיליארד דולר), ועלה <bdi>6.2%</bdi> לעומת נובמבר <bdi>2025</bdi>.",
+     "en": "The advance estimate of November retail and food services sales was unchanged at <bdi>0.0%</bdi> on the month ($<bdi>748.7</bdi> billion) and up <bdi>6.2%</bdi> from November <bdi>2025</bdi>."
     },
     "facts": [
      {
-      "he": "הפרסום הוא של לשכת מפקד האוכלוסין, ב־<bdi>15:30</bdi> בישראל (<bdi>08:30</bdi> ET).",
-      "en": "The release is the Census Bureau's, at <bdi>15:30</bdi> Israel (<bdi>08:30</bdi> ET)."
+      "he": "בלי כלי רכב וחלקים המכירות נותרו <bdi>0.0%</bdi> מחודש לחודש. בלי כלי רכב ותחנות דלק הן עלו <bdi>0.7%</bdi>, ותחנות הדלק ירדו <bdi>5.3%</bdi>.",
+      "en": "Excluding motor vehicles and parts, sales were <bdi>0.0%</bdi> on the month. Excluding motor vehicles and gasoline stations, they rose <bdi>0.7%</bdi>, and gasoline stations fell <bdi>5.3%</bdi>."
      },
      {
-      "he": "בהודעת הוועדה הפדרלית לשוק הפתוח מ־<bdi>9</bdi> בדצמבר הוחלט פה אחד להעלות את טווח היעד של הריבית ברבע נקודת אחוז, ל־<bdi>4</bdi> עד <bdi>4.25</bdi> אחוז.",
-      "en": "The Federal Open Market Committee's <bdi>9</bdi> December statement, adopted <bdi>12–0</bdi>, raised the target range by a quarter of a point, to <bdi>4</bdi> to <bdi>4.25</bdi> percent."
+      "he": "אוקטובר תוקן ל־<bdi>+0.3%</bdi> מחודש לחודש מ־<bdi>+0.2%</bdi>.",
+      "en": "October was revised to <bdi>+0.3%</bdi> on the month from <bdi>+0.2%</bdi>."
+     },
+     {
+      "he": "בהודעת הוועדה הפדרלית לשוק הפתוח מ־<bdi>9</bdi> בדצמבר הוחלט פה אחד להעלות את טווח היעד של הריבית ברבע נקודת אחוז, ל־<bdi>4</bdi> עד <bdi>4.25</bdi> אחוז. ההעלאה הזו היא הרקע.",
+      "en": "The Federal Open Market Committee's <bdi>9</bdi> December statement, adopted <bdi>12–0</bdi>, raised the target range by a quarter of a point, to <bdi>4</bdi> to <bdi>4.25</bdi> percent. That hike is the backdrop."
      }
     ],
     "why": {
-     "he": "קריאה חזקה מוסיפה על הסיכון להעלאת ריבית נוספת, וקריאה חלשה מרככת את הלחץ הזה. ריבית גבוהה יותר מייקרת אשראי ושוקלת על מניות צמיחה.",
-     "en": "A strong reading adds to the risk of another rate hike, and a weak one eases that pressure. A higher rate makes credit more expensive and weighs on growth stocks."
+     "he": "ההוצאה בלי רכב ודלק עלתה, כך שהצריכה הבסיסית לא נחלשה. על רקע העלאה שכבר בוצעה, כותרת שטוחה אינה מוסיפה כשלעצמה לסיכון להעלאת ריבית נוספת.",
+     "en": "Spending excluding autos and gasoline rose, so underlying consumption did not weaken. With a hike already delivered, a flat headline does not by itself add to the risk of another increase."
     },
     "flags": [
      {
-      "he": "התוצאה אינה במהדורה הזו, והיא תתווסף. אין כאן תחזית מספרית.",
-      "en": "The result is not in this edition, and it is to be added. No numeric forecast is included."
+      "he": "הלשכה אומרת שרווח הסמך של <bdi>90%</bdi> כולל אפס. בלשונה, השינוי החודשי כמעט ללא שינוי. אוקטובר עדיין ראשוני.",
+      "en": "Census says the <bdi>90%</bdi> confidence interval includes zero. In its words, the monthly change was virtually unchanged. October is still preliminary."
+     },
+     {
+      "he": "התחזית לא נאספה, ולכן הנתון אינו נשפט מול ציפיות.",
+      "en": "Consensus was not sourced, so the print is not judged against expectations."
+     },
+     {
+      "he": "לא נקלטה תגובת חוזים לפרסום. הציטוטים במהדורה נלקחו לפני השעה <bdi>15:30</bdi>.",
+      "en": "No futures reaction to this release was captured. Quotes in this edition were taken before <bdi>15:30</bdi>."
      }
     ],
-    "confidence": "confirmed",
+    "confidence": "likely",
     "source": {
-     "he": "הפדרל ריזרב ורויטרס (Investing.com)",
-     "en": "Federal Reserve and Reuters (via Investing.com)"
+     "he": "לשכת מפקד האוכלוסין והפדרל ריזרב",
+     "en": "Census Bureau and the Federal Reserve"
     },
+    "time": "15:30",
     "date": {
-     "he": "<bdi>9</bdi> בדצמבר",
-     "en": "9 December"
+     "he": "<bdi>16</bdi> בדצמבר",
+     "en": "16 December"
     },
     "links": [
+     {
+      "label": {
+       "he": "לשכת מפקד האוכלוסין, אומדן מוקדם, <bdi>16</bdi> בדצמבר <bdi>2026</bdi>",
+       "en": "Census Bureau advance estimate, 16 December 2026"
+      },
+      "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+     },
      {
       "label": {
        "he": "הפדרל ריזרב, הודעת הריבית, <bdi>9</bdi> בדצמבר <bdi>2026</bdi>",
        "en": "Federal Reserve statement, 9 December 2026"
       },
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-     },
-     {
-      "label": {
-       "he": "רויטרס (Investing.com), <bdi>9</bdi> בדצמבר <bdi>2026</bdi>",
-       "en": "Reuters via Investing.com, 9 December 2026"
-      },
-      "url": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188"
      }
     ],
     "image": {
@@ -1326,9 +1339,15 @@ DJ.edition(
       "en": "US retail sales, November"
      },
      "result": {
-      "he": "פורסם ב־<bdi>15:30</bdi> — התוצאות יתווספו",
-      "en": "<bdi>15:30</bdi> release — results to be added"
-     }
+      "he": "האומדן המוקדם: ללא שינוי, <bdi>0.0%</bdi> מחודש לחודש (<bdi>748.7</bdi> מיליארד דולר); עלייה של <bdi>6.2%</bdi> לעומת נובמבר <bdi>2025</bdi> (<a href=\"https://www.census.gov/retail/marts/www/marts_current.pdf\">לשכת מפקד האוכלוסין</a>).",
+      "en": "Advance estimate: unchanged, <bdi>0.0%</bdi> m/m ($<bdi>748.7bn</bdi>); up <bdi>6.2%</bdi> from November <bdi>2025</bdi> (<a href=\"https://www.census.gov/retail/marts/www/marts_current.pdf\">Census Bureau</a>)."
+     },
+     "detail": [
+      {
+       "he": "אוקטובר תוקן ל־<bdi>+0.3%</bdi> מ־<bdi>+0.2%</bdi>. בלי רכב ודלק: <bdi>+0.7%</bdi>. התחזית לא נאספה.",
+       "en": "October revised to <bdi>+0.3%</bdi> from <bdi>+0.2%</bdi>. Excluding autos and gasoline: <bdi>+0.7%</bdi>. Consensus not sourced."
+      }
+     ]
     },
     {
      "date": "2026-12-16",
