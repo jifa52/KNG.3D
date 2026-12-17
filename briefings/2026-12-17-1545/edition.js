@@ -7,8 +7,8 @@ DJ.edition(
  "et": "08:45",
  "slot": "markets",
  "summary": {
-  "he": "חוזי וול סטריט גבוהים יותר לפני הפתיחה, ביום שני של עליות במניות השבבים, והנפט ממשיך להתאושש אחרי תקיפות מכליות ביום רביעי. בנק אנגליה הותיר את הריבית, והחלטת הבנק האירופי ונתוני הדיור בארה״ב יתווספו.",
-  "en": "Wall Street futures are higher before the open on a second day of gains for chip stocks, and oil is still recovering after Wednesday's tanker attacks. The Bank of England held rates, and the ECB decision and the US housing figures are still to be added."
+  "he": "חוזי וול סטריט גבוהים יותר לפני הפתיחה, ביום שני של עליות במניות השבבים, והנפט ממשיך להתאושש אחרי תקיפות מכליות ביום רביעי. בנק אנגליה הותיר את הריבית, הבנק האירופי העלה את ריבית הפיקדון ל־<bdi>2.75%</bdi>, והתחלות הבנייה בנובמבר היו <bdi>1.191</bdi> מיליון.",
+  "en": "Wall Street futures are higher before the open on a second day of gains for chip stocks, and oil is still recovering after Wednesday's tanker attacks. The Bank of England held rates, the ECB raised its deposit rate to <bdi>2.75%</bdi>, and November housing starts were <bdi>1.191</bdi> million."
  },
  "clock": {
   "he": "שעת המהדורה <bdi>15</bdi>:<bdi>45</bdi> בישראל (<bdi>08</bdi>:<bdi>45</bdi> ET)",
@@ -634,8 +634,8 @@ DJ.edition(
   "carried": false,
   "story": [
    {
-    "he": "חוזי וול סטריט מצביעים על יום שני של עליות כשהמשקיעים חוזרים למסחר בבינה מלאכותית ובשבבים, והנפט ממשיך להתאושש על רקע תקיפות מכליות. בנק אנגליה הותיר את הריבית במפתיע; בהחלטת הבנק האירופי התוצאה תתווסף, ונתונים אמריקאיים מגיעים לפני הפתיחה.",
-    "en": "Wall Street futures point to a second day of gains as investors return to the AI and chip trade, while oil extends its rebound on tanker attacks. The Bank of England unexpectedly held rates; the ECB decision, with the result to be added, and US data follow before the open."
+    "he": "חוזי וול סטריט מצביעים על יום שני של עליות כשהמשקיעים חוזרים למסחר בבינה מלאכותית ובשבבים, והנפט ממשיך להתאושש על רקע תקיפות מכליות. בנק אנגליה הותיר את הריבית במפתיע; הבנק האירופי העלה את ריבית הפיקדון ל־<bdi>2.75%</bdi>, ונתוני ארה״ב היו מעורבים: תביעות האבטלה החדשות ירדו, בעוד התחלות הבנייה ומדד פילדלפיה החטיאו את התחזיות.",
+    "en": "Wall Street futures point to a second day of gains as investors return to the AI and chip trade, while oil extends its rebound on tanker attacks. The Bank of England unexpectedly held rates; the ECB raised its deposit rate to <bdi>2.75%</bdi>, and US data were mixed: jobless claims fell, while housing starts and the Philly Fed index missed forecasts."
    }
   ],
   "note": [
@@ -907,41 +907,49 @@ DJ.edition(
      "en": "Rates"
     },
     "headline": {
-     "he": "בנק אנגליה הפתיע והותיר את הריבית על <bdi>4%</bdi>",
-     "en": "Bank of England surprises and holds Bank Rate at <bdi>4%</bdi>"
+     "he": "בנק אנגליה הותיר את הריבית על <bdi>4%</bdi> בפיצול <bdi>5</bdi>–<bdi>4</bdi>, בניגוד לצפוי; הבנק האירופי העלה את ריבית הפיקדון ל־<bdi>2.75%</bdi>",
+     "en": "Bank of England holds at <bdi>4%</bdi> in a <bdi>5–4</bdi> split, against expectations; ECB raises its deposit rate to <bdi>2.75%</bdi>"
     },
     "bottom": {
-     "he": "הוועדה המוניטרית הצביעה <bdi>5</bdi>–<bdi>4</bdi> להותיר את ריבית הבסיס על <bdi>4%</bdi>. בסקר המשתתפים בשוק של הבנק, שנסגר ב־<bdi>4</bdi> בדצמבר, החציון היה העלאה של רבע נקודה.",
-     "en": "The Monetary Policy Committee voted <bdi>5–4</bdi> to hold Bank Rate at <bdi>4%</bdi>. In the Bank's Market Participants Survey, which closed on <bdi>4</bdi> December, the median expectation had been a quarter-point rise."
+     "he": "הוועדה המוניטרית הצביעה <bdi>5</bdi>–<bdi>4</bdi> להותיר את ריבית הבסיס על <bdi>4%</bdi>, בניגוד לחציון בסקר המשתתפים בשוק של הבנק, שנסגר ב־<bdi>4</bdi> בדצמבר וצפה העלאה של רבע נקודה, והבנק המרכזי האירופי העלה את ריבית הפיקדון ב־<bdi>25</bdi> נקודות בסיס ל־<bdi>2.75%</bdi>, בתוקף מ־<bdi>23</bdi> בדצמבר, בהתאם לתצוגה המקדימה של רויטרס.",
+     "en": "The Monetary Policy Committee voted <bdi>5–4</bdi> to hold Bank Rate at <bdi>4%</bdi>, against the median in the Bank's Market Participants Survey, which closed on <bdi>4</bdi> December and had looked for a quarter-point rise, and the ECB raised the deposit facility rate by <bdi>25bp</bdi> to <bdi>2.75%</bdi>, effective <bdi>23</bdi> December, in line with the Reuters preview."
     },
     "facts": [
      {
-      "he": "ארבעה חברים הצביעו להעלות את ריבית הבסיס ברבע נקודה, ל־<bdi>4.25%</bdi>.",
-      "en": "Four members voted to raise Bank Rate by a quarter of a point, to <bdi>4.25%</bdi>."
+      "he": "ב־<bdi>9</bdi> בדצמבר העלה הפד את טווח היעד ל־<bdi>4%</bdi>–<bdi>4.25%</bdi>.",
+      "en": "On <bdi>9</bdi> December the Fed raised the target range to <bdi>4%</bdi>–<bdi>4.25%</bdi>."
      },
      {
-      "he": "החלטת הבנק האירופי ב־<bdi>15:15</bdi> — התוצאה תתווסף בעדכון. רויטרס, בתצוגה מקדימה, צפתה העלאה של רבע נקודה, השלישית השנה. זו תצוגה מקדימה בלבד.",
-      "en": "ECB decision at <bdi>15:15</bdi> — result to be added in an update. Reuters, in a preview, expected a quarter-point hike, its third this year. That is a preview only."
+      "he": "התביעות הראשוניות לדמי אבטלה לשבוע שהסתיים ב־<bdi>12</bdi> בדצמבר היו <bdi>181,000</bdi>, מול קונצנזוס של <bdi>195,000</bdi>; השבוע הקודם תוקן ל־<bdi>195,000</bdi> מ־<bdi>193,000</bdi>.",
+      "en": "Initial jobless claims for the week ending <bdi>12</bdi> December were <bdi>181,000</bdi>, against a consensus of <bdi>195,000</bdi>; the prior week was revised to <bdi>195,000</bdi> from <bdi>193,000</bdi>."
      },
      {
-      "he": "ב־<bdi>9</bdi> בדצמבר העלה הפד את טווח היעד ל־<bdi>4%</bdi>–<bdi>4.25%</bdi>. הנתונים בארה״ב ב־<bdi>15:30</bdi>, שהתוצאה שלהם תתווסף, נקראים לסיכון להעלאה נוספת: נתון חזק היה מעלה את הסיכון, ונתון חלש היה מרכך אותו.",
-      "en": "On <bdi>9</bdi> December the Fed raised the target range to <bdi>4%</bdi>–<bdi>4.25%</bdi>. The <bdi>15:30</bdi> US data, whose result is still to be added, are being read for the risk of another hike: a stronger figure would raise that risk, and a weaker one would ease it."
+      "he": "התחלות הבנייה היו <bdi>1.191</bdi> מיליון בקצב שנתי מנוכה עונתיות, מול קונצנזוס של <bdi>1.26</bdi> מיליון.",
+      "en": "Housing starts were <bdi>1.191</bdi> million at a seasonally adjusted annual rate, against a <bdi>1.26</bdi> million consensus."
+     },
+     {
+      "he": "מדד פילדלפיה לפעילות השוטפת עמד על <bdi>2.3</bdi>, מול קונצנזוס של <bdi>12.0</bdi> וקריאה קודמת של <bdi>6.3</bdi>, והוא עדיין חיובי.",
+      "en": "The Philadelphia Fed current activity index was <bdi>2.3</bdi>, against a consensus of <bdi>12.0</bdi> and a prior reading of <bdi>6.3</bdi>, and it stayed positive."
+     },
+     {
+      "he": "מחירי היבוא עלו <bdi>0.8%</bdi> מחודש לחודש ו־<bdi>9.7%</bdi> בשנה; מחירי היצוא ירדו <bdi>0.7%</bdi> מחודש לחודש.",
+      "en": "Import prices rose <bdi>0.8%</bdi> on the month and <bdi>9.7%</bdi> on the year; export prices fell <bdi>0.7%</bdi> on the month."
      }
     ],
     "why": {
-     "he": "החזקה במקום שבו השוק צפה העלאה מזיזה אג״ח, מטבעות ומניות. בארה״ב, אחרי ההעלאה שכבר בוצעה, השאלה הפתוחה היא אם הנתון של היום מוסיף לסיכון להעלאה נוספת — והמספר עצמו אינו במהדורה.",
-     "en": "A hold where the market had looked for a rise moves bonds, currencies and equities. In the United States, after a hike already delivered, the open question is whether today's figure adds to the risk of another increase — and that number is not in this edition."
+     "he": "החלטות הבנקים המרכזיים משפיעות על אג״ח, מטבעות ומניות. נתוני ארה״ב היום היו מעורבים — פחות תביעות אבטלה חדשות, אך התחלות בנייה ומדד פילדלפיה חלשים מהצפוי — ולכן אינם מצביעים לכיוון אחד על הסיכון להעלאת ריבית נוספת של הפד.",
+     "en": "Central-bank decisions move bonds, currencies and equities. Today's US figures were mixed — fewer new jobless claims, but housing starts and the Philadelphia Fed index short of forecasts — so together they do not point one way on the risk of another Fed hike."
     },
     "flags": [
      {
-      "he": "שורת הבנק האירופי היא תצוגה מקדימה של רויטרס, לא התוצאה. אין במהדורה תגובת מחירים להחלטה או לפרסומים בארה״ב, ואין הסתברות משוק החוזים.",
-      "en": "The ECB line is a Reuters preview, not the result. This edition has no price reaction to that decision or to the US releases, and no futures-market probability."
+      "he": "אין במהדורה תגובת מחירים להחלטה או לפרסומים בארה״ב, ואין הסתברות משוק החוזים. התחזית למחירי היבוא לא נאספה, ולכן אין קביעה אם הנתון גבוה או נמוך מהצפוי. לשכת מפקד האוכלוסין אומרת שהשינוי החודשי בהתחלות הבנייה אינו מובהק סטטיסטית.",
+      "en": "This edition has no price reaction to the decision or to the US releases, and no futures-market probability. Import-price consensus was not sourced, so that print is not judged against expectations. Census says the monthly change in housing starts is not statistically significant."
      }
     ],
     "confidence": "confirmed",
     "source": {
-     "he": "בנק אנגליה ו־CNBC; התצוגה המקדימה של רויטרס לחוד",
-     "en": "The Bank of England and CNBC; the Reuters preview separately"
+     "he": "בנק אנגליה ו־CNBC; הבנק המרכזי האירופי; רויטרס לתצוגה המקדימה; משרד העבודה, לשכת מפקד האוכלוסין, פד פילדלפיה ו־BLS; הפדרל ריזרב להעלאה ב־<bdi>9</bdi> בדצמבר",
+     "en": "The Bank of England and CNBC; the ECB; Reuters for the preview; the Labor Department, the Census Bureau, the Philadelphia Fed and the BLS; the Federal Reserve for the <bdi>9</bdi> December hike"
     },
     "date": {
      "he": "<bdi>17</bdi> בדצמבר",
@@ -975,6 +983,41 @@ DJ.edition(
        "en": "Federal Reserve statement, 9 December 2026"
       },
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+     },
+     {
+      "label": {
+       "he": "הבנק המרכזי האירופי, ריביות המפתח",
+       "en": "ECB key rates"
+      },
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+     },
+     {
+      "label": {
+       "he": "משרד העבודה, תביעות אבטלה",
+       "en": "Labor Department, unemployment insurance claims"
+      },
+      "url": "https://www.dol.gov/ui/data.pdf"
+     },
+     {
+      "label": {
+       "he": "לשכת מפקד האוכלוסין, התחלות בנייה, נובמבר <bdi>2026</bdi> (CB26-201)",
+       "en": "Census Bureau, housing starts, November 2026 (CB26-201)"
+      },
+      "url": "https://www.census.gov/construction/nrc/current/index.html"
+     },
+     {
+      "label": {
+       "he": "פד פילדלפיה, סקר התעשייה, דצמבר <bdi>2026</bdi>",
+       "en": "Philadelphia Fed manufacturing survey, December 2026"
+      },
+      "url": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-12"
+     },
+     {
+      "label": {
+       "he": "BLS, מחירי יבוא ויצוא, נובמבר <bdi>2026</bdi>",
+       "en": "BLS, import and export prices, November 2026"
+      },
+      "url": "https://www.bls.gov/news.release/ximpim.nr0.htm"
      }
     ],
     "image": {
@@ -1093,8 +1136,8 @@ DJ.edition(
     },
     "facts": [
      {
-      "he": "המנכ״ל אמר שהשוק \"המשיך להידרדר באופן מהותי\". התוצאות פורסמו אחרי הסגירה ב־<bdi>16</bdi> בדצמבר, לפני פרסום התחלות הבנייה של נובמבר היום.",
-      "en": "The chief executive said the market \"continued to materially deteriorate\". The results came after the close on <bdi>16</bdi> December, ahead of today's November housing-starts release."
+      "he": "המנכ״ל אמר שהשוק \"המשיך להידרדר באופן מהותי\". התוצאות פורסמו אחרי הסגירה ב־<bdi>16</bdi> בדצמבר. התחלות הבנייה בנובמבר, שפורסמו ב־<bdi>15:30</bdi> בישראל (<bdi>08:30</bdi> ET), היו <bdi>1.191</bdi> מיליון בקצב שנתי, מתחת לקונצנזוס של <bdi>1.26</bdi> מיליון (לשכת מפקד האוכלוסין).",
+      "en": "The chief executive said the market \"continued to materially deteriorate\". The results came after the close on <bdi>16</bdi> December. November housing starts, released at <bdi>15:30</bdi> Israel (<bdi>08:30</bdi> ET), came in at <bdi>1.191</bdi> million SAAR, below the <bdi>1.26</bdi> million consensus (Census)."
      }
     ],
     "why": {
@@ -1130,6 +1173,13 @@ DJ.edition(
        "en": "Yahoo Finance, 16 December 2026"
       },
       "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-sinks-8-steep-q4-222216130.html"
+     },
+     {
+      "label": {
+       "he": "לשכת מפקד האוכלוסין, התחלות בנייה, נובמבר <bdi>2026</bdi> (CB26-201)",
+       "en": "Census Bureau, housing starts, November 2026 (CB26-201)"
+      },
+      "url": "https://www.census.gov/construction/nrc/current/index.html"
      }
     ],
     "image": {
@@ -1241,9 +1291,15 @@ DJ.edition(
       "en": "ECB rate decision"
      },
      "result": {
-      "he": "פורסם — התוצאות יתווספו",
-      "en": "Released — results to be added"
-     }
+      "he": "ריבית הפיקדון הועלתה ב־<bdi>25</bdi> נקודות בסיס ל־<bdi>2.75%</bdi>, בתוקף מ־<bdi>23</bdi> בדצמבר <bdi>2026</bdi>. ריבית המימון מחדש העיקרית <bdi>2.90%</bdi>; ריבית ההלוואה השולית <bdi>3.15%</bdi>. בהתאם לתצוגה המקדימה של רויטרס על העלאה של <bdi>25</bdi> נקודות בסיס.",
+      "en": "Deposit facility rate raised <bdi>25bp</bdi> to <bdi>2.75%</bdi>, effective <bdi>23</bdi> December <bdi>2026</bdi>. Main refinancing <bdi>2.90%</bdi>; marginal lending <bdi>3.15%</bdi>. In line with the Reuters preview of a <bdi>25bp</bdi> hike."
+     },
+     "detail": [
+      {
+       "he": "הרמה הקודמת: <bdi>2.50%</bdi> מאז <bdi>16</bdi> בספטמבר <bdi>2026</bdi>. <a href=\"https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html\">ריביות הבנק המרכזי האירופי</a>.",
+       "en": "Prior level: <bdi>2.50%</bdi> since <bdi>16</bdi> September <bdi>2026</bdi>. <a href=\"https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html\">ECB key rates</a>."
+      }
+     ]
     },
     {
      "date": "2026-12-17",
@@ -1254,13 +1310,13 @@ DJ.edition(
       "en": "US housing starts and permits, November"
      },
      "result": {
-      "he": "פורסם — התוצאות יתווספו",
-      "en": "Released — results to be added"
+      "he": "התחלות הבנייה: <bdi>1,191,000</bdi> בקצב שנתי מנוכה עונתיות, <bdi>7.1%</bdi> מתחת לאוקטובר המתוקן <bdi>1,282,000</bdi>; השינוי החודשי אינו מובהק סטטיסטית. היתרי בנייה: <bdi>1,191,000</bdi> בקצב שנתי מנוכה עונתיות, <bdi>8.2%</bdi> מתחת לאוקטובר המתוקן <bdi>1,297,000</bdi>.",
+      "en": "Starts <bdi>1,191,000</bdi> SAAR, <bdi>7.1%</bdi> below revised October <bdi>1,282,000</bdi>; the monthly change is not statistically significant. Permits <bdi>1,191,000</bdi> SAAR, <bdi>8.2%</bdi> below revised October <bdi>1,297,000</bdi>."
      },
      "detail": [
       {
-       "he": "קונצנזוס שפורסם: <bdi>1.26</bdi> מיליון, בקצב שנתי מנוכה עונתיות. הנתון הקודם: <bdi>1.309</bdi> מיליון.",
-       "en": "A published consensus: <bdi>1.26</bdi> million, at a seasonally adjusted annual rate. Prior: <bdi>1.309</bdi> million."
+       "he": "קונצנזוס להתחלות: <bdi>1.26</bdi> מיליון בקצב שנתי מנוכה עונתיות. התחלות אוקטובר תוקנו ל־<bdi>1,282,000</bdi> מ־<bdi>1.309</bdi> מיליון. <a href=\"https://www.census.gov/construction/nrc/current/index.html\">לשכת מפקד האוכלוסין</a> (CB26-201).",
+       "en": "Consensus for starts: <bdi>1.26</bdi> million SAAR. October starts were revised to <bdi>1,282,000</bdi> from <bdi>1.309</bdi> million. <a href=\"https://www.census.gov/construction/nrc/current/index.html\">Census Bureau</a> (CB26-201)."
       }
      ]
     },
