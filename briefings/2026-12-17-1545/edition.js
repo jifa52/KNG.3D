@@ -628,8 +628,8 @@ DJ.edition(
    "en": "Thursday 17 December · before the Wall Street open"
   },
   "stamp": {
-   "he": "חמישי 15:21",
-   "en": "Thu 15:21"
+   "he": "חמישי 15:38",
+   "en": "Thu 15:38"
   },
   "carried": false,
   "story": [
@@ -644,92 +644,92 @@ DJ.edition(
     "en": "Futures, not the cash indexes. US stocks open at <bdi>16:30</bdi> Israel."
    },
    {
-    "he": "תל אביב, המסחר פתוח, נכון ל־<bdi>15:06</bdi>: ת״א־<bdi>35</bdi> <bdi>4,252.15</bdi> (<bdi>+0.78%</bdi>), ת״א־<bdi>125</bdi> <bdi>4,155.56</bdi> (<bdi>+0.51%</bdi>). ברנט, חוזה פברואר, <bdi>87.00</bdi> דולר נכון ל־<bdi>15:11</bdi>.",
-    "en": "Tel Aviv, session open, as of <bdi>15:06</bdi> Israel: TA-35 <bdi>4,252.15</bdi> (<bdi>+0.78%</bdi>), TA-125 <bdi>4,155.56</bdi> (<bdi>+0.51%</bdi>). Brent, the February contract, $<bdi>87.00</bdi> as of <bdi>15:11</bdi> Israel."
+    "he": "תל אביב, המסחר פתוח, נכון ל־<bdi>15:23</bdi>: ת״א־<bdi>35</bdi> <bdi>4,254.17</bdi> (<bdi>+0.82%</bdi>), ת״א־<bdi>125</bdi> <bdi>4,156.80</bdi> (<bdi>+0.54%</bdi>). ברנט, חוזה פברואר, <bdi>87.06</bdi> דולר נכון ל־<bdi>15:27</bdi>.",
+    "en": "Tel Aviv, session open, as of <bdi>15:23</bdi> Israel: TA-35 <bdi>4,254.17</bdi> (<bdi>+0.82%</bdi>), TA-125 <bdi>4,156.80</bdi> (<bdi>+0.54%</bdi>). Brent, the February contract, $<bdi>87.06</bdi> as of <bdi>15:27</bdi> Israel."
    }
   ],
   "tape": [
    {
     "sym": "ES",
     "name": "S&amp;P 500",
-    "last": "7,124.00",
+    "last": "7,116.50",
     "chg": {
      "he": "גבוה יותר",
      "en": "higher"
     },
     "dir": "up",
     "flag": {
-     "he": "חוזה, לא המדד · <bdi>15:11</bdi>",
-     "en": "Future, not the index · <bdi>15:11</bdi> Israel"
+     "he": "חוזה, לא המדד · <bdi>15:28</bdi>",
+     "en": "Future, not the index · <bdi>15:28</bdi> Israel"
     },
     "url": "https://finance.yahoo.com/quote/ES%3DF/"
    },
    {
     "sym": "NQ",
     "name": "Nasdaq 100",
-    "last": "27,026.25",
+    "last": "26,977.00",
     "chg": {
      "he": "גבוה יותר",
      "en": "higher"
     },
     "dir": "up",
     "flag": {
-     "he": "חוזה, לא המדד · <bdi>15:11</bdi>",
-     "en": "Future, not the index · <bdi>15:11</bdi> Israel"
+     "he": "חוזה, לא המדד · <bdi>15:28</bdi>",
+     "en": "Future, not the index · <bdi>15:28</bdi> Israel"
     },
     "url": "https://finance.yahoo.com/quote/NQ%3DF/"
    },
    {
     "sym": "YM",
     "name": "Dow",
-    "last": "48,660",
+    "last": "48,623",
     "chg": {
      "he": "גבוה יותר",
      "en": "higher"
     },
     "dir": "up",
     "flag": {
-     "he": "חוזה, לא המדד · <bdi>15:11</bdi>",
-     "en": "Future, not the index · <bdi>15:11</bdi> Israel"
+     "he": "חוזה, לא המדד · <bdi>15:28</bdi>",
+     "en": "Future, not the index · <bdi>15:28</bdi> Israel"
     },
     "url": "https://finance.yahoo.com/quote/YM%3DF/"
    },
    {
     "sym": "VIX",
     "name": "VIX",
-    "last": "21.85",
-    "chg": "−8.1%",
+    "last": "22.05",
+    "chg": "−7.2%",
     "dir": "down",
     "flag": {
-     "he": "מדד, לא חוזה · <bdi>15:06</bdi> · מול סגירת רביעי <bdi>23.77</bdi>",
-     "en": "Index, not futures · <bdi>15:06</bdi> Israel · vs Wednesday close <bdi>23.77</bdi>"
+     "he": "מדד, לא חוזה · <bdi>15:23</bdi> · מול סגירת רביעי <bdi>23.77</bdi>",
+     "en": "Index, not futures · <bdi>15:23</bdi> Israel · vs Wednesday close <bdi>23.77</bdi>"
     },
     "url": "https://finance.yahoo.com/quote/%5EVIX/"
    },
    {
     "sym": "USD/ILS",
     "name": "USD/ILS",
-    "last": "3.3621",
-    "chg": "−0.68%",
+    "last": "3.3638",
+    "chg": "−0.63%",
     "dir": "down",
     "flag": {
-     "he": "שער מט״ח · <bdi>15:21</bdi> · מול סגירת רביעי <bdi>3.3850</bdi> · השקל חזק יותר",
-     "en": "FX spot · <bdi>15:21</bdi> Israel · vs Wednesday close <bdi>3.3850</bdi> · shekel firmer"
+     "he": "שער מט״ח · <bdi>15:38</bdi> · מול סגירת רביעי <bdi>3.3850</bdi> · השקל חזק יותר",
+     "en": "FX spot · <bdi>15:38</bdi> Israel · vs Wednesday close <bdi>3.3850</bdi> · shekel firmer"
     },
     "url": "https://finance.yahoo.com/quote/ILS%3DX/"
    },
    {
     "sym": "WTI",
     "name": "WTI",
-    "last": "80.35",
+    "last": "80.54",
     "chg": {
      "he": "גבוה יותר",
      "en": "higher"
     },
     "dir": "up",
     "flag": {
-     "he": "חוזה ינואר · <bdi>15:11</bdi>",
-     "en": "January future · <bdi>15:11</bdi> Israel"
+     "he": "חוזה ינואר · <bdi>15:28</bdi>",
+     "en": "January future · <bdi>15:28</bdi> Israel"
     },
     "url": "https://finance.yahoo.com/quote/CL%3DF/"
    }
@@ -738,12 +738,12 @@ DJ.edition(
    {
     "sym": "BTC",
     "name": "Bitcoin",
-    "last": "45,474",
-    "chg": "+3.4%",
+    "last": "45,506",
+    "chg": "+3.5%",
     "dir": "up",
     "flag": {
-     "he": "<bdi>15:21</bdi> · מול סגירה יומית <bdi>43,982</bdi>",
-     "en": "<bdi>15:21</bdi> Israel · vs daily close <bdi>43,982</bdi>"
+     "he": "<bdi>15:38</bdi> · מול סגירה יומית <bdi>43,982</bdi>",
+     "en": "<bdi>15:38</bdi> Israel · vs daily close <bdi>43,982</bdi>"
     },
     "url": "https://finance.yahoo.com/quote/BTC-USD/"
    },
