@@ -1322,16 +1322,20 @@ DJ.edition(
     },
     {
      "date": "2026-12-17",
-     "time": "16:00",
-     "et": "09:00",
+     "time": "17:00",
+     "et": "10:00",
      "label": {
-      "he": "לוטניק מעיד בסנאט על בקרת הייצוא",
-      "en": "Lutnick testifies to the Senate on export controls"
+      "he": "מכירות בתים ממתינות בארה״ב <bdi>(Pending Home Sales)</bdi>, נובמבר",
+      "en": "US pending home sales, November"
+     },
+     "result": {
+      "he": "המכירות הממתינות של בתים ירדו ב־<bdi>0.6%</bdi> בנובמבר לעומת אוקטובר, ונמוכות ב־<bdi>18.8%</bdi> לעומת השנה שעברה.",
+      "en": "Pending home sales fell <bdi>0.6%</bdi> in November from October and were <bdi>18.8%</bdi> lower than a year earlier."
      },
      "detail": [
       {
-       "he": "מתוכנן. ועדת הבנקאות של הסנאט, השימוע \"Oversight of U.S. Export Controls\". בארצ'ארט כותב שצפויות שאלות על שבבי אנבידיה שמגיעים לסין. <a href=\"https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/\">דף השימוע</a>.",
-       "en": "Scheduled. Senate Banking Committee hearing, \"Oversight of U.S. Export Controls\". Barchart says questions are expected on Nvidia chips reaching China. <a href=\"https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/\">Hearing page</a>."
+       "he": "אוקטובר תוקן ל־<bdi>−4.5%</bdi> מ־<bdi>−4.7%</bdi>. החוזים עלו בצפון־מזרח ובמערב וירדו במערב התיכון ובדרום. <a href=\"https://www.globenewswire.com/news-release/2026/12/17/3423696/0/en/pending-home-sales-decreased-0-6-month-over-month-in-november-according-to-nar-report.html\">NAR</a>.",
+       "en": "October revised to <bdi>−4.5%</bdi> from <bdi>−4.7%</bdi>. Contracts rose in the Northeast and West and fell in the Midwest and South. <a href=\"https://www.globenewswire.com/news-release/2026/12/17/3423696/0/en/pending-home-sales-decreased-0-6-month-over-month-in-november-according-to-nar-report.html\">NAR</a>."
       }
      ]
     },
