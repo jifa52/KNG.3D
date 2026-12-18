@@ -28,7 +28,7 @@
     root.dir = state.lang === "he" ? "rtl" : "ltr";
   }
   function applyTheme() {
-    var t = load(THEME_KEY);
+    var t = load(THEME_KEY) || "dark";
     if (t === "light" || t === "dark") root.setAttribute("data-theme", t);
     else root.removeAttribute("data-theme");
   }
@@ -37,12 +37,14 @@
 
   /* ------------------------------------------------------------ strings */
   var UI = {
-    news: ["חדשות", "News"], markets: ["שווקים", "Markets"], ai: ["AI", "AI"], archive: ["ארכיון", "Archive"],
+    news: ["חדשות", "News"], markets: ["שווקים", "Markets"], ai: ["AI Digest", "AI Digest"], archive: ["ארכיון", "Archive"],
     inbrief: ["בקצרה", "In brief"], why: ["למה זה חשוב", "Why it matters"], bottom: ["השורה התחתונה", "Bottom line"],
-    flags: ["דגלים", "Flags"], sources: ["מקורות", "Sources"], details: ["פרטים", "Details"], less: ["פחות", "Less"],
+    example: ["בקשה לדוגמה", "Example request"], copy: ["העתקה", "Copy"], copied: ["הועתק", "Copied"], manual: ["הטקסט מסומן להעתקה ידנית", "Text selected for manual copy"],
+    find: ["חיפוש במהדורה", "Search this edition"], close: ["סגירה", "Close"], noMatches: ["אין תוצאות", "No results"],
+    flags: ["חשוב לדעת", "Caveats"], sources: ["מקורות", "Sources"], details: ["פרטים נוספים", "More details"], less: ["פחות", "Less"],
     confirmed: ["מאומת", "Confirmed"], likely: ["סביר", "Likely"], unverified: ["לא מאומת", "Unverified"],
-    drivers: ["מה מזיז את השוק", "What is moving markets"], catalysts: ["חברות", "Companies"],
-    calendar: ["היום ובהמשך", "Today and next"], snapshot: ["תמונת מצב", "Snapshot"], story: ["סיפור השוק", "The market story"],
+    drivers: ["מה הניע את השווקים", "What moved markets"], catalysts: ["חברות במוקד", "Companies in focus"],
+    calendar: ["מה פורסם ומה בהמשך", "Results and what’s next"], snapshot: ["תמונת מצב", "Snapshot"], story: ["סיפור השוק", "The market story"],
     pre: ["לפני הפתיחה", "Before the open"], carried: ["ממהדורה קודמת", "Earlier edition"],
     edition: ["מהדורה", "Edition"], no: ["גיליון", "No."], prev: ["המהדורה הקודמת", "Previous edition"], next: ["המהדורה הבאה", "Next edition"],
     latest: ["למהדורה האחרונה", "Latest edition"], credits: ["קרדיטים לתמונות", "Image credits"],
@@ -152,8 +154,6 @@
   }
   function T(v, tag, cls) { return has(v) ? h(tag || "span", { class: cls, html: tx(v) }) : null; }
   function list(v) { return Array.isArray(v) ? v : v == null ? [] : [v]; }
-  var NARROW = window.matchMedia ? matchMedia("(max-width: 759px)") : null;
-  function narrow() { return NARROW ? NARROW.matches : false; }
 
   /* ------------------------------------------------------------ dates and links */
   var MONTHS = {
@@ -188,17 +188,13 @@
   function sameDay(date) { return state.manifest.filter(function (e) { return e.date === date; }).sort(function (a, b) { return a.time < b.time ? -1 : 1; }); }
 
   /* ------------------------------------------------------------ the logo */
-  var TAG = { morning: "Your morning edition", midday: "Your midday edition", markets: "Your markets edition", intraday: "Your intraday edition", evening: "Your evening edition", close: "Your closing edition", special: "Special edition" };
-  var TAG_HE = { markets: "מהדורת השווקים שלך" };
   function logo(ed) {
-    var slot = ed && ed.slot;
-    var heTag = state.lang === "he" && slot && TAG_HE[slot];
-    var tag = heTag || (ed ? TAG[slot] || TAG.special : "The archive");
+    var tag = ed ? "Your morning edition" : ui("archive");
     return h("span", { class: "lockup", dir: "ltr" }, [
       h("img", { class: "lk-emblem", src: ROOT + "assets/logo-emblem-gold.png", width: "492", height: "427", alt: "", decoding: "async" }),
       h("span", { class: "lk-text" }, [
         h("img", { class: "lk-word", src: ROOT + "assets/logo-wordmark-gold.png", width: "1200", height: "222", alt: "The Daily Jenya", decoding: "async" }),
-        h("span", { class: "lk-tag", lang: heTag ? "he" : "en", dir: heTag ? "rtl" : "ltr", text: tag })
+        h("span", { class: "lk-tag", lang: ed ? "en" : state.lang, dir: ed ? "ltr" : root.dir, text: tag })
       ])
     ]);
   }
@@ -326,130 +322,58 @@
     ]);
   }
 
-  /* Edge fade in .runs (dj.css). The active chip's far edge stays this far inside it. */
-  var RUN_FADE = 16;
-  var RUN_CLEAR = 24;
 
-  /* Scroll the chip row only, so the active edition is fully on screen and clear of the fade.
-     scrollIntoView also moves the page; move this row and put the page back.
-     Always instant: a smooth scroll is still mid-flight at the next measure, and reduced motion must not animate. */
-  function cueRuns(row) {
-    if (!row) return;
-    var chips = row.querySelectorAll(".run");
-    var rr = row.getBoundingClientRect();
-    var hideLeft = false, hideRight = false, i, b;
-    for (i = 0; i < chips.length; i++) {
-      b = chips[i].getBoundingClientRect();
-      if (b.width < 1) continue;
-      if (b.left < rr.left - 2) hideLeft = true;
-      if (b.right > rr.right + 2) hideRight = true;
-    }
-    row.classList.toggle("fade-left", hideLeft);
-    row.classList.toggle("fade-right", hideRight);
+  function dialogBox(title, children) {
+    var dialog = h("dialog", { class: "reader-dialog", "aria-label": title }, [
+      h("button", { type: "button", class: "dismiss", text: ui("close"), onclick: function () { dialog.close(); } })
+    ].concat(children));
+    dialog.addEventListener("close", function () { dialog.remove(); });
+    dialog.addEventListener("click", function (e) { if (e.target === dialog) dialog.close(); });
+    document.body.appendChild(dialog);
+    dialog.showModal();
+    return dialog;
   }
-  function scheduleReveal() {
-    if (state.mode !== "edition" || !state.edition) return;
-    var ready = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
-    ready.then(function () { requestAnimationFrame(function () { revealRun(); }); });
-  }
-  /* Chromium: RTL scrollLeft is 0 at the start and negative toward the end. delta follows scrollBy({left}). */
-  function runRoom(row) {
-    var max = Math.max(0, row.scrollWidth - row.clientWidth);
-    var sl = row.scrollLeft;
-    var rtl = getComputedStyle(row).direction === "rtl";
-    if (rtl && sl <= 0) return { min: -max - sl, max: -sl };
-    return { min: -sl, max: max - sl };
-  }
-  function scoreRun(rb, chips, cur, delta, rtl) {
-    var left, right, fadeL = false, fadeR = false, i, b, l, r, opL, opR, vis, sliced = 0, hidden = 0;
-    for (i = 0; i < chips.length; i++) {
-      b = chips[i].getBoundingClientRect();
-      l = b.left - delta;
-      r = b.right - delta;
-      if (l < rb.left - 2) fadeL = true;
-      if (r > rb.right + 2) fadeR = true;
+
+  function findStory() {
+    var ed = state.edition, m = ed.markets || {}, all = [];
+    function add(section, prefix, stories) {
+      list(stories).forEach(function (story, i) {
+        var title = plain(story.headline) || plain(story.bottom);
+        var words = [title, plain(story.kicker), story.ticker, plain(story.bottom), plain(story.why)].concat(list(story.facts).map(plain));
+        all.push({section: section, id: prefix + (i + 1), title: title, words: words.join(" ").toLowerCase()});
+      });
     }
-    opL = rb.left + (fadeL ? RUN_FADE : 0);
-    opR = rb.right - (fadeR ? RUN_FADE : 0);
-    b = cur.getBoundingClientRect();
-    left = b.left - delta;
-    right = b.right - delta;
-    if (left < opL - 0.5 || right > opR + 0.5) return 1e9;
-    if (rtl ? left < opL + RUN_CLEAR - 0.5 : right > opR - RUN_CLEAR + 0.5) return 1e9;
-    for (i = 0; i < chips.length; i++) {
-      if (chips[i] === cur) continue;
-      b = chips[i].getBoundingClientRect();
-      l = b.left - delta;
-      r = b.right - delta;
-      vis = Math.min(r, opR) - Math.max(l, opL);
-      if (l >= opL - 0.5 && r <= opR + 0.5) continue;
-      if (vis > 4) sliced += vis;
-      else hidden += b.width;
+    add("news", "story-", (ed.news || {}).stories);
+    add("markets", "driver-", m.drivers);
+    add("markets", "company-", m.catalysts);
+    add("markets", "premarket-", (m.pre || {}).stories);
+    add("ai", "ai-", (ed.ai || {}).stories);
+    var results = h("div", {class: "matches"});
+    var input = h("input", {type: "search", "aria-label": ui("find"), placeholder: ui("find"), oninput: update});
+    var dialog = dialogBox(ui("find"), [input, results]);
+    function update() {
+      results.replaceChildren();
+      var query = input.value.trim().toLowerCase();
+      all.forEach(function (item) {
+        if (item.words.indexOf(query) < 0) return;
+        results.appendChild(h("button", {type: "button", onclick: function () {
+          dialog.close();
+          go(item.section)();
+          var el = document.getElementById(item.id);
+          if (el) { el.focus({preventScroll:true}); el.scrollIntoView({block:"start"}); }
+        }}, [h("small", {text: ui(item.section)}), item.title]));
+      });
+      if (!results.childElementCount) results.textContent = ui("noMatches");
     }
-    return sliced * 100000 + hidden * 10 + Math.abs(delta);
-  }
-  function chooseRunDelta(row, cur) {
-    var rb = row.getBoundingClientRect();
-    var chips = row.querySelectorAll(".run");
-    var rtl = getComputedStyle(row).direction === "rtl";
-    var curBox = cur.getBoundingClientRect();
-    var near = rtl ? rb.right - RUN_FADE : rb.left + RUN_FADE;
-    var cands = [0];
-    var i, b, best = 0, bestScore = 1e9, score;
-    if (rtl) cands.push(curBox.left - (rb.left + RUN_CLEAR));
-    else cands.push(curBox.right - (rb.right - RUN_CLEAR));
-    for (i = 0; i < chips.length; i++) {
-      b = chips[i].getBoundingClientRect();
-      cands.push(b.left - near, b.right - near, b.left - rb.left, b.right - rb.right);
-    }
-    for (i = 0; i < cands.length; i++) {
-      score = scoreRun(rb, chips, cur, cands[i], rtl);
-      if (score < bestScore) { bestScore = score; best = cands[i]; }
-    }
-    if (bestScore >= 1e9) {
-      return rtl ? curBox.left - (rb.left + RUN_FADE + RUN_CLEAR) : curBox.right - (rb.right - RUN_FADE - RUN_CLEAR);
-    }
-    return best;
-  }
-  function scrollRowBy(row, delta) {
-    if (!delta || Math.abs(delta) < 0.5) return;
-    var sx = window.scrollX, sy = window.scrollY;
-    try { row.scrollBy({ left: delta, top: 0, behavior: "auto" }); } catch (e) {}
-    if (window.scrollX !== sx || window.scrollY !== sy) window.scrollTo(sx, sy);
-  }
-  function revealRun() {
-    var row = document.querySelector(".runs");
-    var cur = row && row.querySelector(".is-current");
-    if (!row || !cur) return;
-    if (!row.getAttribute("data-cue")) {
-      row.setAttribute("data-cue", "1");
-      row.addEventListener("scroll", function () { cueRuns(row); }, { passive: true });
-    }
-    row.style.paddingInlineEnd = "";
-    if (row.scrollWidth <= row.clientWidth + 1) {
-      row.classList.remove("fade-left", "fade-right");
-      return;
-    }
-    var attempt, delta, room, pad, shortfall;
-    for (attempt = 0; attempt < 3; attempt++) {
-      delta = chooseRunDelta(row, cur);
-      room = runRoom(row);
-      shortfall = delta > room.max ? delta - room.max : delta < room.min ? room.min - delta : 0;
-      if (shortfall > 0.5) {
-        pad = parseFloat(getComputedStyle(row).paddingInlineEnd) || 0;
-        row.style.paddingInlineEnd = Math.ceil(pad + shortfall + 1) + "px";
-        continue;
-      }
-      scrollRowBy(row, delta);
-      break;
-    }
-    cueRuns(row);
+    update();
+    input.focus();
   }
 
   function controls() {
-    var t = load(THEME_KEY);
+    var t = load(THEME_KEY) || "dark";
     var tLabel = t === "light" ? ui("themeLight") : t === "dark" ? ui("themeDark") : ui("themeAuto");
     return h("div", { class: "controls" }, [
+      state.mode === "edition" ? h("button", { type: "button", class: "find-story", title: ui("find"), "aria-label": ui("find"), onclick: findStory }) : null,
       h("div", { class: "langs", role: "group", "aria-label": "Language" }, [
         h("button", { type: "button", lang: "he", "aria-pressed": state.lang === "he" ? "true" : "false", onclick: function () { setLang("he"); } , text: "עברית" }),
         h("button", { type: "button", lang: "en", "aria-pressed": state.lang === "en" ? "true" : "false", onclick: function () { setLang("en"); }, text: "English" })
@@ -459,7 +383,7 @@
   }
   function setLang(l) { state.lang = l; save(LANG_KEY, l); applyLang(); render(); }
   function cycleTheme() {
-    var t = load(THEME_KEY), nx = t === "light" ? "dark" : t === "dark" ? null : "light";
+    var t = load(THEME_KEY) || "dark", nx = t === "light" ? "auto" : t === "dark" ? "light" : "dark";
     save(THEME_KEY, nx); applyTheme(); render();
   }
 
@@ -483,8 +407,11 @@
   function quoteLabel(m) {
     var t = quoteClock(m);
     if (!t) return h("span", { class: "ticker-k", text: ui("markets") });
-    var time = h("bdi", { text: t });
-    return h("span", { class: "ticker-when is-short" }, [ui("quotes"), time, " " + ui("israel")]);
+    var label = stampText(m) || t;
+    return h("span", { class: "ticker-when is-short", title: ui("quotes") + " " + label + " " + ui("israel") }, [
+      h("span", { class: "sr", text: ui("quotes") + " " }), h("bdi", { text: label }),
+      h("span", { class: "sr", text: " " + ui("israel") })
+    ]);
   }
   function tapeRow(ed) {
     var m = marketsShown(ed);
@@ -507,8 +434,9 @@
       bar.classList.toggle("is-paused", p);
       btn.setAttribute("aria-pressed", p ? "true" : "false");
       btn.title = p ? ui("play") : ui("pause");
+      btn.querySelector(".sr").textContent = btn.title;
       save("dj-crawl", p ? "paused" : null);
-    } }, [h("span", { class: "sr", text: ui("pause") })]);
+    } }, [h("span", { class: "sr", text: paused ? ui("play") : ui("pause") })]);
     var n = items.length + list(m.extra).length;
     bar.appendChild(h("a", { class: "ticker-label", href: "#markets", title: has(m.asof) ? plain(m.asof) : null, onclick: go("markets") }, [
       quoteLabel(m)
@@ -637,31 +565,88 @@
     return out;
   }
 
-  /* Story: headline, deck (bottom line), picture, facts/body, why, flags, meta, sources.
-     variant: lead | col | list | compact */
+  function exampleBox(value) {
+    if (!has(value)) return null;
+    var sample = h("blockquote", { text: tx(value) });
+    var feedback = h("span", { role: "status" });
+    var button = h("button", { type: "button", text: ui("copy"), onclick: async function () {
+      try {
+        await navigator.clipboard.writeText(sample.textContent);
+        feedback.textContent = ui("copied");
+      } catch (e) {
+        var selection = window.getSelection();
+        var range = document.createRange();
+        range.selectNodeContents(sample);
+        selection.removeAllRanges();
+        selection.addRange(range);
+        feedback.textContent = ui("manual");
+      }
+    } });
+    return h("aside", { class: "example" }, [
+      h("strong", { text: ui("example") }), sample, h("div", null, [button, feedback])
+    ]);
+  }
+
+  function foldBlock(label, body, cls) {
+    if (!body.length) return null;
+    return h("details", { class: "fold " + cls }, [
+      h("summary", null, [h("span", { class: "fold-open", text: label }), h("span", { class: "fold-close", text: ui("less") })])
+    ].concat(body));
+  }
+
   function story(st, i, variant, opts) {
     opts = opts || {};
     var id = opts.id || null;
     var head = [];
-    if (has(st.kicker) || st.ticker) head.push(h("p", { class: "kicker" }, [st.ticker ? h("b", { class: "sym", dir: "ltr", text: st.ticker }) : null, has(st.kicker) ? h("span", { html: tx(st.kicker) }) : null]));
+    if (has(st.kicker) || st.ticker) head.push(h("p", { class: "kicker" }, [st.ticker ? h("b", { class: "sym", dir: "ltr", text: st.ticker }) : null, T(st.kicker)]));
     head.push(tags(st.tags));
-    if (has(st.headline)) head.push(h(variant === "lead" ? "h2" : "h3", { class: "hl", html: tx(st.headline) }));
+    if (has(st.headline)) head.push(h("h3", { class: "hl", html: tx(st.headline) }));
     if (st.pending) head.push(h("p", { class: "pending", text: ui("pending") }));
-    var deck = has(st.bottom) ? h("p", { class: "deck", html: tx(st.bottom) }) : null;
-    var fig = figure(st.image, variant === "lead");
-    var detail = bodyBlock(st).concat([whyBox(st), flagsBox(st), metaLine(st)]).concat(sourcesLine(st)).filter(Boolean);
-    var fold = opts.fold && narrow() && detail.length > 1;
-    var kids = [h("div", { class: "st-head" }, head), deck, fig];
-    if (fold) {
-      // why + confidence stay visible; the rest folds
-      var keep = [whyBox(st), st.confidence ? h("p", { class: "meta" }, [confidence(st.confidence)]) : null].filter(Boolean);
-      var rest = bodyBlock(st).concat([flagsBox(st), metaLine(st)]).concat(sourcesLine(st)).filter(Boolean);
-      kids = kids.concat(keep);
-      kids.push(h("details", { class: "fold" }, [h("summary", null, [h("span", { class: "fold-open", text: ui("details") }), h("span", { class: "fold-close", text: ui("less") })])].concat(rest)));
-    } else {
-      kids = kids.concat(detail);
+    var lead = variant === "lead" || variant === "driver-lead";
+    var fig = figure(st.image, lead);
+    if (fig) {
+      var photo = fig.querySelector("img");
+      var zoom = h("button", {type:"button", class:"zoom", "aria-label": (state.lang === "he" ? "הגדלת תמונה" : "View image") + " · " + photo.alt, onclick: function () {
+        var copy = fig.cloneNode(true);
+        copy.querySelector("button").replaceWith(copy.querySelector("img"));
+        dialogBox(photo.alt || plain(st.headline), [copy]);
+      }});
+      fig.insertBefore(zoom, photo);
+      zoom.appendChild(photo);
     }
-    return h("article", { class: "st st-" + variant + (st.role ? " st-role-" + st.role : ""), id: id }, kids);
+    var example = opts.ai ? exampleBox(st.examplePrompt) : null;
+    var context = bodyBlock(st);
+    // Legacy articles may carry their entire text in the body.
+    var fold = has(st.bottom) ? foldBlock(plain(st.detailQuestion) || ui("details"), context, "context") : null;
+    var text = [h("div", { class: "st-head" }, head), T(st.bottom, "p", "deck")];
+    if (!fold) text = text.concat(context);
+    text.push(whyBox(st), flagsBox(st), opts.ai ? T(st.availability, "p", "access") : null);
+    var refs = foldBlock(ui("sources"), sourcesLine(st), "references");
+    var article = h("article", {
+      class: "st st-" + variant + (fig ? " pictured" : "") + (example ? " practical" : ""),
+      tabindex: "-1",
+      id: id
+    }, [fig, h("div", { class: "brief-copy" }, text), example,
+      h("div", { class: "brief-bottom" }, [fold, h("div", { class: "byline" }, [metaLine(st), refs])])
+    ]);
+    if (fold) {
+      var key = state.edition.id + "/" + id + (state.edition.banner ? "/banner" : "");
+      var read = h("small", {class: "read-mark", text: state.lang === "he" ? "✓ נקרא" : "✓ Read"});
+      var seen = function () { return (load("dj-read") || "").split("|").filter(Boolean); };
+      if (seen().indexOf(key) >= 0) article.querySelector(".st-head").prepend(read);
+      fold.addEventListener("toggle", function () {
+        if (!fold.open || !article.isConnected) return;
+        if (!read.isConnected) article.querySelector(".st-head").prepend(read);
+        save("dj-read", seen().filter(function (x) { return x !== key; }).concat(key).slice(-150).join("|"));
+      });
+      article.classList.add("expandable");
+      article.addEventListener("click", function (ev) {
+        if (ev.target.closest("button,a,summary,details,aside,figure,.byline") || window.getSelection().toString()) return;
+        fold.open = !fold.open;
+        if (fold.open && fold.getBoundingClientRect().bottom > innerHeight) fold.scrollIntoView({block: "nearest"});
+      });
+    }
+    return article;
   }
 
   /* ------------------------------------------------------------ blocks */
@@ -699,8 +684,8 @@
 
     var lead = st[0];
     var rest = st.slice(1);
-    var rail = h("aside", { class: "rail", "aria-label": ui("inbrief") }, [
-      h("h3", { class: "rail-title", text: ui("inbrief") }),
+    var rail = h("details", { class: "rail", "aria-label": ui("inbrief") }, [
+      h("summary", { class: "rail-title", text: ui("inbrief") }),
       h("ol", { class: "brief" }, st.map(function (s, i) {
         return h("li", null, [h("a", { href: "#story-" + (i + 1), onclick: jump("story-" + (i + 1)) }, [
           has(s.kicker) ? h("span", { class: "brief-k", html: tx(s.kicker) }) : null,
@@ -709,10 +694,11 @@
       })),
       teaser(ed)
     ]);
-    sec.appendChild(h("div", { class: "front" }, [story(lead, 0, "lead", { id: "story-1" }), rail]));
+    sec.appendChild(story(lead, 0, "lead", { id: "story-1" }));
+    sec.appendChild(rail);
     if (rest.length) {
-      sec.appendChild(h("div", { class: "cols" }, rest.map(function (s, i) {
-        return story(s, i + 1, s.role === "quiet" ? "col st-quiet" : "col", { id: "story-" + (i + 2), fold: true });
+      sec.appendChild(h("div", { class: "brief-grid" }, rest.map(function (s, i) {
+        return story(s, i + 1, s.role === "quiet" ? "col st-quiet" : "col", { id: "story-" + (i + 2) });
       })));
     }
     extras(n).forEach(function (x) { sec.appendChild(x); });
@@ -775,10 +761,14 @@
   }
   function marketsSection(ed) {
     var m = marketsShown(ed);
-    var sec = h("section", { class: "page page-markets", id: "markets", "aria-labelledby": "markets-h" }, [sectionHead(ui("markets"), m, "markets-h")]);
+    var sec = h("section", { class: "page page-markets", id: "markets", "aria-labelledby": "markets-h" }, [sectionHead(list(m.drivers).length ? ui("drivers") : ui("markets"), m, "markets-h")]);
     var lead = [];
     var storyP = list(m.story).filter(has);
-    if (storyP.length) lead.push(h("div", { class: "mk-story" }, [h("h3", { class: "blk-title", text: ui("story") })].concat(storyP.map(function (p) { return h("p", { class: "mk-story-p", html: tx(p) }); }))));
+    if (storyP.length) {
+      var summary = foldBlock(ui("story"), storyP.map(function (p) { return T(p, "p", "mk-story-p"); }), "mk-story");
+      summary.open = !list(m.drivers).length;
+      lead.push(summary);
+    }
     notes(m).forEach(function (x) { lead.push(x); });
     extras(m, "top").forEach(function (x) { lead.push(x); });
     var snap = [];
@@ -800,16 +790,19 @@
     if (lead.length) sec.appendChild(h("div", { class: "mk-lead" }, lead));
     var drivers = list(m.drivers);
     if (drivers.length) {
+      var main = story(drivers[0], 0, "driver-lead", {id:"driver-1"});
+      var side = drivers.slice(1, 3).map(function (d, i) { return story(d, i + 1, "driver", {id:"driver-" + (i+2)}); });
       sec.appendChild(h("section", { class: "mk-block" }, [
-        h("h3", { class: "blk-title", text: ui("drivers") }),
-        h("div", { class: "cols cols-2" }, drivers.map(function (d, i) { return story(d, i, "col", { fold: i > 0 }); }))
+        h("h3", { class: "sr", text: ui("drivers") }),
+        h("div", { class: "drivers" }, [main, side.length ? h("div", {class:"secondary"}, side) : null]),
+        drivers.length > 3 ? h("div", { class: "brief-grid" }, drivers.slice(3).map(function (d, i) { return story(d, i+3, "col", {id:"driver-" + (i+4)}); })) : null
       ]));
     }
     var cat = list(m.catalysts);
     if (cat.length) {
       sec.appendChild(h("section", { class: "mk-block" }, [
         h("h3", { class: "blk-title", text: ui("catalysts") }),
-        h("div", { class: "cols cols-2 cols-cat" }, cat.map(function (d, i) { return story(d, i, "col", { fold: true }); }))
+        h("div", { class: "brief-grid" }, cat.map(function (d, i) { return story(d, i, "col", {id:"company-" + (i+1)}); }))
       ]));
     }
     var cal = m.calendar, end = [];
@@ -819,7 +812,7 @@
       ].concat(list(cal.note).map(function (n) { return h("p", { class: "cal-note", html: tx(n) }); })).concat([
         h("ol", { class: "cal" }, list(cal.items).map(function (it) {
           var when = it.time ? [it.date ? shortDay(it.date) + " " : null, num(it.time), " ", ui("israel"), it.et ? h("span", { class: "dim" }, [" ", num(it.et + " ET")]) : null] : it.date ? [shortDay(it.date)] : [h("span", { html: tx(it.when) })];
-          return h("li", null, [
+          return h("li", { class: has(it.result) ? "reported" : "calendar-item" }, [
             h("p", { class: "cal-when" }, when),
             h("div", { class: "cal-what" }, [
               has(it.label) ? h("p", { class: "cal-t", html: tx(it.label) }) : null,
@@ -837,7 +830,7 @@
       var p = m.pre;
       var pre = h("section", { class: "mk-block mk-pre" }, [h("h3", { class: "blk-title", text: ui("pre") })]);
       notes(p).forEach(function (x) { pre.appendChild(x); });
-      if (list(p.stories).length) pre.appendChild(h("div", { class: "cols cols-2" }, list(p.stories).map(function (d, i) { return story(d, i, "col", { fold: true }); })));
+      if (list(p.stories).length) pre.appendChild(h("div", { class: "brief-grid" }, list(p.stories).map(function (d, i) { return story(d, i, "col", {id:"premarket-" + (i+1)}); })));
       extras(p).forEach(function (x) { pre.appendChild(x); });
       sec.appendChild(pre);
     }
@@ -891,8 +884,9 @@
     notes(a).forEach(function (x) { sec.appendChild(x); });
     extras(a, "top").forEach(function (x) { sec.appendChild(x); });
     if (st.length) {
-      sec.appendChild(h("div", { class: "ai-front" }, [story(st[0], 0, "lead st-ai-lead", {})]));
-      if (st.length > 1) sec.appendChild(h("div", { class: "cols cols-2" }, st.slice(1).map(function (s, i) { return story(s, i + 1, "col", { fold: true }); })));
+      sec.appendChild(h("div", {class:"digest"}, st.map(function (s, i) {
+        return story(s, i, "digest", {id:"ai-" + (i+1), ai:true});
+      })));
     }
     extras(a).forEach(function (x) { sec.appendChild(x); });
     return sec;
@@ -944,14 +938,17 @@
   function renderEdition() {
     var ed = state.edition;
     var app = document.getElementById("dj");
+    var expanded = Array.from(app.querySelectorAll(".st details.fold[open]"), function (fold) {
+      return "#" + fold.closest(".st").id + (fold.classList.contains("context") ? " .context" : " .references");
+    });
     var frag = document.createDocumentFragment();
     frag.appendChild(h("a", { class: "skip", href: "#main", text: ui("skip") }));
     if (has(ed.banner)) frag.appendChild(h("p", { class: "banner", html: tx(ed.banner) }));
     frag.appendChild(nameplate(ed));
-    var t = tapeRow(ed);
-    if (t) frag.appendChild(t);
     frag.appendChild(dateline(ed));
     frag.appendChild(sectionNav(ed));
+    var t = tapeRow(ed);
+    if (t) frag.appendChild(t);
     var main = h("main", { id: "main", tabindex: "-1" });
     var s = state.section;
     main.appendChild(s === "markets" ? marketsSection(ed) : s === "ai" ? aiSection(ed) : newsSection(ed));
@@ -959,12 +956,15 @@
     frag.appendChild(footer(ed));
     app.innerHTML = "";
     app.appendChild(frag);
+    expanded.forEach(function (selector) {
+      var fold = app.querySelector(selector);
+      if (fold) fold.open = true;
+    });
     root.setAttribute("data-section", s);
     var title = (has(ed.headline) ? tx(ed.headline) : list((ed.news || {}).stories)[0] ? tx(ed.news.stories[0].headline) : longDate(ed.date)).replace(/<[^>]*>/g, "");
     document.title = longDate(ed.date) + " · " + slotName(ed.slot) + " · The Daily Jenya";
     var md = document.querySelector('meta[name="description"]');
     if (md) md.setAttribute("content", has(ed.summary) ? tx(ed.summary).replace(/<[^>]*>/g, "") : title);
-    scheduleReveal();
   }
 
   /* ------------------------------------------------------------ archive page */
@@ -1071,14 +1071,8 @@
     if (s && s !== state.section) { state.section = s; render(); }
   });
   window.addEventListener("popstate", function () { var s = sectionFromHash() || builtLane(state.edition); if (s !== state.section) { state.section = s; render(); } });
-  if (NARROW && NARROW.addEventListener) NARROW.addEventListener("change", function () { if (state.mode === "edition" && state.edition) render(); });
-  var runResize;
-  window.addEventListener("resize", function () {
-    clearTimeout(runResize);
-    runResize = setTimeout(scheduleReveal, 60);
-  });
   if (window.matchMedia) {
     var mq = matchMedia("(prefers-color-scheme: dark)");
-    if (mq.addEventListener) mq.addEventListener("change", function () { if (!load(THEME_KEY)) render(); });
+    if (mq.addEventListener) mq.addEventListener("change", function () { if (load(THEME_KEY) === "auto") render(); });
   }
 })();

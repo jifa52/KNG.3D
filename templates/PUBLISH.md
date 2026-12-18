@@ -4,7 +4,7 @@ This is the whole job for an edition bot. Read it end to end before every drop. 
 
 ## What the paper is
 
-The Daily Jenya is a daily newspaper with three sections — **News**, **Markets** (the US session, read from Israel), and **AI**. It publishes up to three editions a day, in Hebrew by default with English one tap away, on a phone and on a PC. The site is static on GitHub Pages: `https://jifa52.github.io/KNG.3D/`.
+The Daily Jenya publishes News, Markets and AI Digest in Hebrew and English for phone and desktop on GitHub Pages.
 
 **You write content, not pages.** Each edition is one data file, `edition.js`. A shared renderer (`assets/dj.js`, `assets/dj.css`) turns it into the page: the nameplate, the edition stars, the tape, the layout, the language switch, light/dark, the archive. You never write HTML pages, CSS, or JavaScript.
 
@@ -13,10 +13,11 @@ The Daily Jenya is a daily newspaper with three sections — **News**, **Markets
 | Drop | Folder time | `slot` | Days | What is new |
 |---|---|---|---|---|
 | Morning | `0850` | `morning` | every day | Overnight news (a short front: 2–5 stories). Markets copied from the last markets edition. |
-| Midday | `1400` | `midday` | every day | The day's news front (4–8 stories). Markets copied from the last markets edition. |
+| AI Digest | `0900` | `special` | Monday, Wednesday, Friday | 3–5 current stories. Keep original dates on other sections. |
+| Midday | `1400` | `midday` | every day | 5–8 news stories. Aim for 2–3 Israeli developments when justified. Rank by significance. |
 | Markets | `1545` | `markets` | Monday–Friday (US trading days) | Markets refreshed from the pre-market tape. News copied from the midday edition. |
 
-**AI** is a digest three times a week: **Monday, Wednesday and Friday, around 09:00**. It goes into the morning drop, or into the midday drop if the newsletters were not in by 08:50. On every other drop the AI section is copied from the previous edition, with its real date.
+For AI Digest, verify products and availability against primary sources. Preserve original dates when reusing the section.
 
 Every edition is **complete**: it contains all three sections. A section you did not refresh is copied from the previous edition and marked `"carried"` (see below). Folder time is the scheduled Israel time; keep it even if you publish a few minutes late.
 
@@ -25,7 +26,7 @@ Every edition is **complete**: it contains all three sections. A section you did
 1. **Folder.** Create `briefings/YYYY-MM-DD-HHMM/` (Israel time), e.g. `briefings/2026-10-04-0850/`.
 2. **Shell.** Copy `templates/shell.html` into that folder as `index.html`. Do not change a single character — the check compares it byte for byte.
 3. **Content.** Start from the previous edition's `edition.js` (so copied sections come along), then replace what this drop refreshes. Format below; `templates/example/edition.js` is a complete, valid example.
-4. **Pictures** (required on every card). Download each file into `assets/images/` — never hotlink. Fill `image` on every news story, market driver, market catalyst, and AI story. Copy `templates/IMAGE-CREDITS.md` into the folder, fill one block per picture, and set `"credits": "IMAGE-CREDITS.md"`.
+4. **Visuals.** Pick a verified relevant image or mark the card `textOnly` as described below. For every image use local assets, add a block to `IMAGE-CREDITS.md` following the template and set `"credits": "IMAGE-CREDITS.md"` on the edition.
 5. **Manifest.** Add one line at the **top** of the list in `assets/editions.js`:
    `{"id": "2026-10-04-0850", "date": "2026-10-04", "time": "08:50", "slot": "morning", "headline": <exactly the lead story's headline object>, "summary": <exactly the edition's summary object>},`
    The homepage always opens the first entry, and the archive is built from this list.
@@ -68,7 +69,7 @@ DJ.edition({
 | `v` | yes | Always `2`. |
 | `id`, `date`, `time` | yes | Match the folder name. |
 | `et` | yes | US Eastern time of the drop. |
-| `slot` | yes | `morning`, `midday`, `markets` (or `special` for an unscheduled drop). |
+| `slot` | yes | `morning`, `midday`, `markets` or `special` (including AI Digest). |
 | `summary` | yes | 1–2 sentences, he + en: the edition at a glance. Used by the archive and the page description, not shown above the stories. Not a story-by-story recap. |
 
 There is no weather in the paper. The check rejects a `weather` field.
@@ -113,7 +114,7 @@ A time you do not know is left out, never estimated. Convert with real time zone
 The reader's rule is **answer first, explanation only if it adds value, flags clearly separated.** The fields map to that:
 
 - **`headline`** — specific, 8–14 words, plain language. Not tape jargon.
-- **`bottom`** — the bottom line: one sentence that answers "what happened, and where does it stand now". If he reads nothing else, this is the story.
+- **`bottom`** gives what changed and where it stands in two to four short sentences. Keep essential caveats visible in `flags`.
 - **`facts`** — 1–5 short numbered facts that support the bottom line. One fact per item, one or two sentences each. Numbers, names, dates. No caveats here.
 - **`why`** — a consequence or a mechanism, in one or two sentences: who is affected, through what, and what is still open. Not a second summary, and not "this is important". If you cannot say why it matters, the story probably does not belong.
 - **`flags`** — what is unconfirmed, disputed, missing, or easy to misread: "A request, not a signed deal." "One source, unnamed officials." "The figure is not in this edition." Each caveat appears **once**, here — not again in the bottom line, the why, or the photo caption. Omit when there is nothing to flag.
@@ -142,7 +143,15 @@ Rank news by: significance for Israel and the Middle East; major geopolitics; ma
 
 The first news story is the lead; order the rest by importance: the lead, then 2 strong supports, then the rest. One story is one development; do not run the same development twice under different headlines.
 
-### IMAGE (required on every card)
+### Optional reader fields
+
+Each field below is a plain text object with nonempty `he` and `en` strings. Omit any field that would require guessing. Older editions work unchanged.
+
+- `detailQuestion` labels the expansion on any story. Ask a short question answered by the supplied `facts`. Readers see those facts when they tap the card. Without a question the control uses a default label.
+- `availability` is for AI stories only. Give supported regions, devices or plan restrictions verified by the supplied sources.
+- `examplePrompt` is for AI stories only. Offer a practical request using the verified feature. It is copied as plain text on request. Avoid personal data, secrets and unverified capabilities.
+
+### Image or text-only story
 
 ```json
 {
@@ -159,12 +168,12 @@ The first news story is the lead; order the rest by importance: the lead, then 2
 
 The page builds the caption as **Archive photo, 2007 · subject · Photo: creator · licence**.
 
-- **Every card needs a picture.** News stories, market drivers, market catalysts, and AI stories each need an `image`. The check rejects a card without one. Prefer a real licensed photograph. If none fits, an illustration is allowed.
+- Supply exactly one of `image` or `"textOnly": true` for each story, driver and catalyst. Inspect the image visually and check its identity, subject, context and license. Reject unrelated locations, generic stock images and competing brands. Prefer relevant licensed photography. When a specific illustration would help, mark it as AI. If neither is suitable, omit `image` altogether and use `"textOnly": true`.
 - Only licensed pictures (Wikimedia Commons, public domain, government) with a credit and a license. Download into `assets/images/` as JPEG, about 1280–1600 px wide. Never hotlink.
 - `year` — the year the photo was taken, as a number. Set it for every photo that is not of the event itself; the page then labels it "Archive photo, 2007".
 - `caption` — what and where, in a few words. The year and the credit are separate fields, so do not repeat a long credit line. Do not list what the photo is not.
 - `credit` — the creator, nothing else.
-- A generated illustration: set `"ai": true` and no credit. The page shows only **המחשה (AI)** / **AI Illustration** under the image (capital I in Illustration). No badge, no banner, and no extra caption. Never present an illustration as a photograph of a real event or a real person.
+- Set `"ai": true` on generated images. The renderer displays **המחשה (AI)** / **AI Illustration**. Never imply that a generated image is real photography or a product screenshot.
 - A copied section keeps its pictures.
 
 ### Markets
@@ -190,23 +199,23 @@ The page builds the caption as **Archive photo, 2007 · subject · Photo: creato
 }
 ```
 
-The page shows Markets in this order: the story → what is moving markets (drivers) → companies (catalysts) → today and next (calendar) beside a small price snapshot. The prices are context, not the headline; the TV ticker at the top carries them too.
+Markets leads with the most important driver. Companies follow the drivers, then the calendar and the price snapshot. The short overview in `story` can be expanded.
 
 - **`stamp`**: the short label on the ticker — weekday and the time the quotes were taken, e.g. `{"he": "שישי 15:21", "en": "Fri 15:21"}`. Never "Live".
 
 - **`tape`**: exactly these six, in this order: ES, NQ, YM, VIX, USD/ILS, WTI. Each with `last`, one `chg`, a short `flag`. Label a future as a future; NQ is not the Composite; **VIX is the index** (flag must say מדד / Index); **USD/ILS is FX spot** (flag must say שער מט״ח / FX spot) and a rise means a stronger dollar. If the tape was cash, say cash. A number you do not have: `{"sym": "WTI", "missing": true}` — never invent it.
 - **`extra`**: at most Bitcoin and the US 10-year. A prior close is labeled as such. Nothing else as equal peers (no RTY, DXY, gold, Brent, 30-year).
 - **`story`**: optional, at most three sentences. Do not force a cause for a small move.
-- **`drivers`** (about 4–7) and **`catalysts`** (about 4–8) — ranges, not quotas; never pad. Each has `headline`, `bottom`, optional `facts`, `why`, optional `flags`, `links`.
+- Aim for 4–6 `drivers` and 4–6 `catalysts` when warranted. If drivers fall short, document the reason privately. Start with news, explain causes only when supported and avoid filler.
   - **One card = one development.** A driver explains a broad market mechanism (rates, energy, policy); a catalyst explains a company-specific change. Bundle related angles into one card (jobs and rates are one driver, not two).
   - A **scheduled** event or deadline lives only in the calendar, not as a driver. A newly sourced award, release or delivery can be a driver.
   - A merger approval and its later closing date can be separate items only if each adds new information.
   - A catalyst has a `ticker` and a real event — a price move alone is not a reason. Spread across sectors; do not default to the same mega-caps.
-- **`calendar`**: 2–4 events, each with `date` (`YYYY-MM-DD`), and Israel `time` and `et` only when confirmed.
+- **`calendar`** includes 2–4 distinct events total across countries, one per row. Give `date` (`YYYY-MM-DD`), Israel `time` and `et` when confirmed. Keep other releases in private records.
   - An event **after** your cutoff: list it as upcoming.
   - An event **at or before** your cutoff (e.g. a 15:30 jobs report in a 15:45 edition): give the sourced result in `result` (`{"he": "...", "en": "..."}`), or set `"status": "unavailable"` (the page shows "Result not available at cutoff"). Never describe a market reaction to a result you do not have. The check enforces this.
   - Drop older events that no longer matter.
-- On a non-markets drop, copy the last markets section and set `carried`.
+- When copying a section keep its original quote and source times. Review time-sensitive references against the new cutoff, including the calendar and news. Reconcile stale future wording with verified results or explicit uncertainty before publishing.
 - No trade recommendations. Ever. Tape is data.
 
 ## Words
@@ -222,14 +231,14 @@ The page shows Markets in this order: the story → what is moving markets (driv
 
 - [ ] Folder name, `id`, `date`, `time`, `slot` agree.
 - [ ] `index.html` in the folder is an exact copy of `templates/shell.html`.
-- [ ] Every story has headline, bottom, facts, why, confidence, source, links — in both languages.
+- [ ] Check the headline, summary, why, confidence, sources and any extra facts in both languages. Compare dates, numbers and caveats. Test links, expansions and any AI examples.
 - [ ] Every `confirmed` has two independent publishers linked; vendor numbers are marked vendor-reported.
 - [ ] Carried sections are marked `carried` and keep their own `asof`.
 - [ ] Each section's `asof` is its real content cutoff.
 - [ ] Calendar: every event has a `date`; anything at or before the cutoff has a `result` or `"status": "unavailable"`.
 - [ ] Markets: no development appears twice; deadlines are in the calendar only.
 - [ ] Tape: six chips, VIX = index, USD/ILS = FX spot, missing numbers marked missing; `stamp` set.
-- [ ] Every News, Markets, and AI card has an image. Photos are licensed and credited; illustrations use `ai: true` and the label המחשה (AI) / AI Illustration only.
+- [ ] Every card has either a relevant licensed and credited image, a labeled AI illustration, or explicit `textOnly: true`. Check the actual image and the crop on mobile.
 - [ ] Captions say what and where. They do not list what the photo is not.
 - [ ] No desk words, and no personal name besides the brand The Daily Jenya.
 - [ ] Manifest line added at the top, headline and summary identical to the edition's.
