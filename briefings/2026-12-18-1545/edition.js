@@ -1452,10 +1452,14 @@ DJ.edition(
       "he": "סקר אמון הצרכנים של אוניברסיטת מישיגן, דצמבר סופי",
       "en": "University of Michigan consumer sentiment, December final"
      },
+     "result": {
+      "he": "הקריאה הסופית של מדד אמון הצרכנים של אוניברסיטת מישיגן לדצמבר עמדה על <bdi>56.4</bdi>.",
+      "en": "The final December reading of the University of Michigan consumer sentiment index was <bdi>56.4</bdi>."
+     },
      "detail": [
       {
-       "he": "מתוכנן ל־<bdi>17:00</bdi> בישראל (<bdi>10:00</bdi> ET). הקונצנזוס <bdi>55.8</bdi>, לעומת <bdi>55.7</bdi> באומדן המוקדם ו־<bdi>51.5</bdi> בקריאה הסופית של נובמבר. ציפיות האינפלציה באומדן המוקדם: <bdi>3.5%</bdi> לשנה ו־<bdi>3.2%</bdi> לחמש שנים. הנתון טרם פורסם.",
-       "en": "Scheduled for <bdi>17:00</bdi> Israel (<bdi>10:00</bdi> ET). Consensus <bdi>55.8</bdi>, against <bdi>55.7</bdi> in the preliminary reading and <bdi>51.5</bdi> in November's final. Preliminary inflation expectations: <bdi>3.5%</bdi> for one year and <bdi>3.2%</bdi> for five years. The figure is not out."
+       "he": "האומדן המוקדם לדצמבר היה <bdi>55.7</bdi>, והקריאה הסופית של נובמבר הייתה <bdi>51.5</bdi>. מדד התנאים הנוכחיים עמד על <bdi>52.9</bdi> ומדד הציפיות על <bdi>58.7</bdi>. ציפיות האינפלציה לשנה עמדו על <bdi>3.5%</bdi>, ולטווח הארוך על <bdi>3.2%</bdi>, ללא שינוי מהאומדן המוקדם. <a href=\"https://www.sca.isr.umich.edu/\">אוניברסיטת מישיגן</a>.",
+       "en": "The preliminary December reading was <bdi>55.7</bdi>, and November's final reading was <bdi>51.5</bdi>. Current conditions were <bdi>52.9</bdi> and expectations were <bdi>58.7</bdi>. Year-ahead inflation expectations were <bdi>3.5%</bdi> and long-run expectations were <bdi>3.2%</bdi>, both unchanged from the preliminary reading. <a href=\"https://www.sca.isr.umich.edu/\">University of Michigan</a>."
       }
      ]
     },
