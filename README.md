@@ -1,6 +1,6 @@
 # The Daily Jenya
 
-A personal newspaper: **News**, **Markets** and **AI**, up to three editions a day, in Hebrew with English one tap away. Built to be read on a phone and on a PC.
+A personal daily brief with News, Markets and AI Digest in Hebrew and English.
 
 **Read it:** https://jifa52.github.io/KNG.3D/
 
@@ -40,12 +40,12 @@ To publish, a bot writes one `edition.js`, copies the shell, and adds one line t
 
 ## Reading
 
-- **The nameplate** says which edition you are holding: "Your morning / midday / markets edition" under the wordmark ("The archive" on the archive), and the **edition stars** — ★ morning (08:50), ★★ midday (14:00), ★★★ markets (15:45). The pills under the ticker jump between today's runs.
+- **The nameplate** uses the English brand and tagline. The edition buttons link to each available run that day.
 - **The ticker** crawls the six market chips with the time the quotes were taken; hover or the pause button stops it, and it stays still if the device asks for reduced motion.
-- **Markets** reads story → what is moving markets → companies → today and next, with the price snapshot last: the prices are context, not the headline.
+- **Markets** starts with drivers, followed by company catalysts, the calendar and a compact snapshot.
 - Each story leads with its **bottom line**, then numbered facts, **why it matters**, and **flags** (what is unconfirmed or easy to misread), with a confidence marker.
 - `#news`, `#markets`, `#ai` open a section (`#premarket` still opens Markets). `#he` / `#en` set the language. The language and the day/night choice are remembered on the device.
-- On a phone, secondary stories fold their details; tap **Details**. On a PC everything is open.
+- Tap a story to expand its supporting facts or open its sources separately. Search covers the current edition. Reading marks are stored locally on expansion. AI stories may include availability and a request to copy. A story can opt into a text-only layout.
 
 ## Run locally
 

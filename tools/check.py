@@ -202,13 +202,34 @@ def check_confidence(where, st):
             % (", ".join(sorted(pubs)) or "none"))
 
 
-def require_card_image(where, st):
+def check_visual(where, st):
+    if "textOnly" in st:
+        if st["textOnly"] is not True or "image" in st:
+            err(where, "use textOnly: true without image, or omit textOnly and supply an image")
+        return
     im = st.get("image") if isinstance(st, dict) else None
     if not isinstance(im, dict) or not im.get("src"):
-        err(where, "every card needs an image: a licensed photo, or an AI illustration (ai: true) with a file in the repo")
+        err(where, "missing image or explicit textOnly: true")
+
+
+def check_reader_fields(where, st, kind):
+    for field in ("detailQuestion", "availability", "examplePrompt"):
+        if field not in st:
+            continue
+        if field == "detailQuestion":
+            if not isinstance(st.get("facts"), list) or not st["facts"]:
+                err(where, "detailQuestion needs supporting facts")
+        elif kind != "ai":
+            err(where, "%s is only valid on AI stories" % field)
+        value = st[field]
+        if not isinstance(value, dict) or set(value) != {"he", "en"} or any(
+                not isinstance(v, str) or not v.strip() or "<" in v or ">" in v for v in value.values()):
+            err(where, "%s requires he and en as non-empty plain text" % field)
 
 
 def check_story(where, st, eid, kind):
+    check_reader_fields(where, st, kind)
+    check_visual(where, st)
     bi(where, st.get("headline"), "headline", allow_plain=False)
     bi(where, st.get("bottom"), "bottom", allow_plain=False)
     bi(where, st.get("why"), "why", allow_plain=False)
@@ -345,7 +366,6 @@ def check_edition(folder, full_ok=True):
     for i, st in enumerate(stories):
         w = "%s news.stories[%d]" % (where, i)
         check_story(w, st, eid, "news")
-        require_card_image(w, st)
     mk = ed.get("markets")
     if mk:
         bi(where, mk.get("asof"), "markets.asof")
@@ -361,11 +381,9 @@ def check_edition(folder, full_ok=True):
         for i, st in enumerate(mk.get("drivers") or []):
             w = "%s markets.drivers[%d]" % (where, i)
             check_story(w, st, eid, "driver")
-            require_card_image(w, st)
         for i, st in enumerate(mk.get("catalysts") or []):
             w = "%s markets.catalysts[%d]" % (where, i)
             check_story(w, st, eid, "catalyst")
-            require_card_image(w, st)
         if mk.get("stamp") is not None:
             bi(where, mk.get("stamp"), "markets.stamp")
             for l, v in ((mk["stamp"] or {}).items() if isinstance(mk.get("stamp"), dict) else [("", mk.get("stamp"))]):
@@ -401,10 +419,10 @@ def check_edition(folder, full_ok=True):
             # A carried digest can still be in the previous story shape (body / meta / sourcesHtml).
             # Copying it forward must keep the wording and the label. This drop's own cards are checked in full.
             if ai.get("carried") and isinstance(st, dict) and any(k in st for k in ("body", "meta", "sourcesHtml")):
-                require_card_image(w, st)
+                check_visual(w, st)
+                check_reader_fields(w, st, "ai")
                 continue
             check_story(w, st, eid, "ai")
-            require_card_image(w, st)
     for sec in ("news", "markets", "ai"):
         s = ed.get(sec) or {}
         c = s.get("carried")
