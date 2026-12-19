@@ -1,0 +1,1713 @@
+DJ.edition(
+{
+ "v": 2,
+ "id": "2026-12-19-0850",
+ "date": "2026-12-19",
+ "time": "08:50",
+ "et": "01:50",
+ "slot": "morning",
+ "summary": {
+  "he": "צה\"ל העלה כוננות ותגבר כוחות ביהודה ושומרון אחרי התרעה ביטחונית חריגה בלילה. ממשל טראמפ הודיע לקונגרס על עסקאות נשק לישראל בכמעט <bdi>7</bdi> מיליארד דולר, ומועצת הביטחון אישרה שמנדט יוניפי\"ל יסתיים ב־<bdi>31</bdi> בדצמבר.",
+  "en": "The IDF raised its alert and deployed reinforcements across the West Bank after an unusual overnight alert. The Trump administration notified Congress of nearly $<bdi>7</bdi> billion in Israel arms sales, and the UN Security Council confirmed that UNIFIL's mandate ends on <bdi>31</bdi> December."
+ },
+ "clock": {
+  "he": "שעת המהדורה <bdi>08</bdi>:<bdi>50</bdi> בישראל (<bdi>01</bdi>:<bdi>50</bdi> ET)",
+  "en": "Edition time <bdi>08</bdi>:<bdi>50</bdi> Israel (<bdi>01</bdi>:<bdi>50</bdi> ET)"
+ },
+ "credits": "IMAGE-CREDITS.md",
+ "news": {
+  "asof": {
+   "he": "שבת <bdi>19</bdi> בדצמבר · בוקר בישראל",
+   "en": "Saturday 19 December · Israel morning"
+  },
+  "carried": false,
+  "stories": [
+   {
+    "kicker": {
+     "he": "ביטחון ויהודה ושומרון",
+     "en": "Israel &amp; Security"
+    },
+    "headline": {
+     "he": "התרעה ביטחונית חריגה ביו\"ש: צה\"ל העלה כוננות ותגבר כוחות נרחבים הלילה",
+     "en": "IDF raises alert and deploys reinforcements across West Bank after unusual overnight alert"
+    },
+    "bottom": {
+     "he": "בפיקוד המרכז הועלתה הלילה (בין שישי לשבת) רמת הכוננות וכוחות צה\"ל נרחבים תוגברו ונפרסו ברחבי יהודה ושומרון בעקבות התרעה ביטחונית חריגה. בחלק מהיישובים הונחו התושבים באופן מקומי שלא לצאת מגבולות היישוב, בעוד דובר צה\"ל מסר כי הכוחות \"פועלים ביוזמה ובהתקפיות לסיכול טרור ברחבי יהודה ושומרון\" והדגיש כי \"בשלב זה, אין הנחיות לעורף\".",
+     "en": "The IDF Central Command raised its alert level overnight between Friday and Saturday and deployed large reinforcements across the West Bank following an unusual security alert. Residents of some settlements received local instructions not to leave their communities, while the IDF Spokesperson said troops are \"operating proactively and offensively to thwart terrorism across Judea and Samaria\" and stressed that \"at this stage, there are no instructions for the home front.\""
+    },
+    "facts": [
+     {
+      "he": "לפי ynet ו־N12, דובר צה\"ל עדכן כי הערכת המצב נמשכת וכי הפיקוד עומד בקשר שוטף עם גורמי הביטחון ברשויות וביישובים.",
+      "en": "According to ynet and N12, the IDF said situational assessments are ongoing and Central Command remains in continuous contact with local security coordinators in municipalities and settlements."
+     },
+     {
+      "he": "לפי N12, מקורות פלסטיניים דיווחו מאמש והבוקר על סגר בכמה יישובים, הצבת מחסומים צבאיים וחסימת צירי תנועה באזורי עוטף ירושלים, שכם, קלקיליה, סלפית, חווארה ונבי סלאח.",
+      "en": "N12 cited Palestinian reports since Friday night of closures, military checkpoints and roadblocks around the Jerusalem periphery, Nablus, Qalqilya, Salfit, Huwara and Nabi Saleh."
+     }
+    ],
+    "why": {
+     "he": "מדובר באירוע ביטחוני חי שמשפיע ישירות על תושבי יהודה ושומרון ועל היערכות צה\"ל בבוקר שבת, ועלול להתפתח במהירות במהלך היום (הערכת המערכת).",
+     "en": "This is an active security development directly affecting West Bank residents and Israeli security posture on Saturday morning, with potential to evolve rapidly during the day (Editorial assessment)."
+    },
+    "flags": [
+     {
+      "he": "מהות ההתרעה הספציפית טרם פורסמה על ידי צה\"ל.",
+      "en": "The IDF has not disclosed the specific nature of the threat."
+     },
+     {
+      "he": "דיווחי הסגר והמחסומים מיוחסים למקורות פלסטיניים בלבד ולא אושרו עצמאית על ידי צה\"ל.",
+      "en": "The closure and checkpoint reports are attributed to Palestinian sources only and were not independently confirmed by the IDF."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "ynet, ‏N12 וטיימס אוף ישראל",
+     "en": "ynet, N12 and The Times of Israel"
+    },
+    "time": "08:02",
+    "date": {
+     "he": "<bdi>19</bdi> בדצמבר",
+     "en": "<bdi>19</bdi> December"
+    },
+    "links": [
+     {
+      "label": {
+       "he": "ynet, 19 בדצמבר 2026 (בוקר שעון ישראל)",
+       "en": "ynet, 19 Dec 2026 (morning IL)"
+      },
+      "url": "https://www.ynet.co.il/news/article/s1ma65q117x"
+     },
+     {
+      "label": {
+       "he": "N12, 19 בדצמבר 2026 (06:43, עודכן 08:02 שעון ישראל)",
+       "en": "N12, 19 Dec 2026 (06:43, updated 08:02 IL)"
+      },
+      "url": "https://www.mako.co.il/news-military/2026_q4/Article-2a4be084c3b82a1033.htm"
+     },
+     {
+      "label": {
+       "he": "טיימס אוף ישראל, 19 בדצמבר 2026 (07:26 שעון ישראל)",
+       "en": "The Times of Israel, 19 Dec 2026 (07:26 IL)"
+      },
+      "url": "https://www.timesofisrael.com/liveblog_entry/idf-said-to-deploy-troops-across-west-bank-following-unusual-security-alert/"
+     }
+    ],
+    "detailQuestion": {
+     "he": "אילו פעולות דווחו בשטח וכיצד מתואם צה\"ל עם היישובים?",
+     "en": "What activity was reported on the ground, and how is the IDF coordinating with communities?"
+    },
+    "textOnly": true
+   },
+   {
+    "kicker": {
+     "he": "ישראל וארה\"ב",
+     "en": "Israel &amp; US"
+    },
+    "headline": {
+     "he": "ממשל טראמפ הודיע לקונגרס על קידום עסקאות נשק לישראל בכמעט <bdi>7</bdi> מיליארד דולר",
+     "en": "Trump administration notifies Congress of nearly $7bn Israel arms sales, overriding Democratic holds"
+    },
+    "bottom": {
+     "he": "מחלקת המדינה האמריקאית העבירה ביום שישי הודעה רשמית לקונגרס על קידום עסקאות נשק לישראל בהיקף של כמעט <bdi>7</bdi> מיליארד דולר, תוך עקיפת עיכובים פרוצדורליים שהטילו בכירי הדמוקרטים בוועדות החוץ של הסנאט ובית הנבחרים. המהלך מגיע ערב פגרת החגים בקונגרס וימים ספורים לפני פגישתו הצפויה של ראש הממשלה גדי איזנקוט עם הנשיא טראמפ בפלורידה בשבוע הבא. הסנאטורית ג'ין שאהין גינתה את ההחלטה לשלוח \"חימוש התקפי ב־<bdi>6</bdi> מיליארד דולר\" וקראה לממשל לחזור בו.",
+     "en": "The US State Department formally notified Congress on Friday that it is advancing nearly $<bdi>7</bdi> billion in arms sales to Israel, overriding procedural holds placed by top Democrats on the Senate Foreign Relations and House Foreign Affairs committees. The move comes just before Congress enters holiday recess and days ahead of Prime Minister Gadi Eisenkot's expected meeting with President Trump in Florida next week. Ranking Senate Democrat Sen. Jeanne Shaheen condemned the decision to send \"$<bdi>6</bdi> billion in offensive weapons\" and urged the administration to reverse course."
+    },
+    "facts": [
+     {
+      "he": "לפי Jewish Insider, העסקאות בסך כמעט <bdi>7</bdi> מיליארד דולר כוללות פצצות כבדות וראשי נפץ ב־<bdi>2.8</bdi> מיליארד דולר, חימוש מונחה ב־<bdi>3.2</bdi> מיליארד דולר ומיירטי הגנה אווירית ב־<bdi>1</bdi> מיליארד דולר (ynet, בציטוט הניו יורק טיימס, מפרט <bdi>40</bdi> אלף פצצות כבדות, <bdi>20</bdi> אלף ראשי נפץ חודרי בונקרים וחימוש מונחה של בואינג).",
+      "en": "Jewish Insider reports the nearly $<bdi>7</bdi> billion total covers $<bdi>2.8</bdi> billion in heavy bombs and warheads, $<bdi>3.2</bdi> billion in guided munitions and $<bdi>1</bdi> billion in missile-defense interceptors (ynet, citing the New York Times, lists <bdi>40,000</bdi> heavy bombs, <bdi>20,000</bdi> bunker-penetrating warheads and Boeing guided munitions)."
+     },
+     {
+      "he": "ההודעה הועברה לפני פגרת החגים עם חלון בחינה של <bdi>15</bdi> ימים (ynet), וחבר הקונגרס גרגורי מיקס, המיועד לעמוד בראש ועדת החוץ של בית הנבחרים, תקף גם הוא את המהלך לצד שאהין (Jewish Insider).",
+      "en": "Filed on the eve of the holiday recess with a <bdi>15</bdi>-day review window (ynet), the notification also drew sharp criticism from incoming House Foreign Affairs chair Rep. Gregory Meeks alongside Shaheen (Jewish Insider)."
+     }
+    ],
+    "why": {
+     "he": "החבילה — הכוללת פצצות כבדות, חימוש מונחה ומיירטים — משדרת גיבוי ביטחוני אמריקאי משמעותי ערב ביקור איזנקוט, אך מחריפה את העימות מול הרוב הדמוקרטי הנכנס בקונגרס.",
+     "en": "The package — spanning heavy bombs, guided munitions and interceptors — signals major US defense backing ahead of Eisenkot's visit while deepening a clash with incoming congressional Democrats."
+    },
+    "flags": [
+     {
+      "he": "מחלקת המדינה טרם הגיבה לרויטרס.",
+      "en": "The State Department did not immediately comment to Reuters."
+     },
+     {
+      "he": "שאהין דיברה על \"חימוש התקפי ב־<bdi>6</bdi> מיליארד דולר\", בעוד היקף החבילה המדווח הוא כמעט <bdi>7</bdi> מיליארד דולר.",
+      "en": "Shaheen referred to \"$<bdi>6</bdi> billion in offensive weapons,\" while the reported package total is nearly $<bdi>7</bdi> billion."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "רויטרס (דרך ג'רוזלם פוסט), Jewish Insider ו־ynet",
+     "en": "Reuters (via The Jerusalem Post), Jewish Insider and ynet"
+    },
+    "time": "07:32",
+    "date": {
+     "he": "<bdi>19</bdi> בדצמבר",
+     "en": "<bdi>19</bdi> December"
+    },
+    "links": [
+     {
+      "label": {
+       "he": "רויטרס דרך ג'רוזלם פוסט, 19 בדצמבר 2026 (05:01, עודכן 07:32 שעון ישראל)",
+       "en": "Reuters via The Jerusalem Post, 19 Dec 2026 (05:01, updated 07:32 IL)"
+      },
+      "url": "https://www.jpost.com/international/article-918679"
+     },
+     {
+      "label": {
+       "he": "Jewish Insider, 18 בדצמבר 2026",
+       "en": "Jewish Insider, 18 Dec 2026"
+      },
+      "url": "https://jewishinsider.com/2026/12/democrats-object-to-trump-administrations-approval-of-billions-in-arms-sales-to-israel/"
+     },
+     {
+      "label": {
+       "he": "ynet, 19 בדצמבר 2026 (בוקר שעון ישראל)",
+       "en": "ynet, 19 Dec 2026 (morning IL)"
+      },
+      "url": "https://www.ynet.co.il/news/article/sk93ffmbmg"
+     }
+    ],
+    "detailQuestion": {
+     "he": "מה כוללת חבילת החימוש ומה לוח הזמנים בקונגרס?",
+     "en": "What does the weapons package include, and what is the congressional timeline?"
+    },
+    "textOnly": true
+   },
+   {
+    "kicker": {
+     "he": "לבנון והאו\"ם",
+     "en": "Lebanon &amp; UN"
+    },
+    "headline": {
+     "he": "מועצת הביטחון אישרה: מנדט יוניפי\"ל בלבנון יסתיים ב־<bdi>31</bdi> בדצמבר והכוח ייסוג עד סוף <bdi>2027</bdi>",
+     "en": "UN Security Council confirms UNIFIL mandate ends Dec 31, sets phased withdrawal through 2027"
+    },
+    "bottom": {
+     "he": "מועצת הביטחון של האו\"ם אימצה ביום שישי את החלטה <bdi>2844</bdi> ברוב של <bdi>13</bdi> תומכות וללא מתנגדות (סין ורוסיה נמנעו), המאשרת כי המנדט של יוניפי\"ל (כוח האו\"ם הזמני בדרום לבנון, הפועל מאז <bdi>1978</bdi>) יסתיים ב־<bdi>31</bdi> בדצמבר <bdi>2026</bdi>, ולאחר מכן תחל נסיגה מדורגת עד סוף <bdi>2027</bdi>. במהלך הנסיגה יורשו כ־<bdi>7,500</bdi> חיילי הכוח להמשיך בפינוי נפלים, בסיוע לחיל הים הלבנוני במניעת הברחות, בליווי שיירות הומניטריות ובתיאום מניעת חיכוך בין צה\"ל לצבא לבנון.",
+     "en": "The UN Security Council adopted Resolution <bdi>2844</bdi> on Friday by a <bdi>13–0</bdi> vote (with China and Russia abstaining), confirming that the nearly 50-year mandate of UNIFIL — the UN peacekeeping force in southern Lebanon since <bdi>1978</bdi> — ends December <bdi>31</bdi>, <bdi>2026</bdi>, followed by an orderly drawdown through end of <bdi>2027</bdi>. During the withdrawal, the roughly <bdi>7,500</bdi> peacekeepers may continue clearing explosives, assisting the Lebanese Navy against smuggling, escorting humanitarian convoys and deconflicting movements with Israeli and Lebanese militaries."
+    },
+    "facts": [
+     {
+      "he": "לפי טיימס אוף ישראל, הנוסח הסופי צמצם את סמכויות הכוח בתקופת הנסיגה לעדכון המועצה על \"התפתחויות מרכזיות\" ולמניעת חיכוך בתנועותיו, והשמיט סעיף מטיוטה מוקדמת על פיקוח על הפסקת האש ויישום החלטה <bdi>1701</bdi> (החלטת מועצת הביטחון מ־<bdi>2006</bdi>).",
+      "en": "According to The Times of Israel, the final text narrowed UNIFIL's drawdown role to informing the Council of \"major developments\" and deconflicting its own movements, dropping earlier draft language on monitoring the cessation of hostilities and Resolution <bdi>1701</bdi>."
+     },
+     {
+      "he": "המועצה קבעה דדליין ל־<bdi>31</bdi> במרץ <bdi>2027</bdi> להחלטה על סיוע בינלאומי עתידי ללבנון; נציג לבנון באו\"ם הזהיר מפני \"ואקום שעלינו להימנע ממנו\" בעוד כ־<bdi>300</bdi> אלף איש עדיין עקורים בדרום לבנון (חדשות האו\"ם).",
+      "en": "The Council set a March <bdi>31</bdi>, <bdi>2027</bdi> deadline to decide on future international support for Lebanon; Lebanon's UN envoy warned of a \"vacuum we must avoid\" while about <bdi>300,000</bdi> people remain displaced in southern Lebanon (UN News)."
+     }
+    ],
+    "why": {
+     "he": "סיום המנדט של יוניפי\"ל לאחר כמעט <bdi>50</bdi> שנה משנה מהיסוד את מערך הפיקוח והתיאום בגבול הצפון של ישראל, מבלי שנקבע עדיין מי יחליף את הכוח בשטח.",
+     "en": "Winding down UNIFIL after nearly five decades fundamentally reshapes the security and deconfliction framework along Israel's northern border with no successor international mission in place."
+    },
+    "flags": [
+     {
+      "he": "טרם סוכם מנגנון בינלאומי חלופי ליוניפי\"ל.",
+      "en": "No replacement international mission for UNIFIL has been agreed yet."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "חדשות האו\"ם, AP וטיימס אוף ישראל",
+     "en": "UN News, AP and The Times of Israel"
+    },
+    "date": {
+     "he": "<bdi>18</bdi> בדצמבר",
+     "en": "<bdi>18</bdi> December"
+    },
+    "links": [
+     {
+      "label": {
+       "he": "חדשות האו\"ם, 18 בדצמבר 2026",
+       "en": "UN News, 18 Dec 2026"
+      },
+      "url": "https://news.un.org/en/story/2026/12/1169034"
+     },
+     {
+      "label": {
+       "he": "AP, 18 בדצמבר 2026",
+       "en": "AP News, 18 Dec 2026"
+      },
+      "url": "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a"
+     },
+     {
+      "label": {
+       "he": "טיימס אוף ישראל, 18 בדצמבר 2026",
+       "en": "The Times of Israel, 18 Dec 2026"
+      },
+      "url": "https://www.timesofisrael.com/un-security-council-adopts-resolution-to-proceed-with-withdrawal-of-lebanon-observer-force/"
+     }
+    ],
+    "detailQuestion": {
+     "he": "מה צומצם בנוסח הסופי ומה יחליף את הכוח אחרי 2027?",
+     "en": "What was narrowed in the final text, and what replaces UNIFIL after 2027?"
+    },
+    "textOnly": true
+   },
+   {
+    "kicker": {
+     "he": "המזרח התיכון ואנרגיה",
+     "en": "Middle East &amp; Energy"
+    },
+    "headline": {
+     "he": "סעודיה אישרה פגיעת קליע בתחנת חשמל בג'אזאן; החות'ים טוענים שתקפו חמישה מתקני אנרגיה",
+     "en": "Saudi Arabia confirms projectile hit Jazan power station as Houthis claim wider energy strikes"
+    },
+    "bottom": {
+     "he": "משרד האנרגיה הסעודי והקואליציה בהובלת ריאד אישרו כי קליע אווירי ששיגרו החות'ים מתימן פגע ביום שישי בתחנת חלוקת חשמל באל־מדיא שבחבל ג'אזאן בדרום הממלכה, וגרם לשריפה בשנאי ולהפסקת חשמל קצרה למספר מצומצם של מנויים. לפי סוכנות הידיעות הסעודית SPA, השריפה כובתה, לא היו נפגעים והחשמל הושב במלואו. במקביל טען דובר החות'ים יחיא סריע כי הארגון ביצע חמש תקיפות נגד בתי זיקוק ותחנות כוח בריאד ובג'אזאן ונגד מתקן הגז חוויה במחוז המזרחי.",
+     "en": "Saudi Arabia's Energy Ministry and the Saudi-led coalition confirmed Friday that a Houthi-launched aerial projectile struck an electricity distribution station in Al-Madaya in southern Jazan province, sparking a transformer fire and briefly cutting power to a limited number of subscribers. State news agency SPA said the fire was brought under control with no injuries and power fully restored. Separately, Houthi spokesperson Yahya Saree claimed five attacks targeting refineries and power stations in Riyadh and Jazan and the Hawiyah gas plant in the Eastern Province."
+    },
+    "facts": [
+     {
+      "he": "לפי SPA ורויטרס (דרך The Hindu), גורם במשרד האנרגיה הסעודי והקואליציה אישרו אך ורק את הפגיעה בתחנת חלוקת החשמל באל־מדיא בג'אזאן, לאחר שהגנה אזרחית סעודית פרסמה התרעת \"סכנה פוטנציאלית\" בעיר.",
+      "en": "According to SPA and Reuters (via The Hindu), Saudi Energy Ministry and coalition officials confirmed only the Al-Madaya electricity distribution station strike in Jazan, following a Saudi Civil Defence \"potential danger\" warning."
+     },
+     {
+      "he": "לפי רויטרס ו־Xinhua, סריע טען בטלגרם ובערוץ אל־מסירה כי הותקפו בית הזיקוק בריאד, תחנת כוח <bdi>9</bdi> בבירה, בית הזיקוק בג'אזאן (כושר זיקוק של <bdi>400</bdi> אלף חביות ליום) ומתקן הגז חוויה.",
+      "en": "Reuters and Xinhua report Saree's Telegram and Al-Masirah claims of hits on the Riyadh refinery, Power Plant No. <bdi>9</bdi>, the <bdi>400,000</bdi>-bpd Jazan refinery and the Hawiyah gas plant."
+     }
+    ],
+    "why": {
+     "he": "פגיעה חוזרת בתשתיות אנרגיה סעודיות מרחיבה חזית מקבילה למלחמה האזורית מול איראן ומגבירה את הסיכון לאספקת החשמל והנפט של יצואנית הנפט הגדולה בעולם.",
+     "en": "Renewed strikes on Saudi energy infrastructure widen a parallel front alongside the regional Iran war, raising risk to power and oil facilities in the world's top crude exporter."
+    },
+    "flags": [
+     {
+      "he": "טענות החות'ים לפגיעה בבתי הזיקוק, בתחנת הכוח בריאד ובמתקן הגז חוויה לא אושרו על ידי סעודיה ונותרות לא מאומתות.",
+      "en": "The broader Houthi claims of hits on refineries, the Riyadh power station and the Hawiyah gas plant have not been confirmed by Saudi Arabia and remain unverified."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "SPA, רויטרס (דרך The Hindu) ו־Xinhua",
+     "en": "SPA, Reuters (via The Hindu) and Xinhua"
+    },
+    "time": "22:45",
+    "date": {
+     "he": "<bdi>18</bdi> בדצמבר",
+     "en": "<bdi>18</bdi> December"
+    },
+    "links": [
+     {
+      "label": {
+       "he": "SPA (רשמי), 18 בדצמבר 2026 (22:45 שעון ישראל)",
+       "en": "SPA (official), 18 Dec 2026 (22:45 IL)"
+      },
+      "url": "https://www.spa.gov.sa/en/N2759061"
+     },
+     {
+      "label": {
+       "he": "רויטרס דרך The Hindu, 19 בדצמבר 2026 (07:09 שעון ישראל)",
+       "en": "Reuters via The Hindu, 19 Dec 2026 (07:09 IL)"
+      },
+      "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia/article71834119.ece"
+     },
+     {
+      "label": {
+       "he": "Xinhua, 18 בדצמבר 2026 (18:12 שעון ישראל)",
+       "en": "Xinhua, 18 Dec 2026 (18:12 IL)"
+      },
+      "url": "https://english.news.cn/20261219/82bfbf022b67455980d6940414cf1b7d/c.html"
+     }
+    ],
+    "detailQuestion": {
+     "he": "מה אושר רשמית בריאד ואילו טענות נותרות ללא אימות?",
+     "en": "What did Riyadh officially confirm, and which claims remain unverified?"
+    },
+    "textOnly": true
+   },
+   {
+    "kicker": {
+     "he": "עולם וביטחון",
+     "en": "World &amp; Defense"
+    },
+    "headline": {
+     "he": "יפן אישרה אסטרטגיית ביטחון ב־<bdi>66.3</bdi> טריליון ין — ההתעצמות הצבאית הגדולה מאז מלחמת העולם השנייה",
+     "en": "Japan approves ¥66.3tn ($410bn) security strategy, its biggest military buildup since WWII"
+    },
+    "bottom": {
+     "he": "ממשלת יפן בראשות ראש הממשלה סנאה טקאיצ'י אישרה ביום שישי אסטרטגיית ביטחון לאומי חדשה הכוללת השקעה ביטחונית של למעלה מ־<bdi>66.3</bdi> טריליון ין (כ־<bdi>410</bdi> מיליארד דולר) בחמש השנים הקרובות — זינוק של <bdi>54%</bdi> לעומת תוכנית <bdi>2022</bdi>. התוכנית מכוונת להעלות את הוצאות הביטחון הכוללות ל־<bdi>3%</bdi> מהתמ\"ג עד <bdi>2031</bdi> (מ־<bdi>2%</bdi> כיום), מגדירה את סין כ\"אתגר האסטרטגי הגדול ביותר\" ומציבה בעדיפות ייצור המוני של כטב\"מים קרביים, בינה מלאכותית ותעשייה ביטחונית מקומית.",
+     "en": "Japan's Cabinet under Prime Minister Sanae Takaichi approved an overhauled National Security Strategy on Friday committing more than ¥<bdi>66.3</bdi> trillion ($<bdi>410</bdi> billion) over five years — a <bdi>54%</bdi> increase over its <bdi>2022</bdi> plan. The blueprint targets lifting broader security spending to <bdi>3%</bdi> of GDP by <bdi>2031</bdi> (up from <bdi>2%</bdi>), designates China as Japan's \"greatest strategic challenge,\" and prioritizes mass production of combat drones, artificial intelligence and domestic weapons manufacturing."
+    },
+    "facts": [
+     {
+      "he": "לפי BBC ו־AP, התוכנית מציבה יעד של <bdi>75%</bdi> ייצור נשק מקומי, פותחת דיון רשמי באפשרות לרכישת צוללות מונעות בגרעין (ללא החלטת רכש סופית), ומזהירה אזרחים מפני מחסור אפשרי בדלק ובמוצרי יסוד במקרה של עימות ממושך.",
+      "en": "According to BBC and AP, the plan sets a <bdi>75%</bdi> domestic weapons-production target, opens formal talks on acquiring nuclear-powered submarines (with no procurement decision yet), and warns citizens of potential wartime shortages of fuel and daily necessities."
+     },
+     {
+      "he": "סין הגיבה בחריפות והאשימה את טוקיו באיום על השלום האזורי ובהפרת החוקה הפציפיסטית של יפן שלאחר מלחמת העולם השנייה (BBC).",
+      "en": "China accused Tokyo of threatening regional peace and violating Japan's pacifist postwar constitution (BBC)."
+     }
+    ],
+    "why": {
+     "he": "מדובר במפנה היסטורי במדיניות הפציפיסטית של יפן ובשינוי עמוק במאזן הכוחות הצבאי והתעשייתי באסיה, עם השלכות ישירות על המתיחות מול סין ועל שרשראות האספקה הביטחוניות בעולם.",
+     "en": "The overhaul marks a historic shift in postwar Japanese defense policy and reshapes Asia's strategic balance, intensifying friction with Beijing and boosting global defense supply chains."
+    },
+    "flags": [
+     {
+      "he": "אישורי התקציב השנתיים בפרלמנט ושאלת הצוללות הגרעיניות נותרים פתוחים.",
+      "en": "Annual parliamentary budgets and the nuclear-submarine question remain open."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "AP ו־BBC",
+     "en": "AP News and BBC News"
+    },
+    "date": {
+     "he": "<bdi>18</bdi> בדצמבר",
+     "en": "<bdi>18</bdi> December"
+    },
+    "links": [
+     {
+      "label": {
+       "he": "AP, 18 בדצמבר 2026",
+       "en": "AP News, 18 Dec 2026"
+      },
+      "url": "https://apnews.com/article/japan-security-strategy-china-nuclear-submarine-drone-21a2c3c076ff168d44835b94b8f86406"
+     },
+     {
+      "label": {
+       "he": "BBC, 18–19 בדצמבר 2026",
+       "en": "BBC News, 18–19 Dec 2026"
+      },
+      "url": "https://www.bbc.com/news/articles/c804w4evprzko"
+     }
+    ],
+    "detailQuestion": {
+     "he": "מה היעדים התעשייתיים, מה הוחלט על צוללות גרעיניות ואיך הגיבה סין?",
+     "en": "What are the industrial targets, what about nuclear submarines, and how did China react?"
+    },
+    "textOnly": true
+   }
+  ]
+ },
+ "markets": {
+  "asof": {
+   "he": "שישי <bdi>18</bdi> בדצמבר · ציטוטים <bdi>13:44–15:46</bdi> בישראל, לפני הפתיחה בוול סטריט",
+   "en": "Friday <bdi>18</bdi> December · quotes <bdi>13:44–15:46</bdi> Israel, before the Wall Street open"
+  },
+  "stamp": {
+   "he": "שישי 15:46",
+   "en": "Fri 15:46"
+  },
+  "carried": {
+   "he": "ממהדורת השווקים של יום שישי, <bdi>18</bdi> בדצמבר <bdi>2026</bdi>, <bdi>15:45</bdi>.",
+   "en": "From Friday's markets edition, 18 December 2026, 15:45."
+  },
+  "story": [
+   {
+    "he": "ביום שישי השווקים עיכלו העלאת ריבית שלישית בעשרה ימים, אחרי שהבנק המרכזי של יפן העלה את הריבית לשיא של <bdi>31</bdi> שנה, <bdi>1.50%</bdi>. חוזי המניות בארה״ב נעצרו לפני הפתיחה אחרי הזינוק החד של מניות השבבים ביום חמישי, והנפט נחלש ביום שישי אך נשאר בדרך לעלייה שבועית של מעל <bdi>5%</bdi> אחרי גל תקיפות המכליות. לפני סגירת יום שישי הייתה צפויה תנודתיות מפקיעת נגזרים רבעונית בהיקף משוער של כ־<bdi>9</bdi> טריליון דולר.",
+    "en": "On Friday, markets were digesting a third major rate hike in ten days after the Bank of Japan lifted its policy rate to a <bdi>31</bdi>-year high of <bdi>1.50%</bdi>. US stock futures were pausing before the open after Thursday's sharp chip rebound, and crude was lower on Friday but still headed for a weekly gain above <bdi>5%</bdi> after the tanker-attack wave. Ahead of Friday's close, a quarterly derivatives expiry estimated at about $<bdi>9</bdi> trillion was a source of volatility."
+   }
+  ],
+  "note": [
+   {
+    "he": "חוזים עתידיים, לא המדדים עצמם. הציטוטים נלקחו לפני פתיחת המסחר במזומן בארה״ב ביום שישי, ב־<bdi>16:30</bdi> בישראל.",
+    "en": "Futures, not the cash indexes. These quotes were taken before Friday's US cash open at <bdi>16:30</bdi> Israel."
+   },
+   {
+    "he": "תל אביב, סגירת יום שישי: ת״א־<bdi>35</bdi> <bdi>4,259.45</bdi> (<bdi>+0.10%</bdi> מול סגירת חמישי <bdi>4,255.39</bdi>), נכון ל־<bdi>13:44</bdi>. ת״א־<bdi>125</bdi> <bdi>4,165.89</bdi> (<bdi>+0.23%</bdi> מול סגירת חמישי <bdi>4,156.35</bdi>), נכון ל־<bdi>13:48</bdi>. בחדשות החברות: עסקת אנלייט בגרמניה, ותוכנית מגה אור וביג לחוות שרתים במונטנגרו.",
+    "en": "Tel Aviv, Friday close: TA-<bdi>35</bdi> <bdi>4,259.45</bdi> (<bdi>+0.10%</bdi> versus Thursday's close <bdi>4,255.39</bdi>), as of <bdi>13:44</bdi>. TA-<bdi>125</bdi> <bdi>4,165.89</bdi> (<bdi>+0.23%</bdi> versus Thursday's close <bdi>4,156.35</bdi>), as of <bdi>13:48</bdi>. Company news: Enlight's German deal, and Mega Or and Big's Montenegro data-center plan."
+   }
+  ],
+  "tape": [
+   {
+    "sym": "ES",
+    "name": "S&amp;P 500",
+    "last": "7,239",
+    "chg": "−0.30%",
+    "dir": "down",
+    "flag": {
+     "he": "חוזה, לא המדד · <bdi>15:36</bdi> · מול <bdi>7,260.75</bdi>",
+     "en": "Future, not the index · <bdi>15:36</bdi> Israel · vs <bdi>7,260.75</bdi>"
+    },
+    "url": "https://finance.yahoo.com/quote/ES%3DF/"
+   },
+   {
+    "sym": "NQ",
+    "name": "Nasdaq 100",
+    "last": "27,492.50",
+    "chg": "−0.63%",
+    "dir": "down",
+    "flag": {
+     "he": "חוזה, לא המדד · <bdi>15:36</bdi> · מול <bdi>27,668</bdi>",
+     "en": "Future, not the index · <bdi>15:36</bdi> Israel · vs <bdi>27,668</bdi>"
+    },
+    "url": "https://finance.yahoo.com/quote/NQ%3DF/"
+   },
+   {
+    "sym": "YM",
+    "name": "Dow",
+    "last": "49,327",
+    "chg": "−0.08%",
+    "dir": "down",
+    "flag": {
+     "he": "חוזה, לא המדד · <bdi>15:36</bdi> · מול <bdi>49,366</bdi>",
+     "en": "Future, not the index · <bdi>15:36</bdi> Israel · vs <bdi>49,366</bdi>"
+    },
+    "url": "https://finance.yahoo.com/quote/YM%3DF/"
+   },
+   {
+    "sym": "VIX",
+    "name": "VIX",
+    "last": "20.77",
+    "chg": "+1.91%",
+    "dir": "up",
+    "flag": {
+     "he": "מדד, לא חוזה · <bdi>15:31</bdi> · מול <bdi>20.38</bdi>",
+     "en": "Index, not futures · <bdi>15:31</bdi> Israel · vs <bdi>20.38</bdi>"
+    },
+    "url": "https://finance.yahoo.com/quote/%5EVIX/"
+   },
+   {
+    "sym": "USD/ILS",
+    "name": "USD/ILS",
+    "last": "3.3157",
+    "chg": "−0.08%",
+    "dir": "down",
+    "flag": {
+     "he": "שער מט״ח · <bdi>15:46</bdi> · מול סגירת חמישי <bdi>3.3182</bdi> · השקל חזק מעט יותר",
+     "en": "FX spot · <bdi>15:46</bdi> Israel · vs Thursday close <bdi>3.3182</bdi> · shekel slightly firmer"
+    },
+    "url": "https://finance.yahoo.com/quote/ILS%3DX/"
+   },
+   {
+    "sym": "WTI",
+    "name": "WTI",
+    "last": "80.74",
+    "chg": "−0.21%",
+    "dir": "down",
+    "flag": {
+     "he": "חוזה, לא מחיר מזומן · <bdi>15:36</bdi> · מול <bdi>80.91</bdi>",
+     "en": "Future, not cash · <bdi>15:36</bdi> Israel · vs <bdi>80.91</bdi>"
+    },
+    "url": "https://finance.yahoo.com/quote/CL%3DF/"
+   }
+  ],
+  "extra": [
+   {
+    "sym": "BTC",
+    "name": "Bitcoin",
+    "last": "44,041.75",
+    "chg": "−1.63%",
+    "dir": "down",
+    "flag": {
+     "he": "<bdi>15:46</bdi> · מול סגירה קודמת <bdi>44,769.47</bdi>",
+     "en": "<bdi>15:46</bdi> Israel · vs prior close <bdi>44,769.47</bdi>"
+    },
+    "url": "https://finance.yahoo.com/quote/BTC-USD/"
+   },
+   {
+    "sym": "10Y",
+    "name": "US 10Y",
+    "last": "4.971%",
+    "chg": "+7.6bp",
+    "dir": "up",
+    "flag": {
+     "he": "סגירת המזומן של יום חמישי · <bdi>21:59</bdi> · לא ציטוט של היום · מול <bdi>4.895%</bdi>",
+     "en": "Thursday cash close · <bdi>21:59</bdi> Israel · not today's quote · vs <bdi>4.895%</bdi>"
+    },
+    "url": "https://finance.yahoo.com/quote/%5ETNX/"
+   }
+  ],
+  "drivers": [
+   {
+    "kicker": {
+     "he": "ריבית",
+     "en": "Rates"
+    },
+    "headline": {
+     "he": "הבנק המרכזי של יפן העלה ריבית לשיא של 31 שנה — הניקיי חצה 60,000 והין נרגע",
+     "en": "Bank of Japan lifts rates to a 31-year high as the Nikkei tops 60,000"
+    },
+    "bottom": {
+     "he": "הבנק המרכזי של יפן העלה ביום שישי את הריבית ב־<bdi>25</bdi> נקודות בסיס — <bdi>0.25</bdi> נקודת האחוז — ל־<bdi>1.50%</bdi>, השיא זה <bdi>31</bdi> שנה, בהצבעה של <bdi>7</bdi> מול <bdi>2</bdi>. ההעלאה באה אחרי העלאת הפד ב־<bdi>9</bdi> בדצמבר והעלאת הבנק האירופי ב־<bdi>17</bdi> בדצמבר. מדד ניקיי <bdi>225</bdi> נסגר בעלייה של <bdi>1.2%</bdi> ב־<bdi>60,482</bdi> נקודות.",
+     "en": "The Bank of Japan raised its policy rate on Friday by <bdi>25</bdi> basis points — <bdi>0.25</bdi> of a percentage point — to <bdi>1.50%</bdi>, a <bdi>31</bdi>-year high, on a <bdi>7–2</bdi> vote. The move follows the Fed's hike on <bdi>9</bdi> December and the ECB's hike on <bdi>17</bdi> December. Tokyo's Nikkei <bdi>225</bdi> closed up <bdi>1.2%</bdi> at <bdi>60,482</bdi>."
+    },
+    "facts": [
+     {
+      "he": "הין התחזק זמנית ל־<bdi>160.82</bdi> לדולר ונחלש חזרה לסביבות <bdi>161</bdi>, אחרי שהנגיד קזואו אואדה נקט טון מדוד.",
+      "en": "The yen briefly strengthened to <bdi>160.82</bdi> per dollar and then pared the gain to around <bdi>161</bdi>, after Governor Kazuo Ueda struck a measured tone."
+     },
+     {
+      "he": "תשואת האג״ח הממשלתיות של יפן לעשר שנים ירדה משיא תוך־יומי של <bdi>2.72%</bdi>.",
+      "en": "The yield on Japan's <bdi>10</bdi>-year government bond eased off an intraday peak of <bdi>2.72%</bdi>."
+     },
+     {
+      "he": "תשואות גבוהות יותר ביפן מוסיפות לחץ כלפי מעלה על עלויות הגיוס בעולם, לצד תשואת האג״ח האמריקאית לעשר שנים שקרובה ל־<bdi>5%</bdi>.",
+      "en": "Higher Japanese yields add upward pressure to global borrowing costs, alongside the US <bdi>10</bdi>-year yield hovering near <bdi>5%</bdi>."
+     }
+    ],
+    "why": {
+     "he": "אחרי ארה״ב ואירופה, גם יפן מצטרפת להידוק. עבור מי שחשוף למניות צמיחה בוול סטריט, עלות המימון הגלובלית היא הערוץ: תשואות גבוהות יותר ביפן מתומחרות גם מחוץ לטוקיו.",
+     "en": "After the United States and Europe, Japan has joined the tightening. For anyone exposed to growth stocks on Wall Street, global borrowing costs are the channel: higher Japanese yields are priced beyond Tokyo."
+    },
+    "confidence": "confirmed",
+    "source": {
+     "he": "רויטרס, יאהו פייננס ו־CNA",
+     "en": "Reuters, Yahoo Finance and CNA"
+    },
+    "date": {
+     "he": "<bdi>18</bdi> בדצמבר",
+     "en": "<bdi>18</bdi> December"
+    },
+    "links": [
+     {
+      "label": {
+       "he": "רויטרס דרך Investing.com, 18 בדצמבר 2026",
+       "en": "Reuters via Investing.com, 18 December 2026"
+      },
+      "url": "https://www.investing.com/news/economy-news/boj-raises-interest-rates-to-31year-high-5094102"
+     },
+     {
+      "label": {
+       "he": "יאהו פייננס, 18 בדצמבר 2026",
+       "en": "Yahoo Finance, 18 December 2026"
+      },
+      "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-raise-rates-31-001758137.html"
+     },
+     {
+      "label": {
+       "he": "CNA, 18 בדצמבר 2026",
+       "en": "CNA, 18 December 2026"
+      },
+      "url": "https://www.channelnewsasia.com/business/japan-yields-retreat-highs-yen-pares-gains-bojs-measured-tone-672472"
+     }
+    ],
+    "detailQuestion": {
+     "he": "איך העלאת ריבית ביפן משפיעה על שוקי ההון והאג״ח בעולם?",
+     "en": "How does a Bank of Japan rate hike affect global stock and bond markets?"
+    },
+    "image": {
+     "src": "assets/images/boj-hq-tokyo-2010-1600.jpg",
+     "srcset": "assets/images/boj-hq-tokyo-2010-960.jpg 960w, assets/images/boj-hq-tokyo-2010-1600.jpg 1600w",
+     "w": 1600,
+     "h": 1168,
+     "alt": {
+      "he": "בניין המטה של הבנק המרכזי של יפן בטוקיו",
+      "en": "The Bank of Japan head office in Tokyo"
+     },
+     "year": 2010,
+     "caption": {
+      "he": "מטה הבנק המרכזי של יפן בטוקיו",
+      "en": "The Bank of Japan head office in Tokyo"
+     },
+     "credit": "Wiiii",
+     "license": {
+      "label": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    }
+   },
+   {
+    "kicker": {
+     "he": "אנרגיה",
+     "en": "Energy"
+    },
+    "headline": {
+     "he": "הנפט בדרך לזינוק שבועי של מעל 5% אחרי גל תקיפות מכליות של איראן",
+     "en": "Oil heads for a weekly jump above 5% after Iran's tanker attacks"
+    },
+    "bottom": {
+     "he": "חוזי הנפט נחלשו ביום שישי, אבל הדיווחים עדיין שמים את ברנט ואת WTI — הנפט הגולמי שמשמש מדד מחיר בארה״ב — בדרך לעלייה שבועית של יותר מ־<bdi>5%</bdi>. הרקע הוא גל תקיפות של איראן על לפחות שמונה מכליות ביממה, המניין היומי הגדול ביותר מאז שהמלחמה החלה בפברואר.",
+     "en": "Oil futures were lower on Friday, but reports still have Brent and WTI — the US crude benchmark — on pace for a weekly gain of more than <bdi>5%</bdi>. The backdrop is an Iranian strike wave against at least eight tankers in <bdi>24</bdi> hours, the largest daily tally since the war began in February."
+    },
+    "facts": [
+     {
+      "he": "בשעת הציטוט, חוזה ה־WTI נסחר ב־<bdi>80.74</bdi> דולר, <bdi>−0.21%</bdi> מול <bdi>80.91</bdi>. מוקדם יותר ביום שישי צוין ברנט בטווח של כ־<bdi>87.30</bdi>–<bdi>88.90</bdi> דולר.",
+      "en": "At the quote time, the WTI future traded at $<bdi>80.74</bdi>, <bdi>−0.21%</bdi> versus $<bdi>80.91</bdi>. Earlier on Friday Brent was cited in a range of about $<bdi>87.30</bdi>–$<bdi>88.90</bdi>."
+     },
+     {
+      "he": "לפי Verisk Maplecroft, יותר ממחצית תקיפות כלי השיט שתועדו מתחילת דצמבר אירעו מחוץ למצר הורמוז.",
+      "en": "Verisk Maplecroft said more than half of the vessel attacks recorded since the start of December occurred outside the Strait of Hormuz."
+     }
+    ],
+    "why": {
+     "he": "ירידה ביום אחד לא מוחקת את פרמיית הסיכון שנוספה אחרי גל התקיפות — התוספת במחיר בגלל חשש משיבוש באספקה. היא מתגלגלת לדלק, להובלה ימית ולאינפלציה, גם בישראל.",
+     "en": "One down day does not remove the supply-risk premium added after the attack wave — the extra price paid for fear of a disruption. It feeds into fuel, shipping and inflation, including in Israel."
+    },
+    "flags": [
+     {
+      "he": "טווח הברנט הוא טווח שצוין מוקדם יותר ביום שישי, לא ציטוט שעת המהדורה. העלייה השבועית של מעל <bdi>5%</bdi> היא הקצב שדיווחו עליו ביום שישי, לא חישוב סגירה־מול־סגירה במהדורה הזו.",
+      "en": "The Brent range was cited earlier on Friday, not at this edition's quote time. The weekly gain above <bdi>5%</bdi> is the pace reported on Friday, not a close-to-close calculation in this edition."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "CNBC ורויטרס",
+     "en": "CNBC and Reuters"
+    },
+    "date": {
+     "he": "<bdi>18</bdi> בדצמבר",
+     "en": "<bdi>18</bdi> December"
+    },
+    "links": [
+     {
+      "label": {
+       "he": "CNBC, 18 בדצמבר 2026",
+       "en": "CNBC, 18 December 2026"
+      },
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+     },
+     {
+      "label": {
+       "he": "רויטרס דרך אל־מוניטור, 17 בדצמבר 2026",
+       "en": "Reuters via Al-Monitor, 17 December 2026"
+      },
+      "url": "https://www.al-monitor.com/originals/2026/12/iran-hits-least-eight-oil-tankers-day-sources-say"
+     }
+    ],
+    "detailQuestion": {
+     "he": "למה מחיר הנפט עדיין בדרך לעלייה שבועית חדה למרות הירידה ביום שישי?",
+     "en": "Why is oil still set for a sharp weekly gain despite dipping on Friday?"
+    },
+    "image": {
+     "src": "assets/images/tanker-abqaiq-2003-1600.jpg",
+     "srcset": "assets/images/tanker-abqaiq-2003-960.jpg 960w, assets/images/tanker-abqaiq-2003-1600.jpg 1600w",
+     "w": 1600,
+     "h": 1042,
+     "alt": {
+      "he": "מכלית הנפט אבקייק ליד מסוף טעינה במפרץ הפרסי",
+      "en": "The oil tanker Abqaiq alongside a loading terminal in the Persian Gulf"
+     },
+     "year": 2003,
+     "caption": {
+      "he": "מכלית הנפט אבקייק במסוף מינא אלבכר, המפרץ הפרסי",
+      "en": "The oil tanker Abqaiq at the Mina Al Bakr terminal, Persian Gulf"
+     },
+     "credit": "Andrew M. Meyers",
+     "license": {
+      "label": "Public domain",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+     }
+    }
+   },
+   {
+    "kicker": {
+     "he": "וול סטריט",
+     "en": "Wall Street"
+    },
+    "headline": {
+     "he": "וול סטריט עצרה לנשום ביום שישי אחרי זינוק השבבים, לפני פקיעת נגזרים בשיא של 9 טריליון דולר",
+     "en": "Wall Street paused on Friday after the chip surge, before a $9 trillion derivatives expiry"
+    },
+    "bottom": {
+     "he": "חוזי ה־S&amp;P <bdi>500</bdi> והנאסד״ק נחלשו ביום שישי, וחוזה הדאו היה כמעט ללא שינוי, אחרי ששלושת המדדים המובילים רשמו בחמישי את העלייה היומית החדה ביותר מאז <bdi>23</bdi> בנובמבר, בהובלת השבבים. לפני סגירת יום שישי הייתה פקיעה מרובעת: יום רבעוני שבו פוקעים יחד אופציות על מדדים, אופציות על מניות בודדות וחוזים עתידיים.",
+     "en": "S&amp;P <bdi>500</bdi> and Nasdaq futures were lower on Friday, and the Dow future was nearly unchanged, after all three major indexes logged their biggest one-day jump since <bdi>23</bdi> November on Thursday, led by semiconductors. Ahead of Friday's close came quadruple witching: the quarterly session when index options, single-stock options and futures expire together."
+    },
+    "facts": [
+     {
+      "he": "הנאסד״ק עלה בחמישי ב־<bdi>4%</bdi>. היקף הפקיעה המרובעת מוערך בשיא של כ־<bdi>9</bdi> טריליון דולר.",
+      "en": "The Nasdaq rose <bdi>4%</bdi> on Thursday. Quadruple witching is estimated at a record of about $<bdi>9</bdi> trillion."
+     },
+     {
+      "he": "ביום חמישי נשאל מזכיר המסחר הווארד לוטניק בלחץ בוועדת הבנקאות של הסנאט על הברחת שבבי אנבידיה לסין.",
+      "en": "On Thursday, Commerce Secretary Howard Lutnick faced heated questioning at the Senate Banking Committee over Nvidia chip smuggling to China."
+     }
+    ],
+    "why": {
+     "he": "אחרי יום חריג בעליות, פקיעה בהיקף כזה מוסיפה נפח ותנודות לקראת סגירת יום שישי. במקביל, הדיון בסנאט משאיר פתוחה את שאלת הפיקוח על יצוא השבבים.",
+     "en": "After an outsized up day, an expiry of that size adds volume and swings into Friday's close. At the same time, the Senate hearing leaves the chip-export question open."
+    },
+    "flags": [
+     {
+      "he": "היקף של כ־<bdi>9</bdi> טריליון דולר הוא אומדן, לא סיכום רשמי של הבורסה.",
+      "en": "The figure of about $<bdi>9</bdi> trillion is an estimate, not an official exchange total."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "רויטרס ו־CNBC",
+     "en": "Reuters and CNBC"
+    },
+    "date": {
+     "he": "<bdi>18</bdi> בדצמבר",
+     "en": "<bdi>18</bdi> December"
+    },
+    "links": [
+     {
+      "label": {
+       "he": "רויטרס דרך StreetInsider, 18 בדצמבר 2026",
+       "en": "Reuters via StreetInsider, 18 December 2026"
+      },
+      "url": "https://www.streetinsider.com/Reuters/US+stock+futures+dip+as+chip+rally+pauses%3B+Micron%2C+Nike+slide+after+results/27493053.html"
+     },
+     {
+      "label": {
+       "he": "CNBC, 18 בדצמבר 2026",
+       "en": "CNBC, 18 December 2026"
+      },
+      "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html"
+     },
+     {
+      "label": {
+       "he": "CNBC, 17 בדצמבר 2026",
+       "en": "CNBC, 17 December 2026"
+      },
+      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+     }
+    ],
+    "detailQuestion": {
+     "he": "מהי פקיעה מרובעת ולמה היא מגבירה תנודתיות בוול סטריט?",
+     "en": "What is quadruple witching and why does it amplify Wall Street volatility?"
+    },
+    "image": {
+     "src": "assets/images/nyse-broad-2017-1600.jpg",
+     "srcset": "assets/images/nyse-broad-2017-960.jpg 960w, assets/images/nyse-broad-2017-1600.jpg 1600w",
+     "w": 1600,
+     "h": 1068,
+     "alt": {
+      "he": "חזית הבורסה לניירות ערך בניו יורק ברחוב ברוד",
+      "en": "The New York Stock Exchange facade on Broad Street"
+     },
+     "year": 2017,
+     "caption": {
+      "he": "הבורסה לניירות ערך בניו יורק, ברוד ווול סטריט",
+      "en": "The New York Stock Exchange at Broad and Wall Street"
+     },
+     "credit": "Arild Vågen",
+     "license": {
+      "label": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+     }
+    }
+   },
+   {
+    "kicker": {
+     "he": "קריפטו",
+     "en": "Crypto"
+    },
+    "headline": {
+     "he": "הביטקוין יורד מתחת ל־45 אלף דולר — בדרך לשבוע עשירי של ירידות מתוך 11",
+     "en": "Bitcoin falls below $45,000, toward a 10th down week in 11"
+    },
+    "bottom": {
+     "he": "הביטקוין נסחר מתחת ל־<bdi>45,000</bdi> דולר, והדיווחים שמים אותו בירידה שבועית של כ־<bdi>6%</bdi>–<bdi>7%</bdi> — שבוע עשירי של ירידות מתוך <bdi>11</bdi>. על השוק לוחצים העלאות ריבית של הפד, הבנק האירופי והבנק המרכזי של יפן, וגם פדיונות מקרנות סל (ETF) אמריקאיות שעוקבות אחרי מחירו.",
+     "en": "Bitcoin is trading below $<bdi>45,000</bdi>, and reports put it down about <bdi>6%</bdi>–<bdi>7%</bdi> on the week — a <bdi>10th</bdi> down week in <bdi>11</bdi>. The market is weighed down by rate hikes from the Fed, the ECB and the Bank of Japan, and by withdrawals from US exchange-traded funds (ETFs) that track its price."
+    },
+    "facts": [
+     {
+      "he": "בשעת הציטוט המחיר היה <bdi>44,041.75</bdi> דולר, <bdi>−1.63%</bdi> מול סגירה קודמת של <bdi>44,769.47</bdi>. זה כ־<bdi>64%</bdi> מתחת לשיא אוקטובר, כ־<bdi>126,100</bdi> דולר.",
+      "en": "At the quote time the price was $<bdi>44,041.75</bdi>, <bdi>−1.63%</bdi> versus a prior close of $<bdi>44,769.47</bdi>. That is about <bdi>64%</bdi> below the October peak of about $<bdi>126,100</bdi>."
+     },
+     {
+      "he": "הדיווחים מציינים פדיונות של כ־<bdi>915</bdi> מיליון דולר מקרנות הסל האמריקאיות על הביטקוין. מניות Coinbase ו־Strategy ירדו במסחר המוקדם.",
+      "en": "Reports cite about $<bdi>915</bdi> million of outflows from US spot Bitcoin ETFs. Coinbase and Strategy shares slipped in pre-market trading."
+     }
+    ],
+    "why": {
+     "he": "סבב העלאות מתואם מושך כסף מנכסי סיכון, והפדיונות מקרנות הסל מוסיפים מכירות בביטקוין עצמו. מניות שקשורות לקריפטו זזות יחד איתו.",
+     "en": "A synchronized round of rate hikes pulls money from risk assets, and the ETF outflows add selling in bitcoin itself. Crypto-linked shares are moving with it."
+    },
+    "flags": [
+     {
+      "he": "הירידה השבועית של כ־<bdi>6%</bdi>–<bdi>7%</bdi> והספירה של עשרה שבועות מתוך <bdi>11</bdi> הן מן הדיווחים של יום שישי. השינוי היומי הוא ציטוט שעת המהדורה.",
+      "en": "The weekly drop of about <bdi>6%</bdi>–<bdi>7%</bdi> and the count of ten down weeks in <bdi>11</bdi> come from Friday's reports. The daily change is this edition's quote."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "רויטרס ו־AsiaToday",
+     "en": "Reuters and AsiaToday"
+    },
+    "date": {
+     "he": "<bdi>18</bdi> בדצמבר",
+     "en": "<bdi>18</bdi> December"
+    },
+    "links": [
+     {
+      "label": {
+       "he": "רויטרס דרך Investing.com, 18 בדצמבר 2026",
+       "en": "Reuters via Investing.com, 18 December 2026"
+      },
+      "url": "https://ng.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-2867569"
+     },
+     {
+      "label": {
+       "he": "AsiaToday, 18 בדצמבר 2026",
+       "en": "AsiaToday, 18 December 2026"
+      },
+      "url": "https://en.asiatoday.co.kr/view.php?key=20261218001517243"
+     }
+    ],
+    "detailQuestion": {
+     "he": "מה גורם לרצף הירידות הממושך בביטקוין?",
+     "en": "What is driving Bitcoin's prolonged losing streak?"
+    },
+    "textOnly": true
+   }
+  ],
+  "catalysts": [
+   {
+    "ticker": "MU",
+    "kicker": {
+     "he": "שבבים",
+     "en": "Semiconductors"
+    },
+    "headline": {
+     "he": "מיקרון הגדילה את ההכנסות ביותר מפי ארבעה — ואזהרה על 2027 מפילה את המניה",
+     "en": "Micron's revenue more than quadruples, but a 2027 warning hits the stock"
+    },
+    "bottom": {
+     "he": "מיקרון דיווחה על הכנסות של <bdi>63.61</bdi> מיליארד דולר ברבעון הפיסקאלי הראשון, יותר מפי ארבעה לעומת התקופה המקבילה, מעל צפי LSEG של <bdi>62.12</bdi> מיליארד. התחזית לרבעון השני היא כ־<bdi>68</bdi> מיליארד דולר, והמנכ״ל סנג׳אי מהרוטרה אמר שהיצע שבבי הזיכרון צפוי להישאר הדוק גם ב־<bdi>2027</bdi>–<bdi>2028</bdi>.",
+     "en": "Micron reported fiscal first-quarter revenue of $<bdi>63.61</bdi> billion, more than four times a year earlier and above the LSEG consensus of $<bdi>62.12</bdi> billion. It forecast second-quarter revenue near $<bdi>68</bdi> billion, and chief executive Sanjay Mehrotra said memory supply should stay tight through <bdi>2027</bdi>–<bdi>2028</bdi>."
+    },
+    "facts": [
+     {
+      "he": "ההנהלה הזהירה מהאטה במשלוחי סמארטפונים ומחשבים אישיים בעולם בשנה הבאה.",
+      "en": "Management flagged slowing global smartphone and personal-computer shipments next year."
+     },
+     {
+      "he": "המניה ירדה ביותר מ־<bdi>5%</bdi>–<bdi>7%</bdi> במסחר המאוחר שאחרי הדוח ובמסחר המוקדם של יום שישי.",
+      "en": "The shares fell more than <bdi>5%</bdi>–<bdi>7%</bdi> in extended trading after the report and in Friday's pre-market session."
+     }
+    ],
+    "why": {
+     "he": "הביקוש לזיכרון לבינה מלאכותית הביא רבעון שיא, אבל האזהרה על טלפונים ומחשבים מראה שהראלי בשבבים רגיש גם לסדק בביקוש הצרכני.",
+     "en": "Demand for AI memory produced a record quarter, but the warning on phones and PCs shows the chip rally is also sensitive to a crack in consumer demand."
+    },
+    "flags": [
+     {
+      "he": "טווח הירידה של <bdi>5%</bdi>–<bdi>7%</bdi> משתרע על המסחר המאוחר ועל המסחר המוקדם, ואין כאן שער סגירה אחד.",
+      "en": "The <bdi>5%</bdi>–<bdi>7%</bdi> decline spans extended trading and the pre-market, and it is not a single closing print."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "CNBC ורויטרס",
+     "en": "CNBC and Reuters"
+    },
+    "date": {
+     "he": "<bdi>18</bdi> בדצמבר",
+     "en": "<bdi>18</bdi> December"
+    },
+    "links": [
+     {
+      "label": {
+       "he": "CNBC, 18 בדצמבר 2026",
+       "en": "CNBC, 18 December 2026"
+      },
+      "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html"
+     },
+     {
+      "label": {
+       "he": "רויטרס דרך StreetInsider, 18 בדצמבר 2026",
+       "en": "Reuters via StreetInsider, 18 December 2026"
+      },
+      "url": "https://www.streetinsider.com/Reuters/US+stock+futures+dip+as+chip+rally+pauses%3B+Micron%2C+Nike+slide+after+results/27493053.html"
+     }
+    ],
+    "detailQuestion": {
+     "he": "למה מניית מיקרון יורדת למרות שיא בהכנסות ותחזית חזקה?",
+     "en": "Why is Micron's stock falling despite record revenue and strong guidance?"
+    },
+    "image": {
+     "src": "assets/images/micron-taichung-1600.jpg",
+     "srcset": "assets/images/micron-taichung-960.jpg 960w, assets/images/micron-taichung-1600.jpg 1600w",
+     "w": 1600,
+     "h": 1200,
+     "alt": {
+      "he": "מפעל של מיקרון בטאיצ׳ונג ועליו שם החברה",
+      "en": "A Micron plant in Taichung with the company name on the building"
+     },
+     "year": 2023,
+     "caption": {
+      "he": "מפעל מיקרון בטאיצ׳ונג, טייוואן",
+      "en": "A Micron plant in Taichung, Taiwan"
+     },
+     "credit": "Thingreenline4546",
+     "license": {
+      "label": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+     }
+    }
+   },
+   {
+    "ticker": "NKE",
+    "kicker": {
+     "he": "צריכה",
+     "en": "Consumer"
+    },
+    "headline": {
+     "he": "נייקי מחמיצה את התחזיות: צניחה של 29% במכירות בסין מכבידה על תוכנית ההבראה",
+     "en": "Nike misses estimates as Greater China sales plunge 29%"
+    },
+    "bottom": {
+     "he": "ההכנסות של נייקי ברבעון הפיסקאלי השני ירדו <bdi>11%</bdi> ל־<bdi>11.02</bdi> מיליארד דולר, מתחת לצפי של <bdi>11.10</bdi> מיליארד, והרווח למניה (EPS) היה <bdi>0.37</bdi> דולר לעומת צפי של <bdi>0.38</bdi>. הירידה נרשמה בכל האזורים המרכזיים, והחברה אישררה תחזית שנתית לירידת הכנסות חד־ספרתית גבוהה ולרווח מתואם של <bdi>1.15</bdi>–<bdi>1.35</bdi> דולר למניה.",
+     "en": "Nike's fiscal second-quarter revenue fell <bdi>11%</bdi> to $<bdi>11.02</bdi> billion, below a consensus of $<bdi>11.10</bdi> billion, and earnings per share (EPS) were $<bdi>0.37</bdi> against an estimate of $<bdi>0.38</bdi>. Sales fell in every major region, and the company reaffirmed a full-year outlook for a high-single-digit revenue drop and adjusted EPS of $<bdi>1.15</bdi>–$<bdi>1.35</bdi>."
+    },
+    "facts": [
+     {
+      "he": "סין רבתי ירדה <bdi>29%</bdi> ל־<bdi>1.01</bdi> מיליארד דולר. צפון אמריקה ירדה <bdi>8%</bdi> ל־<bdi>5.21</bdi> מיליארד. EMEA — אירופה, המזרח התיכון ואפריקה — ירדה <bdi>12%</bdi>.",
+      "en": "Greater China fell <bdi>29%</bdi> to $<bdi>1.01</bdi> billion. North America fell <bdi>8%</bdi> to $<bdi>5.21</bdi> billion. EMEA — Europe, the Middle East and Africa — fell <bdi>12%</bdi>."
+     },
+     {
+      "he": "המניה ירדה ביותר מ־<bdi>2%</bdi> במסחר שאחרי הסגירה ביום חמישי.",
+      "en": "The shares fell more than <bdi>2%</bdi> in after-hours trading on Thursday."
+     }
+    ],
+    "why": {
+     "he": "הנפילה בסין, לצד ירידה גם באמריקה ובאירופה, מראה שתוכנית ההבראה של המנכ״ל אליוט היל עדיין לא הפכה את הביקוש.",
+     "en": "The drop in China, alongside declines in America and Europe, shows that chief executive Elliott Hill's turnaround has not yet reversed demand."
+    },
+    "flags": [
+     {
+      "he": "ירידת המניה היא מן המסחר שאחרי הסגירה ביום חמישי, לא משער הפתיחה של יום שישי.",
+      "en": "The share decline is from Thursday's after-hours session, not from Friday's open."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "CNBC ורויטרס",
+     "en": "CNBC and Reuters"
+    },
+    "date": {
+     "he": "<bdi>18</bdi> בדצמבר",
+     "en": "<bdi>18</bdi> December"
+    },
+    "links": [
+     {
+      "label": {
+       "he": "CNBC, 17 בדצמבר 2026",
+       "en": "CNBC, 17 December 2026"
+      },
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
+     },
+     {
+      "label": {
+       "he": "רויטרס דרך Investing.com, 17 בדצמבר 2026",
+       "en": "Reuters via Investing.com, 17 December 2026"
+      },
+      "url": "https://www.investing.com/news/stock-market-news/nike-misses-quarterly-revenue-estimates-as-china-weakness-drags-turnaround-5093563"
+     }
+    ],
+    "detailQuestion": {
+     "he": "אילו אזורים בעולם פגעו הכי קשה במכירות של נייקי?",
+     "en": "Which regions weighed most heavily on Nike's quarterly sales?"
+    },
+    "image": {
+     "src": "assets/images/nike-hq-1600.jpg",
+     "srcset": "assets/images/nike-hq-960.jpg 960w, assets/images/nike-hq-1600.jpg 1600w",
+     "w": 1600,
+     "h": 1048,
+     "alt": {
+      "he": "קמפוס המטה של נייקי בביברטון מול אגם",
+      "en": "Nike's headquarters campus in Beaverton across a lake"
+     },
+     "year": 2017,
+     "caption": {
+      "he": "מטה נייקי בביברטון, אורגון",
+      "en": "Nike headquarters in Beaverton, Oregon"
+     },
+     "credit": "Coolcaesar",
+     "license": {
+      "label": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+     }
+    }
+   },
+   {
+    "ticker": "NVO",
+    "kicker": {
+     "he": "תרופות",
+     "en": "Pharmaceuticals"
+    },
+    "headline": {
+     "he": "נובו נורדיסק מקבלת אישור FDA לזריקת ההרזיה Glemway — ומכוונת למחיר תחרותי",
+     "en": "Novo Nordisk wins FDA approval for obesity injection Glemway"
+    },
+    "bottom": {
+     "he": "מינהל המזון והתרופות האמריקאי (FDA) אישר את Glemway, זריקה שבועית של נובו נורדיסק לירידה במשקל ולשמירה עליו אצל מבוגרים. התרופה, שמכונה גם CagriSema, משלבת סמגלוטיד עם קגרילינטיד — אנלוג עמיילין, הורמון שמשפיע על תחושת השובע, והראשון מסוגו שאושר ב־FDA.",
+     "en": "The US Food and Drug Administration (FDA) approved Glemway, Novo Nordisk's once-weekly injection for adult weight loss and maintenance. The drug, also called CagriSema, combines semaglutide with cagrilintide — an amylin analog, a hormone-like drug that affects the feeling of fullness, and the first of its kind the FDA has approved."
+    },
+    "facts": [
+     {
+      "he": "נובו מתכננת השקה בארה״ב בתחילת ינואר <bdi>2027</bdi> במחיר מזומן של <bdi>299</bdi> דולר לחודש, מול <bdi>349</bdi> דולר ל־Wegovy שלה ו־<bdi>449</bdi> דולר ל־Zepbound של אלי לילי.",
+      "en": "Novo plans a US launch in early January <bdi>2027</bdi> at a cash price of $<bdi>299</bdi> a month, against $<bdi>349</bdi> for its Wegovy and $<bdi>449</bdi> for Eli Lilly's Zepbound."
+     },
+     {
+      "he": "המניה עלתה במסחר המוקדם. האישור מגיע אחרי אכזבה קודמת מניסוי ראש־בראש.",
+      "en": "The shares rose in pre-market trading. The approval follows an earlier head-to-head trial disappointment."
+     }
+    ],
+    "why": {
+     "he": "מחיר מזומן נמוך יותר מ־Wegovy ומ־Zepbound הוא הכלי של נובו להגן על נתח בשוק תרופות ההשמנה, אחרי שהניסוי הקודם איכזב.",
+     "en": "A lower cash price than Wegovy and Zepbound is Novo's tool for defending share in the obesity-drug market after the earlier trial disappointed."
+    },
+    "flags": [
+     {
+      "he": "מועד ההשקה ומחיר המזומן הם תוכנית החברה לינואר <bdi>2027</bdi>, לא מחיר שכבר נגבה. לא פורסם אחוז העלייה במניה.",
+      "en": "The launch date and the cash price are the company's plan for January <bdi>2027</bdi>, not a price already charged. No percentage was given for the share rise."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "ה־FDA ו־CNBC",
+     "en": "The FDA and CNBC"
+    },
+    "date": {
+     "he": "<bdi>18</bdi> בדצמבר",
+     "en": "<bdi>18</bdi> December"
+    },
+    "links": [
+     {
+      "label": {
+       "he": "ה־FDA, 18 בדצמבר 2026",
+       "en": "FDA, 18 December 2026"
+      },
+      "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance"
+     },
+     {
+      "label": {
+       "he": "CNBC, 17 בדצמבר 2026",
+       "en": "CNBC, 17 December 2026"
+      },
+      "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html"
+     }
+    ],
+    "detailQuestion": {
+     "he": "איך Glemway מתומחרת מול התרופות הקיימות בשוק ההרזיה?",
+     "en": "How is Glemway priced compared with existing weight-loss drugs?"
+    },
+    "image": {
+     "src": "assets/images/novo-nordisk-bagsvaerd-2016-1600.jpg",
+     "srcset": "assets/images/novo-nordisk-bagsvaerd-2016-960.jpg 960w, assets/images/novo-nordisk-bagsvaerd-2016-1600.jpg 1600w",
+     "w": 1600,
+     "h": 1036,
+     "alt": {
+      "he": "בניין המטה של נובו נורדיסק ושלט עם שם החברה",
+      "en": "Novo Nordisk headquarters and a sign with the company name"
+     },
+     "year": 2016,
+     "caption": {
+      "he": "מטה נובו נורדיסק בבאסוארד, דנמרק",
+      "en": "Novo Nordisk headquarters in Bagsværd, Denmark"
+     },
+     "credit": "Johan Wessman",
+     "license": {
+      "label": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0/"
+     }
+    }
+   },
+   {
+    "ticker": "QCOM",
+    "kicker": {
+     "he": "שבבי מובייל",
+     "en": "Mobile chips"
+    },
+    "headline": {
+     "he": "קוואלקום מאשרת קיצוצי עובדים בצל היחלשות שוק שבבי הסמארטפונים",
+     "en": "Qualcomm confirms job cuts as the smartphone-chip market weakens"
+    },
+    "bottom": {
+     "he": "קוואלקום אישרה פיטורים בקבוצה, ובכללם כ־<bdi>5%</bdi> מעובדי חטיבת Alphawave, שבה לא צפתה בתחילה קיצוץ מהותי. החברה לא פרסמה את מספר המפוטרים הכולל.",
+     "en": "Qualcomm confirmed layoffs across the group, including about <bdi>5%</bdi> of staff at its Alphawave unit, where it had initially expected no material cuts. The company did not publish a group-wide total."
+    },
+    "facts": [
+     {
+      "he": "ההתייקרות בשבבי הזיכרון לוחצת על יצרני אלקטרוניקה צרכנית ועל הביקוש לסמארטפונים, ומשם אל המרווחים ואל כוח האדם של יצרנית שבבי מובייל.",
+      "en": "Surging memory-chip prices are squeezing consumer-electronics makers and smartphone demand, and from there the margins and headcount of a mobile-chip maker."
+     }
+    ],
+    "why": {
+     "he": "עלויות הזיכרון שנלוות לבינה מלאכותית כבר לא נשארות אצל יצרני הזיכרון. הן מגיעות גם לקיצוץ משרות אצל ספקית השבבים של הטלפונים.",
+     "en": "The memory costs that come with AI are no longer staying with the memory makers. They are also reaching job cuts at a supplier of phone chips."
+    },
+    "flags": [
+     {
+      "he": "מקור אחד, רויטרס. לא פורסם מספר כולל של מפוטרים.",
+      "en": "One source, Reuters. No group-wide headcount was published."
+     }
+    ],
+    "confidence": "likely",
+    "source": {
+     "he": "רויטרס",
+     "en": "Reuters"
+    },
+    "date": {
+     "he": "<bdi>18</bdi> בדצמבר",
+     "en": "<bdi>18</bdi> December"
+    },
+    "links": [
+     {
+      "label": {
+       "he": "רויטרס דרך Investing.com, 18 בדצמבר 2026",
+       "en": "Reuters via Investing.com, 18 December 2026"
+      },
+      "url": "https://www.investing.com/news/stock-market-news/qualcomm-confirms-it-is-cutting-jobs-5094386"
+     }
+    ],
+    "detailQuestion": {
+     "he": "למה עליית מחירי הזיכרון פוגעת בקוואלקום?",
+     "en": "Why are surging memory prices hurting Qualcomm?"
+    },
+    "image": {
+     "src": "assets/images/qualcomm-hq-lajolla-2015-1600.jpg",
+     "srcset": "assets/images/qualcomm-hq-lajolla-2015-960.jpg 960w, assets/images/qualcomm-hq-lajolla-2015-1600.jpg 1600w",
+     "w": 1600,
+     "h": 1370,
+     "alt": {
+      "he": "מגדל המטה של קוואלקום ועליו שם החברה",
+      "en": "Qualcomm's headquarters tower with the company name on it"
+     },
+     "year": 2015,
+     "caption": {
+      "he": "מטה קוואלקום בלה הויה, סן דייגו",
+      "en": "Qualcomm headquarters in La Jolla, San Diego"
+     },
+     "credit": "Coolcaesar",
+     "license": {
+      "label": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+     }
+    }
+   },
+   {
+    "ticker": "ENLT",
+    "kicker": {
+     "he": "אנרגיה מתחדשת",
+     "en": "Renewables"
+    },
+    "headline": {
+     "he": "אנלייט רוכשת 90% ממפתחת אנרגיה מתחדשת בגרמניה בעסקה של כ־370 מיליון אירו",
+     "en": "Enlight to buy 90% of German renewables developer EEF for about €370 million"
+    },
+    "bottom": {
+     "he": "אנלייט, חברה ישראלית שמניותיה נסחרות בתל אביב ובנאסד״ק, הודיעה ביום חמישי כי תרכוש <bdi>90%</bdi> מ־EEF, מפתחת אנרגיה מתחדשת מברלין. לחברה הנרכשת צבר של כ־<bdi>2.5</bdi> ג׳יגה־ואט ברוח יבשתית, בשמש ובאגירת אנרגיה. ג׳יגה־ואט הוא אלף מגה־ואט.",
+     "en": "Enlight, an Israeli company listed in Tel Aviv and on Nasdaq, said on Thursday that it will buy <bdi>90%</bdi> of EEF, a Berlin renewable-energy developer. The target has a pipeline of about <bdi>2.5</bdi> gigawatts in onshore wind, solar and storage. A gigawatt is a thousand megawatts."
+    },
+    "facts": [
+     {
+      "he": "התמורה: כ־<bdi>72</bdi> מיליון אירו במזומן להון, לפי שווי הון מוערך של כ־<bdi>80</bdi> מיליון אירו, ועוד נטילת הלוואות בעלים של כ־<bdi>300</bdi> מיליון אירו. יחד כ־<bdi>370</bdi> מיליון אירו. ההשלמה מתוכננת לרבעון הראשון של <bdi>2027</bdi>.",
+      "en": "The consideration is about €<bdi>72</bdi> million of equity, at an implied equity value of about €<bdi>80</bdi> million, plus about €<bdi>300</bdi> million of assumed shareholder loans. Together that is about €<bdi>370</bdi> million. Closing is targeted for the first quarter of <bdi>2027</bdi>."
+     },
+     {
+      "he": "ביום חמישי עלתה המניה <bdi>6.63%</bdi> בתל אביב ו־<bdi>10.03%</bdi> בנאסד״ק בסגירה.",
+      "en": "On Thursday the shares rose <bdi>6.63%</bdi> in Tel Aviv and <bdi>10.03%</bdi> at the Nasdaq close."
+     }
+    ],
+    "why": {
+     "he": "גרמניה היא שוק החשמל הגדול באיחוד האירופי. הרכישה מרחיבה את אנלייט מעבר לארה״ב ולישראל אל צבר אירופי של רוח, שמש ואגירה.",
+     "en": "Germany is the largest electricity market in the European Union. The purchase extends Enlight beyond the United States and Israel into a European pipeline of wind, solar and storage."
+    },
+    "flags": [
+     {
+      "he": "העסקה טרם הושלמה. סכומי ההון וההלוואות הם מהודעת החברה.",
+      "en": "The deal has not closed. The equity and loan figures come from the company's announcement."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "אנלייט וגלובס",
+     "en": "Enlight and Globes"
+    },
+    "date": {
+     "he": "<bdi>18</bdi> בדצמבר",
+     "en": "<bdi>18</bdi> December"
+    },
+    "links": [
+     {
+      "label": {
+       "he": "אנלייט דרך GlobeNewswire, 17 בדצמבר 2026",
+       "en": "Enlight via GlobeNewswire, 17 December 2026"
+      },
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423319/0/en/enlight-accelerates-its-european-growth-with-agreement-to-acquire-90-of-german-renewable-energy-developer-eef.html"
+     },
+     {
+      "label": {
+       "he": "גלובס, 17 בדצמבר 2026",
+       "en": "Globes, 17 December 2026"
+      },
+      "url": "https://en.globes.co.il/en/article-thu-german-acquisition-boosts-enlight-1001568084"
+     }
+    ],
+    "detailQuestion": {
+     "he": "מה כוללת העסקה של אנלייט בגרמניה ומתי היא צפויה להיסגר?",
+     "en": "What does Enlight's German deal include and when is it expected to close?"
+    },
+    "textOnly": true
+   }
+  ],
+  "calendar": {
+   "items": [
+    {
+     "date": "2026-12-18",
+     "time": "15:30",
+     "et": "08:30",
+     "label": {
+      "he": "מאזן החשבון השוטף של ארה״ב, הרבעון השלישי של 2026",
+      "en": "US current-account balance, third quarter 2026"
+     },
+     "result": {
+      "he": "הגירעון בחשבון השוטף גדל ב־<bdi>101.4</bdi> מיליארד דולר, או <bdi>39.0%</bdi>, ל־<bdi>361.4</bdi> מיליארד דולר ברבעון השלישי. גירעון הרבעון השני תוקן ל־<bdi>260.0</bdi> מיליארד דולר.",
+      "en": "The current-account deficit widened by $<bdi>101.4</bdi> billion, or <bdi>39.0%</bdi>, to $<bdi>361.4</bdi> billion in the third quarter. The second-quarter deficit was revised to $<bdi>260.0</bdi> billion."
+     },
+     "detail": [
+      {
+       "he": "ההרחבה נבעה בעיקר מגירעון גדול יותר בסחורות. הגירעון ברבעון השלישי היה <bdi>4.4%</bdi> מהתוצר, לעומת <bdi>3.2%</bdi> ברבעון השני. BEA <bdi>26-55</bdi>. <a href=\"https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026\">הפרסום של BEA</a>.",
+       "en": "The widening mostly reflected a larger deficit on goods. The third-quarter deficit was <bdi>4.4%</bdi> of GDP, up from <bdi>3.2%</bdi> in the second quarter. BEA <bdi>26-55</bdi>. <a href=\"https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026\">BEA release</a>."
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "17:00",
+     "et": "10:00",
+     "label": {
+      "he": "סקר אמון הצרכנים של אוניברסיטת מישיגן, דצמבר סופי",
+      "en": "University of Michigan consumer sentiment, December final"
+     },
+     "result": {
+      "he": "הקריאה הסופית של מדד אמון הצרכנים של אוניברסיטת מישיגן לדצמבר עמדה על <bdi>56.4</bdi>.",
+      "en": "The final December reading of the University of Michigan consumer sentiment index was <bdi>56.4</bdi>."
+     },
+     "detail": [
+      {
+       "he": "האומדן המוקדם לדצמבר היה <bdi>55.7</bdi>, והקריאה הסופית של נובמבר הייתה <bdi>51.5</bdi>. מדד התנאים הנוכחיים עמד על <bdi>52.9</bdi> ומדד הציפיות על <bdi>58.7</bdi>. ציפיות האינפלציה לשנה עמדו על <bdi>3.5%</bdi>, ולטווח הארוך על <bdi>3.2%</bdi>, ללא שינוי מהאומדן המוקדם. <a href=\"https://www.sca.isr.umich.edu/\">אוניברסיטת מישיגן</a>.",
+       "en": "The preliminary December reading was <bdi>55.7</bdi>, and November's final reading was <bdi>51.5</bdi>. Current conditions were <bdi>52.9</bdi> and expectations were <bdi>58.7</bdi>. Year-ahead inflation expectations were <bdi>3.5%</bdi> and long-run expectations were <bdi>3.2%</bdi>, both unchanged from the preliminary reading. <a href=\"https://www.sca.isr.umich.edu/\">University of Michigan</a>."
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "23:00",
+     "et": "16:00",
+     "label": {
+      "he": "פקיעה מרובעת בארה״ב: אופציות וחוזים עתידיים",
+      "en": "US quadruple witching: options and futures expiration"
+     },
+     "detail": [
+      {
+       "he": "הפקיעה התקיימה ביום שישי ב־<bdi>23:00</bdi> בישראל (<bdi>16:00</bdi> ET), לקראת סגירת המסחר. אומדן של כ־<bdi>9</bdi> טריליון דולר באופציות על מדדים, אופציות על מניות בודדות וחוזים עתידיים שפקעו יחד. תוצאות הסגירה אינן במהדורה הזו.",
+       "en": "The expiry took place on Friday at <bdi>23:00</bdi> Israel (<bdi>16:00</bdi> ET), into the cash close. An estimated $<bdi>9</bdi> trillion of index options, single-stock options and futures expired together. Closing results are not in this edition."
+      }
+     ],
+     "status": "unavailable"
+    },
+    {
+     "date": "2026-12-23",
+     "time": "15:30",
+     "et": "08:30",
+     "label": {
+      "he": "מדד מחירי ההוצאה לצריכה פרטית בארה״ב, נובמבר",
+      "en": "US personal consumption expenditures price index, November"
+     },
+     "detail": [
+      {
+       "he": "מתוכנן ליום רביעי, <bdi>23</bdi> בדצמבר, <bdi>15:30</bdi> בישראל (<bdi>08:30</bdi> ET). זה מדד האינפלציה שהפד מעדיף, אחרי העלאת הריבית ב־<bdi>9</bdi> בדצמבר, בשבוע מסחר מקוצר לקראת חג המולד.",
+       "en": "Scheduled for Wednesday, <bdi>23</bdi> December, <bdi>15:30</bdi> Israel (<bdi>08:30</bdi> ET). It is the Federal Reserve's preferred inflation gauge, after the <bdi>9</bdi> December rate hike, in a Christmas-shortened trading week."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "ai": {
+  "asof": {
+   "he": "שישי <bdi>18</bdi> בדצמבר · בוקר בישראל",
+   "en": "Friday 18 December · Israel morning"
+  },
+  "carried": {
+   "he": "ממהדורת הבינה המלאכותית של יום שישי, <bdi>18</bdi> בדצמבר <bdi>2026</bdi>, <bdi>09:00</bdi>.",
+   "en": "From Friday's AI edition, 18 December 2026, 09:00."
+  },
+  "stories": [
+   {
+    "kicker": {
+     "he": "מודלי קול ווידאו",
+     "en": "Voice & video models"
+    },
+    "headline": {
+     "he": "‏Google משיקה את Gemini Live 1 ואת Gemini Live Duplex 1 — מודל שמקשיב, רואה ומדבר בו־זמנית בלי לחכות לתור",
+     "en": "Google launches Gemini Live 1 and Gemini Live Duplex 1 — a model that sees, listens, and talks at the same time without waiting its turn"
+    },
+    "bottom": {
+     "he": "ב־<bdi>16</bdi> בדצמבר הכריזה Google DeepMind על שני מודלי שיחה בזמן אמת: Gemini Live Duplex 1, המודל הראשון שלה בדופלקס מלא שיכול לראות דרך המצלמה, להקשיב ולדבר במקביל, ו־Gemini Live 1, גרסת הייצור המשודרגת לשיחות קוליות בקנה מידה רחב. שניהם זמינים כבר היום ב־Google AI Studio וב־Live Interactions API, ו־Gemini Live 1 זמין גם במובייל באפליקציית Gemini.",
+     "en": "On <bdi>16</bdi> December, Google DeepMind announced two real-time conversation models: Gemini Live Duplex 1, its first full-duplex model that can see through a camera, listen, and speak at the same time, and Gemini Live 1, an upgraded production voice model for global scale. Both are available now in Google AI Studio and via the Live Interactions API, and Gemini Live 1 is available today on mobile in the Gemini app."
+    },
+    "facts": [
+     {
+      "he": "‏Gemini Live Duplex 1 מיועד לשיתוף פעולה קולי וחזותי רציף — אפשר לחשוב בקול, להגיב תוך כדי או לקטוע בלי שהמודל יעצור בחדות; הוא מותאם בעיקר לאנגלית ותומך לדברי Google ביותר מ־<bdi>2,000</bdi> קולות.",
+      "en": "Gemini Live Duplex 1 is built for continuous audio-visual collaboration—users can think aloud, chime in, or interrupt without abrupt cutoffs; it is primarily optimized for English and supports more than <bdi>2,000</bdi> voices, Google says."
+     },
+     {
+      "he": "‏Gemini Live 1 תומך לדברי Google ביותר מ־<bdi>70</bdi> שפות ובמעל <bdi>2,000</bdi> קולות, עם שיפור בביצוע משימות רב־שלביות והפעלת כלים תוך כדי דיבור.",
+      "en": "Gemini Live 1 supports more than <bdi>70</bdi> languages and over <bdi>2,000</bdi> voices, Google says, with stronger multi-step task completion and smoother narration while calling tools."
+     },
+     {
+      "he": "שני המודלים תומכים במטמון הקשר מובנה (implicit context caching) עם הנחה של <bdi>95%</bdi> על אסימוני קלט שמורים, להוזלת שיחות ארוכות של סוכנים קוליים.",
+      "en": "Both models support implicit context caching with a <bdi>95%</bdi> discount on cached input tokens to lower costs for long, multi-turn voice agent sessions."
+     },
+     {
+      "he": "לדברי Google, ‏Gemini Live Duplex 1 דורג במקום הראשון במדד Artificial Analysis Speech-to-Speech ו־Gemini Live 1 במקום השלישי, ושניהם מובילים במדד Hume Real World VoiceEQ.",
+      "en": "Google says Gemini Live Duplex 1 debuted at #1 and Gemini Live 1 rose to #3 on the Artificial Analysis Speech-to-Speech Index, and both lead Hume's Real World VoiceEQ leaderboard."
+     }
+    ],
+    "why": {
+     "he": "שיחות קוליות עם AI סבלו עד היום מתחושה של \"מכשיר קשר\" — מדברים, עוצרים ומחכים לתגובה. דופלקס מלא משנה את חוויית העבודה החיה מול מסך או מצלמה, והנחת המטמון של <bdi>95%</bdi> מוזילה משמעותית הפעלה של סוכני קול ארוכים למפתחים. המגבלה המרכזית כרגע: Duplex 1 מותאם בעיקר לאנגלית.",
+     "en": "Voice AI has mostly felt like a walkie-talkie—speak, pause, wait for a reply. Full-duplex audio-visual interaction makes live collaboration over a camera or screen feel far closer to natural speech, while the <bdi>95%</bdi> caching discount cuts the cost of long voice-agent sessions for developers. The main limitation right now: Duplex 1 is primarily optimized for English."
+    },
+    "flags": [
+     {
+      "he": "דירוגי המדדים (<bdi>Artificial Analysis</bdi>, <bdi>Hume VoiceEQ</bdi>) והיקף השפות מדווחים על ידי Google ולא אומתו בבדיקה עצמאית שלנו; Duplex 1 מותאם בעיקר לאנגלית וזמינות עברית ספציפית לא פורטה.",
+      "en": "Benchmark rankings (Artificial Analysis, Hume VoiceEQ) and language figures are as reported by Google and were not independently tested; Duplex 1 is primarily optimized for English and specific Hebrew support was not itemized."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "Google DeepMind ו־9to5Google",
+     "en": "Google DeepMind and 9to5Google"
+    },
+    "date": {
+     "he": "<bdi>16</bdi> בדצמבר <bdi>2026</bdi>",
+     "en": "16 December 2026"
+    },
+    "links": [
+     {
+      "label": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+     },
+     {
+      "label": "9to5Google",
+      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
+     }
+    ],
+    "image": {
+     "src": "assets/images/earphones-smartphone-2014-1600.jpg",
+     "srcset": "assets/images/earphones-smartphone-2014-960.jpg 960w, assets/images/earphones-smartphone-2014-1600.jpg 1600w",
+     "w": 1600,
+     "h": 1067,
+     "alt": {
+      "he": "אוזניות וטלפון על שולחן עץ",
+      "en": "Earphones and a smartphone on a wooden table"
+     },
+     "year": 2014,
+     "caption": {
+      "he": "אוזניות וטלפון על שולחן עץ",
+      "en": "Earphones and a smartphone on a wooden table"
+     },
+     "credit": "Pixel.la",
+     "license": {
+      "label": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+     }
+    }
+   },
+   {
+    "kicker": {
+     "he": "מחקר ומדע",
+     "en": "Research & science"
+    },
+    "headline": {
+     "he": "‏Anthropic מפרסמת קטלוג פתוח של מאות השערות מחקר בביולוגיה שנוצרו בידי סוכני Claude — ומציעה עד <bdi>100</bdi> מיליון דולר במענקים לבדיקתן",
+     "en": "Anthropic releases an open catalog of hundreds of AI-generated biology hypotheses from Claude agents — and offers up to $<bdi>100</bdi> million in grants to test them"
+    },
+    "bottom": {
+     "he": "ב־<bdi>17</bdi> בדצמבר השיקה Anthropic את Claude Conjectures: קטלוג פתוח של מאות השערות מדעיות בביולוגיה שצוותי סוכני Claude הפיקו מסריקת מאגרי גנומיקה ציבוריים, לצד תוכנית מענקים בהיקף של עד <bdi>100</bdi> מיליון דולר לחוקרים שיבדקו אותן במעבדה.",
+     "en": "On <bdi>17</bdi> December, Anthropic launched Claude Conjectures: an open catalog of several hundred biology hypotheses generated by teams of Claude agents scanning public genomics datasets, alongside up to $<bdi>100</bdi> million in grants for scientists to test them in the lab."
+    },
+    "facts": [
+     {
+      "he": "לפי Anthropic, צוות הביולוגיה המולקולרית שלה עבד במשך חודשיים עם אלפי סוכני Claude על מאגרי גנומיקה פומביים והפיק עשרות אלפי מועמדים לתגליות, שמהם נבררו מאות לפרסום פומבי.",
+      "en": "Anthropic says its molecular biology team worked over two months with teams of Claude agents on public genomics data, generating tens of thousands of candidate discoveries from which several hundred were curated for open release."
+     },
+     {
+      "he": "כל ערך בקטלוג מציג טענה מוגדרת, את הראיות החישוביות מאחוריה, את חשיבותה האפשרית והצעות להמשך מחקר — ממיקרובים ועד בעלי חיים, כולל קודים גנטיים חריגים וכלי עריכה גנטית טבעיים.",
+      "en": "Each catalog entry lays out a specific claim, the underlying computational evidence, why it could matter, and follow-up research ideas—spanning microbes to animals, including unconventional genetic codes and natural gene-editing tools."
+     },
+     {
+      "he": "ההשערות אינן תגליות מאומתות: הן דורשות ניסויים במעבדה ואימות מדעי עצמאי כדי לקבוע אילו מהן נכונות.",
+      "en": "The conjectures are unverified hypotheses, not proven breakthroughs—they require experimental lab work and independent scientific validation to determine which hold up."
+     }
+    ],
+    "why": {
+     "he": "זהו ניסוי ציבורי נדיר בקנה מידה גדול בשאלה האם סוכני AI מסוגלים לא רק לסכם ספרות מדעית, אלא להעלות השערות מחקר מקוריות ששוות השקעה של מעבדות. עצם פתיחת הקטלוג ומימון האימות החיצוני מאפשרים לקהילה המדעית לבחון את האיכות בפועל — בלי להסתמך על הצהרות שיווקיות.",
+     "en": "This is a rare large-scale public test of whether AI agents can move beyond summarizing papers to generating original scientific leads worth wet-lab time. Opening the catalog and funding outside labs to test it lets the scientific community judge the quality directly rather than taking vendor claims on faith."
+    },
+    "flags": [
+     {
+      "he": "ההשערות בקטלוג טרם אומתו בניסויים במעבדה או בביקורת עמיתים; מספר המועמדים הראשוני מבוסס על דיווח Anthropic.",
+      "en": "The cataloged hypotheses have not yet been verified through wet-lab experiments or peer review; the initial candidate count is as reported by Anthropic."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "Anthropic,‏ BBC ו־Nature",
+     "en": "Anthropic, BBC and Nature"
+    },
+    "date": {
+     "he": "<bdi>17</bdi> בדצמבר <bdi>2026</bdi>",
+     "en": "17 December 2026"
+    },
+    "links": [
+     {
+      "label": "Anthropic",
+      "url": "https://www.anthropic.com/conjectures"
+     },
+     {
+      "label": "BBC",
+      "url": "https://www.bbc.com/news/articles/cq8e00j065nro"
+     },
+     {
+      "label": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04156-y"
+     }
+    ],
+    "image": {
+     "src": "assets/images/pipette-tube-2016-1600.jpg",
+     "srcset": "assets/images/pipette-tube-2016-960.jpg 960w, assets/images/pipette-tube-2016-1600.jpg 1600w",
+     "w": 1600,
+     "h": 1000,
+     "alt": {
+      "he": "קצה פיפטה וטיפה מעל מבחנת מעבדה",
+      "en": "A pipette tip and a droplet above a laboratory tube"
+     },
+     "year": 2016,
+     "caption": {
+      "he": "פיפטה מעל מבחנת מיקרו",
+      "en": "A pipette tip above a microcentrifuge tube"
+     },
+     "credit": "J.N. Eskra",
+     "license": {
+      "label": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+     }
+    }
+   },
+   {
+    "kicker": {
+     "he": "מוצרים ושימושיות",
+     "en": "Products & productivity"
+    },
+    "headline": {
+     "he": "‏Claude מקבל הכתבה וניסוח ישירות בתוך כמעט כל אפליקציה במחשב, לצד תרגום קולי חי בבטא",
+     "en": "Claude adds system-wide dictation and drafting inside almost any desktop app, plus beta live voice translation"
+    },
+    "bottom": {
+     "he": "ב־<bdi>17</bdi> בדצמבר השיקה Anthropic את Quick Write בבטא באפליקציית Claude למחשב (Mac, ‏Windows ו־Linux): מחזיקים קיצור מקלדת בתוך מייל, דפדפן או כמעט כל שדה טקסט ומדברים — ו־Claude מכתיב טקסט מנוקה או מנסח ועורך ישירות במקום, בלי להעתיק ולהדביק. במקביל הושק תרגום קולי חי בבטא בנייד והורחבה התמיכה בשפות.",
+     "en": "On <bdi>17</bdi> December, Anthropic launched Quick Write in beta in the Claude desktop app (Mac, Windows, and Linux): hold a keyboard shortcut inside an email, browser, or almost any text field to dictate cleaned-up text or have Claude draft and edit in place without copy-pasting. Alongside it, Anthropic launched beta live voice translation on mobile and expanded language support."
+    },
+    "facts": [
+     {
+      "he": "‏Quick Write זמין בבטא במסלולי Free, ‏Pro, ‏Max ו־Ultra (עדיין לא ב־Team או Enterprise), ואינו פועל בטרמינלים או בשדות סיסמה; הוא אינו מצלם את המסך ואינו שומר את ההקלטה הקולית, אך הטקסט המוכתב והבקשות נשמרים כטקסט.",
+      "en": "Quick Write is in beta on Free, Pro, Max, and Ultra plans (not yet Team or Enterprise) and does not work in terminals or password fields; Anthropic says it does not take screenshots or store audio, though cleaned-up dictations and requests are saved as text."
+     },
+     {
+      "he": "בכל המסלולים הורחבה ההכתבה מ־<bdi>23</bdi> ל־<bdi>60</bdi> שפות ומצב הקול מ־<bdi>15</bdi> ל־<bdi>50</bdi> שפות (שפות שאינן אנגלית בבטא).",
+      "en": "Across all plans, dictation expanded from <bdi>23</bdi> to <bdi>60</bdi> languages and voice mode from <bdi>15</bdi> to <bdi>50</bdi> languages (non-English languages in beta)."
+     },
+     {
+      "he": "תרגום קולי חי (Live Translation) זמין בבטא באייפון ובאנדרואיד במסלולי Pro, ‏Max ו־Ultra ומאפשר לשני אנשים לשתף טלפון אחד לשיחה מתורגמת בקול בכל <bdi>50</bdi> שפות הקול.",
+      "en": "Live Translation is in beta on iPhone and Android for Pro, Max, and Ultra plans, letting two people share one phone for spoken translation across all <bdi>50</bdi> voice mode languages."
+     },
+     {
+      "he": "מצב הקול תומך כעת גם בהרצת משימות ברקע (כגון הכנת מצגת, מסמך או גיליון) תוך כדי המשך שיחה, במסלולי Pro, ‏Max, ‏Ultra ו־Team.",
+      "en": "Voice mode now also supports running background tasks—such as building slides, drafting documents, or updating spreadsheets—while you keep talking, on Pro, Max, Ultra, and Team plans."
+     }
+    ],
+    "why": {
+     "he": "זהו שדרוג יומיומי מיידי למי שעובד הרבה עם מיילים, הודעות ומסמכים: במקום לעבור לחלון צ'אט נפרד ולהעתיק טקסט הלוך ושוב, אפשר להכתיב או לבקש ניסוח מחדש ישירות בתוך האפליקציה שבה עובדים — כבר במסלול החינמי בדסקטופ.",
+     "en": "This is an immediate everyday workflow upgrade for anyone writing emails, messages, and documents: instead of bouncing to a separate chat window and copy-pasting back and forth, you can dictate or rewrite directly inside the app you are already using—starting on the Free desktop tier."
+    },
+    "flags": [
+     {
+      "he": "הפיצ'ר בבטא ואינו זמין עדיין ב־Team/Enterprise; שפות שאינן אנגלית נמצאות בבטא ורשימת השפות המלאה (כולל איכות העברית בפועל) לא נבדקה עצמאית.",
+      "en": "The feature is in beta and not yet on Team/Enterprise; non-English languages are in beta and the full language list (including real-world Hebrew quality) was not independently tested."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "Anthropic ו־The Verge",
+     "en": "Anthropic and The Verge"
+    },
+    "date": {
+     "he": "<bdi>17</bdi> בדצמבר <bdi>2026</bdi>",
+     "en": "17 December 2026"
+    },
+    "links": [
+     {
+      "label": "Anthropic",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type"
+     },
+     {
+      "label": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+     }
+    ],
+    "image": {
+     "src": "assets/images/dictation-window-ai-1600.jpg",
+     "srcset": "assets/images/dictation-window-ai-960.jpg 960w, assets/images/dictation-window-ai-1600.jpg 1600w",
+     "w": 1600,
+     "h": 900,
+     "alt": {
+      "he": "המחשה של מיקרופון וגלי קול שהופכים לשורות טקסט בחלון",
+      "en": "An illustration of a microphone and sound lines becoming lines of text in a window"
+     },
+     "ai": true
+    }
+   },
+   {
+    "kicker": {
+     "he": "סייבר ותעשייה",
+     "en": "Cybersecurity & industry"
+    },
+    "headline": {
+     "he": "‏Google משיקה את Gemini Titanium, מודל סייבר מתקדם לאיתור ותיקון פרצות — בהפצה מוגבלת יחד עם Wiz",
+     "en": "Google launches Gemini Titanium, a frontier cybersecurity AI model for finding and patching flaws — rolled out under strict access controls with Wiz"
+    },
+    "bottom": {
+     "he": "ב־<bdi>16</bdi> בדצמבר הכריזה Google DeepMind על Gemini Titanium, מודל AI ייעודי להגנת סייבר שנועד לאתר פגיעויות תוכנה, לבדוק האם הן ניתנות לניצול ולכתוב תיקונים. בשל סיכוני שימוש כפול, המודל אינו פתוח לציבור אלא מופץ לצוותי Google ולשותפים מאושרים דרך מסלול Fairwind Beacon החדש ובשיתוף Wiz.",
+     "en": "On <bdi>16</bdi> December, Google DeepMind unveiled Gemini Titanium, a dedicated frontier cybersecurity AI model built to find software vulnerabilities, test whether they are exploitable, and write patches. Because of dual-use risks, it is not publicly available and is rolling out to Google teams and vetted partners via the new Fairwind Beacon tier alongside Wiz."
+    },
+    "facts": [
+     {
+      "he": "לפי Google ו־CNBC, חברת הסייבר Wiz (שנרכשה בידי Google ב־<bdi>32</bdi> מיליארד דולר) השתמשה ב־Titanium ומצאה בתוך <bdi>10</bdi> שעות פרצות שמודל כללי של Google החמיץ גם אחרי יותר מ־<bdi>400</bdi> שעות סריקה.",
+      "en": "According to Google and CNBC, cybersecurity firm Wiz (acquired by Google for $<bdi>32</bdi> billion) used Titanium to uncover flaws in <bdi>10</bdi> hours that Google's general-purpose model missed after more than <bdi>400</bdi> hours of scanning."
+     },
+     {
+      "he": "המודל מופץ תחת מסלול Fairwind Beacon החדש, הדורש סינון נוסף ובקרות אבטחה מחמירות יותר בתוך תוכנית Fairwind של Google להגנת סייבר.",
+      "en": "Access is gated through the new Fairwind Beacon tier, which requires additional vetting and tighter security controls within Google's Fairwind cyber defense program."
+     },
+     {
+      "he": "ההשקה מגיעה בזמן שמעבדות AI מתמודדות עם מרוץ חימוש מול תוקפים המשתמשים בסוכנים אוטונומיים, ועם השאלה עד כמה רחב מותר להפיץ מודלים שמאתרים פרצות יום־אפס.",
+      "en": "The launch arrives as AI labs confront attackers using automated agents—and weigh how widely to distribute models capable of finding zero-day vulnerabilities that could aid attackers as well as defenders."
+     }
+    ],
+    "why": {
+     "he": "מודלים ייעודיים לסייבר הופכים מכלי עזר לשכבת תשתית קריטית — והשילוב של Google עם Wiz מציב את אבטחת הקוד הישראלית־גלובלית בחזית המרוץ. עם זאת, הגישה הסגורה ממחישה את המגמה החדשה בענף: היכולות החזקות ביותר בתחום האבטחה אינן משוחררות עוד לקהל הרחב.",
+     "en": "Specialized cybersecurity models are moving from assistants to critical defensive infrastructure—and pairing Google's model with Wiz puts cloud-security defense at the center of the race. At the same time, the gated rollout highlights a broader industry shift: the strongest security capabilities are no longer released openly."
+    },
+    "flags": [
+     {
+      "he": "נתון ההשוואה (<bdi>10</bdi> שעות לעומת יותר מ־<bdi>400</bdi> שעות) נמסר על ידי Google/Wiz ודווח ב־CNBC ולא אומת עצמאית; המודל אינו זמין לשימוש ציבורי.",
+      "en": "The <bdi>10</bdi>-hour vs. <bdi>400</bdi>+-hour comparison is as reported by Google/Wiz via CNBC and was not independently verified; the model is not publicly available."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "Google DeepMind ו־CNBC",
+     "en": "Google DeepMind and CNBC"
+    },
+    "date": {
+     "he": "<bdi>16</bdi> בדצמבר <bdi>2026</bdi>",
+     "en": "16 December 2026"
+    },
+    "links": [
+     {
+      "label": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+     },
+     {
+      "label": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+     }
+    ],
+    "image": {
+     "src": "assets/images/server-rack-backs-2011-1600.jpg",
+     "srcset": "assets/images/server-rack-backs-2011-960.jpg 960w, assets/images/server-rack-backs-2011-1600.jpg 1600w",
+     "w": 1600,
+     "h": 1000,
+     "alt": {
+      "he": "גב של שרתים בארון עם כבלים",
+      "en": "The backs of servers in a rack, with cables"
+     },
+     "year": 2011,
+     "caption": {
+      "he": "גב של שרתים בארון",
+      "en": "Server backs in a rack"
+     },
+     "credit": "Abigor",
+     "license": {
+      "label": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    }
+   },
+   {
+    "kicker": {
+     "he": "סוכנים ואוטומציה אישית",
+     "en": "Personal agents & automation"
+    },
+    "headline": {
+     "he": "‏OpenAI משיקה אפליקציית ChatGPT ראשונה ל־Apple Watch עם תמיכה בסוכני Dots — ומרחיבה שליטה באפליקציות אייפון ובשורת התפריטים במק",
+     "en": "OpenAI launches its first ChatGPT app for Apple Watch with Dots support, plus Mac menu-bar access and native iPhone app controls"
+    },
+    "bottom": {
+     "he": "ב־<bdi>17</bdi>–<bdi>18</bdi> בדצמבר השיקה OpenAI לראשונה אפליקציית ChatGPT ל־Apple Watch, הממוקדת באינטראקציה עם Dots — הסוכנים האישיים הרציפים שלה. לצד אפליקציית השעון הוסיפה OpenAI גישה מהירה ל־Dot משורת התפריטים במק, ושליטה באפליקציות מובנות באייפון כמו תזכורות, שעונים מעוררים, אנשי קשר ובית חכם.",
+     "en": "On <bdi>17</bdi>–<bdi>18</bdi> December, OpenAI rolled out its first ChatGPT app for Apple Watch, focused on interacting with Dots—its persistent personal agents. Alongside the watch app, OpenAI added quick Mac menu-bar access for Dots and native iPhone app actions including Reminders, Alarms, Contacts, and Home lights."
+    },
+    "facts": [
+     {
+      "he": "אפליקציית השעון דורשת watchOS <bdi>26</bdi> ומעלה, מינוי ChatGPT Plus, ‏Pro או Business (מגיל <bdi>18</bdi>), גרסת אייפון מעודכנת ו־Dot פעיל; היא מאפשרת לקרוא הודעות מה־Dot, להשיב בהכתבה או הקלדה, לפתוח שיחה קולית ולהוסיף קיצורים ללוח השעון.",
+      "en": "The watch app requires watchOS <bdi>26</bdi> or later, a ChatGPT Plus, Pro, or Business plan (<bdi>18</bdi>+), the latest iPhone app, and an active Dot; it lets users read Dot messages, reply by dictation or typing, start a voice call, and add watch-face complications."
+     },
+     {
+      "he": "שיחות ChatGPT רגילות אינן זמינות באפליקציית השעון — רק עבודה מול ה־Dot האישי.",
+      "en": "Regular ChatGPT conversations are not available on the Apple Watch app—only Dot interactions."
+     },
+     {
+      "he": "באייפון, גם ChatGPT וגם ה־Dot יכולים כעת להוסיף פריטים ל־Reminders, לשלוט בתאורה באפליקציית Home, לעדכן אנשי קשר ולהגדיר שעונים מעוררים; במק אפשר להצמיד את ה־Dot ישירות לשורת התפריטים.",
+      "en": "On iPhone, both ChatGPT and a user's Dot can now add items to Reminders, control lights in the Home app, update contacts, and set alarms; on Mac, a Dot can be pinned directly to the menu bar."
+     }
+    ],
+    "why": {
+     "he": "סוכנים אישיים עוברים משיחה ארוכה בתוך חלון אפליקציה לנוכחות קלה וזמינה מפרק היד, משורת התפריטים ומאפליקציות המערכת בטלפון. המגבלה: האפליקציה לשעון פתוחה רק למינויים משלמים עם Dot פעיל ו־watchOS <bdi>26</bdi>.",
+     "en": "Personal AI agents are moving out of dedicated chat windows into lightweight, always-accessible touchpoints on the wrist, menu bar, and native phone apps. The catch: watch access requires a paid plan, an active Dot, and watchOS <bdi>26</bdi>."
+    },
+    "flags": [
+     {
+      "he": "זמינות Dots ושליטה באפליקציות אייפון מותנות במינוי משלם ובמערכת ההפעלה הנדרשת (watchOS <bdi>26</bdi>+); שיחות ChatGPT רגילות אינן נתמכות בשעון.",
+      "en": "Dot access and watch support require a paid plan and watchOS <bdi>26</bdi>+; standard ChatGPT chats are not supported on the watch."
+     }
+    ],
+    "confidence": "confirmed",
+    "source": {
+     "he": "OpenAI,‏ 9to5Mac ו־Neowin",
+     "en": "OpenAI, 9to5Mac and Neowin"
+    },
+    "date": {
+     "he": "<bdi>17</bdi>–<bdi>18</bdi> בדצמבר <bdi>2026</bdi>",
+     "en": "17–18 December 2026"
+    },
+    "links": [
+     {
+      "label": "OpenAI",
+      "url": "https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch"
+     },
+     {
+      "label": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/"
+     },
+     {
+      "label": "Neowin",
+      "url": "https://www.neowin.net/news/chatgpt-dots-come-to-apple-watch-and-gain-support-for-native-iphone-apps/"
+     }
+    ],
+    "image": {
+     "src": "assets/images/smartwatch-blank-2013-1600.jpg",
+     "srcset": "assets/images/smartwatch-blank-2013-960.jpg 960w, assets/images/smartwatch-blank-2013-1600.jpg 1600w",
+     "w": 1600,
+     "h": 1068,
+     "alt": {
+      "he": "שעון חכם עם מסך כבוי על שולחן עץ",
+      "en": "A smartwatch with a blank screen on a wooden table"
+     },
+     "year": 2013,
+     "caption": {
+      "he": "שעון חכם עם מסך כבוי על שולחן עץ",
+      "en": "A smartwatch with a blank screen on a wooden table"
+     },
+     "credit": "Kārlis Dambrāns",
+     "license": {
+      "label": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0/"
+     }
+    }
+   }
+  ]
+ }
+}
+);
