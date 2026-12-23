@@ -1503,10 +1503,14 @@ DJ.edition(
       "he": "מכירות הבתים החדשים בארה״ב, נובמבר",
       "en": "US November new home sales"
      },
+     "result": {
+      "he": "מכירות הבתים החדשים בארה״ב בנובמבר ירדו לקצב שנתי של <bdi>562</bdi> אלף.",
+      "en": "US new home sales fell to a seasonally adjusted annual rate of <bdi>562,000</bdi> in November."
+     },
      "detail": [
       {
-       "he": "מתוכנן ליום רביעי, <bdi>23</bdi> בדצמבר, <bdi>17:00</bdi> בישראל (<bdi>10:00</bdi> ET). הנתון טרם פורסם. הקונצנזוס הוא <bdi>650</bdi> אלף בשיעור שנתי, מול <bdi>701</bdi> אלף באוקטובר. זה מדד מרכזי לביקוש לדיור בארה״ב תחת ריביות משכנתא גבוהות.",
-       "en": "Scheduled for Wednesday, <bdi>23</bdi> December, <bdi>17:00</bdi> Israel (<bdi>10:00</bdi> ET). The figure has not been published. Consensus is <bdi>650,000</bdi> annualized, versus <bdi>701,000</bdi> in October. It is a key check on US housing demand under elevated mortgage rates."
+       "he": "התחזית עמדה על <bdi>650</bdi> אלף. אוקטובר תוקן כלפי מטה מ־<bdi>701</bdi> אלף ל־<bdi>632</bdi> אלף. הקריאה החלשה מקלה על לחץ העלאת הריבית. <a href=\"https://www.census.gov/construction/nrs/pdf/newressales.pdf\">לשכת מפקד האוכלוסין של ארה״ב</a>.",
+       "en": "Consensus was <bdi>650,000</bdi>. October was revised down from <bdi>701,000</bdi> to <bdi>632,000</bdi>. The weaker reading eases hike pressure. <a href=\"https://www.census.gov/construction/nrs/pdf/newressales.pdf\">U.S. Census Bureau</a>."
       }
      ]
     },
