@@ -958,10 +958,14 @@ DJ.edition(
       "he": "מדד מנהלי הרכש של שיקגו, דצמבר",
       "en": "Chicago PMI business barometer, December"
      },
+     "result": {
+      "he": "מדד מנהלי הרכש של שיקגו ירד בדצמבר ל־<bdi>53.9</bdi>.",
+      "en": "The Chicago PMI fell to <bdi>53.9</bdi> in December."
+     },
      "detail": [
       {
-       "he": "מתוכנן להיום, רביעי <bdi>30</bdi> בדצמבר, <bdi>16:45</bdi> בישראל (<bdi>09:45</bdi> ET). הקריאה הקודמת: <bdi>57.4</bdi> בנובמבר. התוצאה עדיין לא פורסמה.",
-       "en": "Scheduled for today, Wednesday 30 December, 16:45 Israel (09:45 ET). Prior reading: 57.4 in November. The result has not yet been published."
+       "he": "תחזית Econoday עמדה על <bdi>56.0</bdi>, והקריאה הקודמת בנובמבר הייתה <bdi>57.4</bdi>. הקריאה עדיין מעל <bdi>50</bdi>, כלומר הפעילות ממשיכה להתרחב, אך בקצב איטי מהצפוי. הנתון החלש מקל על לחץ העלאת הריבית. <a href=\"https://us.econoday.com/byevent?fid=671159&amp;cust=us%20%20%20&amp;lid=0&amp;year=2026\">Econoday</a> · <a href=\"https://seekingalpha.com/news/4687573-chicago-pmi-drops-more-than-expected-in-december\">Seeking Alpha</a>.",
+       "en": "The Econoday consensus was <bdi>56.0</bdi>, and the prior November reading was <bdi>57.4</bdi>. The reading is still above <bdi>50</bdi>, so activity is still expanding, but more slowly than expected. The weaker reading eases hike pressure. <a href=\"https://us.econoday.com/byevent?fid=671159&amp;cust=us%20%20%20&amp;lid=0&amp;year=2026\">Econoday</a> · <a href=\"https://seekingalpha.com/news/4687573-chicago-pmi-drops-more-than-expected-in-december\">Seeking Alpha</a>."
       }
      ]
     },
