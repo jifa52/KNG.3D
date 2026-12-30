@@ -499,12 +499,12 @@ DJ.edition(
  },
  "markets": {
   "asof": {
-   "he": "רביעי <bdi>30</bdi> בדצמבר · ציטוטים <bdi>14:59–15:14</bdi> בישראל, לפני הפתיחה בוול סטריט. מדד VIX נכון ל־<bdi>14:59</bdi>",
-   "en": "Wednesday <bdi>30</bdi> December · quotes <bdi>14:59–15:14</bdi> Israel, before the Wall Street open. VIX as of <bdi>14:59</bdi>"
+   "he": "רביעי <bdi>30</bdi> בדצמבר · ציטוטים <bdi>15:38–15:53</bdi> בישראל, לפני הפתיחה בוול סטריט. מדד VIX נכון ל־<bdi>15:38</bdi>",
+   "en": "Wednesday <bdi>30</bdi> December · quotes <bdi>15:38–15:53</bdi> Israel, before the Wall Street open. VIX as of <bdi>15:38</bdi>"
   },
   "stamp": {
-   "he": "רביעי 15:14",
-   "en": "Wed 15:14"
+   "he": "רביעי 15:53",
+   "en": "Wed 15:53"
   },
   "carried": false,
   "story": [
@@ -515,84 +515,84 @@ DJ.edition(
   ],
   "note": [
    {
-    "he": "חוזים עתידיים, לא המדדים עצמם. המסחר במזומן בארה״ב נפתח ב־<bdi>16:30</bdi> בישראל. הציטוטים מסומנים בשעת התצפית. תשואת האג״ח ל־<bdi>10</bdi> שנים היא סגירת יום שלישי, <bdi>29</bdi> בדצמבר. אין כאן תיאור של תגובת שוק לנתון שטרם פורסם.",
-    "en": "Futures, not the cash indexes. US cash trading opens at <bdi>16:30</bdi> Israel. Quotes are labeled with their observation times. The 10-year yield is Tuesday 29 December's close. These figures are not described as a market reaction to a release that has not yet come out."
+    "he": "חוזים עתידיים, לא המדדים עצמם. המסחר במזומן בארה״ב נפתח ב־<bdi>16:30</bdi> בישראל. הציטוטים מסומנים בשעת התצפית. אין כאן תיאור של תגובת שוק לנתון שטרם פורסם.",
+    "en": "Futures, not the cash indexes. US cash trading opens at <bdi>16:30</bdi> Israel. Quotes are labeled with their observation times. These figures are not described as a market reaction to a release that has not yet come out."
    },
    {
-    "he": "תל אביב, המסחר פתוח: ת״א־<bdi>35</bdi> <bdi>4,230.16</bdi> (<bdi>+0.12%</bdi> מול סגירה קודמת <bdi>4,224.96</bdi>), נכון ל־<bdi>14:59</bdi>. ת״א־<bdi>125</bdi> <bdi>4,120.27</bdi> (<bdi>+0.02%</bdi> מול סגירה קודמת <bdi>4,119.27</bdi>), נכון ל־<bdi>14:59</bdi>.",
-    "en": "Tel Aviv, session open: TA-<bdi>35</bdi> <bdi>4,230.16</bdi> (<bdi>+0.12%</bdi> versus the prior close <bdi>4,224.96</bdi>), as of <bdi>14:59</bdi> Israel. TA-<bdi>125</bdi> <bdi>4,120.27</bdi> (<bdi>+0.02%</bdi> versus the prior close <bdi>4,119.27</bdi>), as of <bdi>14:59</bdi> Israel."
+    "he": "תל אביב, המסחר פתוח: ת״א־<bdi>35</bdi> <bdi>4,221.88</bdi> (<bdi>−0.07%</bdi> מול סגירה קודמת <bdi>4,224.96</bdi>), נכון ל־<bdi>15:38</bdi>. ת״א־<bdi>125</bdi> <bdi>4,114.26</bdi> (<bdi>−0.12%</bdi> מול סגירה קודמת <bdi>4,119.27</bdi>), נכון ל־<bdi>15:38</bdi>.",
+    "en": "Tel Aviv, session open: TA-<bdi>35</bdi> <bdi>4,221.88</bdi> (<bdi>−0.07%</bdi> versus the prior close <bdi>4,224.96</bdi>), as of <bdi>15:38</bdi> Israel. TA-<bdi>125</bdi> <bdi>4,114.26</bdi> (<bdi>−0.12%</bdi> versus the prior close <bdi>4,119.27</bdi>), as of <bdi>15:38</bdi> Israel."
    }
   ],
   "tape": [
    {
     "sym": "ES",
     "name": "S&amp;P 500",
-    "last": "7,467.00",
-    "chg": "+0.16%",
+    "last": "7,462.75",
+    "chg": "+0.10%",
     "dir": "up",
     "flag": {
-     "he": "חוזה, לא המדד · <bdi>15:04</bdi> · מול <bdi>7,455.00</bdi>",
-     "en": "Future, not the index · <bdi>15:04</bdi> Israel · vs <bdi>7,455.00</bdi>"
+     "he": "חוזה, לא המדד · <bdi>15:43</bdi> · מול <bdi>7,455.00</bdi>",
+     "en": "Future, not the index · <bdi>15:43</bdi> Israel · vs <bdi>7,455.00</bdi>"
     },
     "url": "https://finance.yahoo.com/quote/ES%3DF/"
    },
    {
     "sym": "NQ",
     "name": "Nasdaq 100",
-    "last": "28,168.00",
-    "chg": "+0.53%",
+    "last": "28,150.00",
+    "chg": "+0.46%",
     "dir": "up",
     "flag": {
-     "he": "חוזה, לא המדד · <bdi>15:04</bdi> · מול <bdi>28,020.75</bdi>",
-     "en": "Future, not the index · <bdi>15:04</bdi> Israel · vs <bdi>28,020.75</bdi>"
+     "he": "חוזה, לא המדד · <bdi>15:43</bdi> · מול <bdi>28,020.75</bdi>",
+     "en": "Future, not the index · <bdi>15:43</bdi> Israel · vs <bdi>28,020.75</bdi>"
     },
     "url": "https://finance.yahoo.com/quote/NQ%3DF/"
    },
    {
     "sym": "YM",
     "name": "Dow",
-    "last": "50,844",
-    "chg": "+0.06%",
+    "last": "50,817",
+    "chg": "+0.01%",
     "dir": "up",
     "flag": {
-     "he": "חוזה, לא המדד · <bdi>15:04</bdi> · מול <bdi>50,812</bdi>",
-     "en": "Future, not the index · <bdi>15:04</bdi> Israel · vs <bdi>50,812</bdi>"
+     "he": "חוזה, לא המדד · <bdi>15:43</bdi> · מול <bdi>50,812</bdi>",
+     "en": "Future, not the index · <bdi>15:43</bdi> Israel · vs <bdi>50,812</bdi>"
     },
     "url": "https://finance.yahoo.com/quote/YM%3DF/"
    },
    {
     "sym": "VIX",
     "name": "VIX",
-    "last": "15.53",
-    "chg": "−0.13%",
-    "dir": "down",
+    "last": "15.61",
+    "chg": "+0.39%",
+    "dir": "up",
     "flag": {
-     "he": "מדד, לא חוזה · <bdi>14:59</bdi> · מול <bdi>15.55</bdi>",
-     "en": "Index, not futures · <bdi>14:59</bdi> Israel · vs <bdi>15.55</bdi>"
+     "he": "מדד, לא חוזה · <bdi>15:38</bdi> · מול <bdi>15.55</bdi>",
+     "en": "Index, not futures · <bdi>15:38</bdi> Israel · vs <bdi>15.55</bdi>"
     },
     "url": "https://finance.yahoo.com/quote/%5EVIX/"
    },
    {
     "sym": "USD/ILS",
     "name": "USD/ILS",
-    "last": "3.3219",
-    "chg": "+0.17%",
+    "last": "3.3255",
+    "chg": "+0.28%",
     "dir": "up",
     "flag": {
-     "he": "שער מט״ח · <bdi>15:14</bdi> · מול סגירה קודמת <bdi>3.3163</bdi> · השקל נחלש מעט",
-     "en": "FX spot · <bdi>15:14</bdi> Israel · vs prior close <bdi>3.3163</bdi> · shekel fractionally weaker"
+     "he": "שער מט״ח · <bdi>15:53</bdi> · מול סגירה קודמת <bdi>3.3163</bdi> · השקל נחלש מעט",
+     "en": "FX spot · <bdi>15:53</bdi> Israel · vs prior close <bdi>3.3163</bdi> · shekel fractionally weaker"
     },
     "url": "https://finance.yahoo.com/quote/ILS%3DX/"
    },
    {
     "sym": "WTI",
     "name": "WTI",
-    "last": "76.90",
-    "chg": "−2.57%",
+    "last": "77.28",
+    "chg": "−2.09%",
     "dir": "down",
     "flag": {
-     "he": "חוזה, לא מחיר מזומן · <bdi>15:04</bdi> · מול <bdi>78.93</bdi>",
-     "en": "Future, not cash · <bdi>15:04</bdi> Israel · vs <bdi>78.93</bdi>"
+     "he": "חוזה, לא מחיר מזומן · <bdi>15:43</bdi> · מול <bdi>78.93</bdi>",
+     "en": "Future, not cash · <bdi>15:43</bdi> Israel · vs <bdi>78.93</bdi>"
     },
     "url": "https://finance.yahoo.com/quote/CL%3DF/"
    }
@@ -601,24 +601,24 @@ DJ.edition(
    {
     "sym": "BTC",
     "name": "Bitcoin",
-    "last": "48,570.08",
-    "chg": "+1.12%",
+    "last": "48,681.57",
+    "chg": "+1.35%",
     "dir": "up",
     "flag": {
-     "he": "<bdi>15:14</bdi> · מול סגירה קודמת <bdi>48,033.72</bdi>",
-     "en": "<bdi>15:14</bdi> Israel · vs prior close <bdi>48,033.72</bdi>"
+     "he": "<bdi>15:52</bdi> · מול סגירה קודמת <bdi>48,033.72</bdi>",
+     "en": "<bdi>15:52</bdi> Israel · vs prior close <bdi>48,033.72</bdi>"
     },
     "url": "https://finance.yahoo.com/quote/BTC-USD/"
    },
    {
     "sym": "10Y",
     "name": "US 10Y",
-    "last": "5.064%",
-    "chg": "+2.8bp",
+    "last": "5.093%",
+    "chg": "+2.9bp",
     "dir": "up",
     "flag": {
-     "he": "סגירת יום שלישי, <bdi>29</bdi> בדצמבר · <bdi>21:59</bdi> · מול סגירה קודמת <bdi>5.036%</bdi>",
-     "en": "Tuesday 29 December close · <bdi>21:59</bdi> Israel · vs prior close <bdi>5.036%</bdi>"
+     "he": "תשואת מזומן · <bdi>15:38</bdi> · מול <bdi>5.064%</bdi>",
+     "en": "Cash yield · <bdi>15:38</bdi> Israel · vs <bdi>5.064%</bdi>"
     },
     "url": "https://finance.yahoo.com/quote/%5ETNX/"
    }
